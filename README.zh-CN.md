@@ -85,6 +85,8 @@ AI 分类已完整构建 —— 背景移除、图片 OCR、语音转文字（Wh
 
 `dist/` 是纯静态站点，任何静态托管平台都可以直接部署（仓库里也附带了一个最小化的 `vercel.json`）。面向中国大陆与海外可达性的生产部署方案（单 CDN 主部署 + Vercel 镜像回退）见 [`DEPLOY_PLAN.md`](DEPLOY_PLAN.md)（英文）。
 
+对有单文件体积上限的平台（如阿里云 ESA Pages，单文件 25MB），请使用 `npm run build:deploy`：先执行常规构建，再删除 `dist/` 中隐藏的 AI 资源（`ai-*`、`transformers*`、`ort-wasm-*`），确保没有文件超限。
+
 CI 使用 `npm ci --ignore-scripts` 安装依赖；内置的 qpdf 包通过其 `file:` 引用安装。
 
 ## 许可证

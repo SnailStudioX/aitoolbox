@@ -126,6 +126,8 @@ node qa/browser-smoke.js   # headless browser smoke, needs dev/preview running
 
 `dist/` is a plain static site — any static host works (the repo also includes a minimal `vercel.json`). The recommended production setup for mainland China + overseas reachability is documented in [`DEPLOY_PLAN.md`](DEPLOY_PLAN.md): a single CDN deployment (EdgeOne Makers, global including mainland) with a Vercel mirror as fallback, domain already ICP-registered.
 
+Platforms with a per-file size cap — Aliyun ESA Pages allows 25MB per file — should build with `npm run build:deploy`: it runs the normal build, then strips the hidden AI assets (`ai-*`, `transformers*`, `ort-wasm-*`) from `dist/` so no file exceeds the cap.
+
 CI installs with `npm ci --ignore-scripts`; the vendored qpdf package is installed via its `file:` reference.
 
 ## Acknowledgements
