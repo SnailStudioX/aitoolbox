@@ -1,0 +1,5620 @@
+{
+  "ai": [
+    {
+      "category": "ai",
+      "description": "Cut out the subject and save a transparent PNG, fully on-device",
+      "description_zh": "自动抠出主体并导出透明 PNG，全程本地运行",
+      "name": "AI Background Removal",
+      "name_zh": "智能抠图",
+      "slug": "ai-background-removal"
+    },
+    {
+      "category": "ai",
+      "description": "Read printed English text from an image; Chinese OCR in a later version",
+      "description_zh": "识别图片中的英文印刷文字；中文 OCR 将在后续版本支持",
+      "name": "Image OCR",
+      "name_zh": "图片OCR",
+      "slug": "ai-image-ocr"
+    },
+    {
+      "category": "ai",
+      "description": "Whisper transcription of your audio with optional SRT subtitle export",
+      "description_zh": "Whisper 语音转文字，可导出 SRT 字幕",
+      "name": "Speech to Text",
+      "name_zh": "语音转文字",
+      "slug": "ai-speech-to-text"
+    },
+    {
+      "category": "ai",
+      "description": "Condense long text into key bullet points with a local language model",
+      "description_zh": "用本地语言模型把长文提炼成要点",
+      "name": "AI Text Summarizer",
+      "name_zh": "AI文本摘要",
+      "slug": "ai-text-summarizer"
+    },
+    {
+      "category": "ai",
+      "description": "English and Chinese translation with switchable direction",
+      "description_zh": "英中互译，可按需切换翻译方向",
+      "name": "AI Translation",
+      "name_zh": "AI翻译",
+      "slug": "ai-translation"
+    }
+  ],
+  "business": [
+    {
+      "category": "business",
+      "description": "Professional invoices with line items, tax and discounts, saved as PDF",
+      "description_zh": "带明细行、税费和折扣的专业发票，存为 PDF",
+      "name": "Invoice Generator",
+      "name_zh": "发票生成",
+      "slug": "invoice-generator"
+    },
+    {
+      "category": "business",
+      "description": "Payment receipts as printable PDFs",
+      "description_zh": "可打印 PDF 的付款收据",
+      "name": "Receipt Generator",
+      "name_zh": "收据生成",
+      "slug": "receipt-generator"
+    },
+    {
+      "category": "business",
+      "description": "Price quotes with validity dates",
+      "description_zh": "带有效期的价格报价单",
+      "name": "Quote / Estimate Generator",
+      "name_zh": "报价单生成",
+      "slug": "quote-generator"
+    },
+    {
+      "category": "utilities",
+      "description": "Links, text, Wi-Fi, contacts and more, PNG or SVG",
+      "description_zh": "链接、文本、Wi-Fi、名片等，PNG 或 SVG",
+      "name": "QR Code Generator",
+      "name_zh": "二维码生成",
+      "slug": "qr-generator"
+    },
+    {
+      "category": "business",
+      "description": "A quick bill for a customer",
+      "description_zh": "快速给客户开一张账单",
+      "name": "Simple Bill Generator",
+      "name_zh": "简易账单",
+      "slug": "bill-generator"
+    },
+    {
+      "category": "business",
+      "description": "Itemized expenses for reimbursement",
+      "description_zh": "逐项列出的费用报销表",
+      "name": "Expense Report",
+      "name_zh": "报销单",
+      "slug": "expense-report"
+    },
+    {
+      "category": "business",
+      "description": "Shipment contents without prices",
+      "description_zh": "不含价格的发货明细",
+      "name": "Packing Slip",
+      "name_zh": "装箱单",
+      "slug": "packing-slip"
+    },
+    {
+      "category": "business",
+      "description": "Margin, markup and profit from cost and price",
+      "description_zh": "由成本和售价算毛利率、加价率和利润",
+      "name": "Profit Margin Calculator",
+      "name_zh": "利润率计算",
+      "slug": "profit-margin"
+    },
+    {
+      "category": "business",
+      "description": "Selling price from cost and markup",
+      "description_zh": "由成本和加价率求售价",
+      "name": "Markup Calculator",
+      "name_zh": "加价计算",
+      "slug": "markup-calculator"
+    },
+    {
+      "category": "business",
+      "description": "Units and revenue needed to cover costs",
+      "description_zh": "覆盖成本所需的销量和营收",
+      "name": "Break-even Calculator",
+      "name_zh": "盈亏平衡",
+      "slug": "break-even-calculator"
+    },
+    {
+      "category": "business",
+      "description": "Revenue now and projected with monthly growth",
+      "description_zh": "当前营收与按月增长预测",
+      "name": "Revenue Calculator",
+      "name_zh": "营收计算",
+      "slug": "revenue-calculator"
+    },
+    {
+      "category": "business",
+      "description": "Sales commission and total earnings",
+      "description_zh": "销售提成和总收入",
+      "name": "Commission Calculator",
+      "name_zh": "提成计算",
+      "slug": "commission-calculator"
+    },
+    {
+      "category": "business",
+      "description": "Convert between hourly, weekly, monthly and yearly pay",
+      "description_zh": "时薪、周薪、月薪和年薪互转",
+      "name": "Hourly ↔ Annual Salary",
+      "name_zh": "时薪 ⇄ 年薪",
+      "slug": "salary-calculator"
+    },
+    {
+      "category": "business",
+      "description": "Return on investment, with annualized return",
+      "description_zh": "投资回报率，含年化回报",
+      "name": "ROI Calculator",
+      "name_zh": "ROI 投资回报",
+      "slug": "roi-calculator"
+    },
+    {
+      "category": "business",
+      "description": "Return on ad spend",
+      "description_zh": "广告投放回报率",
+      "name": "ROAS Calculator",
+      "name_zh": "ROAS 广告回报",
+      "slug": "roas-calculator"
+    },
+    {
+      "category": "business",
+      "description": "Conversions as a share of visitors",
+      "description_zh": "转化数占访客的比例",
+      "name": "Conversion Rate Calculator",
+      "name_zh": "转化率计算",
+      "slug": "conversion-rate"
+    },
+    {
+      "category": "business",
+      "description": "Click-through rate from impressions and clicks",
+      "description_zh": "由展示和点击算点击率",
+      "name": "CTR Calculator",
+      "name_zh": "CTR 点击率",
+      "slug": "ctr-calculator"
+    },
+    {
+      "category": "business",
+      "description": "Cost per thousand impressions",
+      "description_zh": "每千次展示成本",
+      "name": "CPM Calculator",
+      "name_zh": "CPM 千次成本",
+      "slug": "cpm-calculator"
+    },
+    {
+      "category": "business",
+      "description": "Cost per click",
+      "description_zh": "每次点击的成本",
+      "name": "CPC Calculator",
+      "name_zh": "CPC 单次点击成本",
+      "slug": "cpc-calculator"
+    },
+    {
+      "category": "business",
+      "description": "Turn hours × rate into an invoice",
+      "description_zh": "把工时 × 单价变成发票",
+      "name": "Timesheet to Invoice",
+      "name_zh": "工时转发票",
+      "slug": "invoice-hours"
+    },
+    {
+      "category": "business",
+      "description": "Purchase orders to send to suppliers",
+      "description_zh": "发给供应商的采购单",
+      "name": "Purchase Order Generator",
+      "name_zh": "采购订单生成",
+      "slug": "purchase-order"
+    },
+    {
+      "category": "business",
+      "description": "A preliminary invoice for quotes and customs",
+      "description_zh": "用于报价和清关的预开发票",
+      "name": "Proforma Invoice",
+      "name_zh": "形式发票",
+      "slug": "proforma-invoice"
+    },
+    {
+      "category": "business",
+      "description": "Credit notes for refunds and invoice corrections",
+      "description_zh": "用于退款和发票更正的贷记单",
+      "name": "Credit Note",
+      "name_zh": "贷记通知",
+      "slug": "credit-note"
+    },
+    {
+      "category": "business",
+      "description": "Hourly and day rate from your income goal, costs and tax",
+      "description_zh": "按收入目标、成本和税算时薪与日薪",
+      "name": "Freelance Rate Calculator",
+      "name_zh": "自由职业报价",
+      "slug": "freelance-rate-calculator"
+    },
+    {
+      "category": "images",
+      "description": "Lift a handwritten signature off paper as a transparent PNG",
+      "description_zh": "把手写签名从纸上抠成透明 PNG",
+      "name": "Signature Extractor",
+      "name_zh": "提取手写签名",
+      "slug": "signature-extractor"
+    },
+    {
+      "category": "developer",
+      "description": "Campaign URLs with utm_source, medium and campaign",
+      "description_zh": "带 utm_source、medium 和 campaign 的营销链接",
+      "name": "UTM Link Builder",
+      "name_zh": "UTM 链接构建",
+      "slug": "utm-builder"
+    },
+    {
+      "category": "utilities",
+      "description": "Interest on a principal without compounding",
+      "description_zh": "不计复利的利息",
+      "name": "Simple Interest",
+      "name_zh": "单利计算",
+      "slug": "simple-interest"
+    },
+    {
+      "category": "utilities",
+      "description": "Add or remove tax from a price",
+      "description_zh": "给价格加上或去掉税费",
+      "name": "VAT / GST / Sales Tax",
+      "name_zh": "增值税 / GST / 销售税",
+      "slug": "vat-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Monthly payment, total interest and amortization",
+      "description_zh": "月供、总利息和还款计划表",
+      "name": "Mortgage Calculator",
+      "name_zh": "房贷计算",
+      "slug": "mortgage-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "A scannable business card",
+      "description_zh": "可扫描的电子名片",
+      "name": "Contact QR Code (vCard)",
+      "name_zh": "名片二维码（vCard）",
+      "slug": "vcard-qr"
+    },
+    {
+      "category": "utilities",
+      "description": "Code 128, EAN-13, UPC-A, EAN-8 and Code 39",
+      "description_zh": "Code 128、EAN-13、UPC-A、EAN-8 和 Code 39",
+      "name": "Barcode Generator",
+      "name_zh": "条形码生成",
+      "slug": "barcode-generator"
+    },
+    {
+      "category": "utilities",
+      "description": "Money amounts written out for cheques and invoices",
+      "description_zh": "为支票和发票写出的金额大写",
+      "name": "Amount in Words (Cheque Writer)",
+      "name_zh": "金额大写（支票书写）",
+      "slug": "amount-in-words"
+    }
+  ],
+  "data": [
+    {
+      "category": "data",
+      "description": "Explore, profile, clean, chart and export tabular data",
+      "description_zh": "浏览、剖析、清洗、绘图和导出表格数据",
+      "name": "CSV Studio",
+      "name_zh": "CSV 工作台",
+      "slug": "csv-studio"
+    },
+    {
+      "category": "data",
+      "description": "Format, validate, explore and convert JSON",
+      "description_zh": "格式化、校验、浏览和转换 JSON",
+      "name": "JSON Studio",
+      "name_zh": "JSON 工作台",
+      "slug": "json-studio"
+    },
+    {
+      "category": "data",
+      "description": "Beautify or minify JSON with your indentation",
+      "description_zh": "按你指定的缩进美化或压缩 JSON",
+      "name": "JSON Formatter",
+      "name_zh": "JSON 格式化",
+      "slug": "json-formatter"
+    },
+    {
+      "category": "developer",
+      "description": "Synthetic users, orders and more, JSON, CSV, SQL or TypeScript",
+      "description_zh": "生成用户、订单等假数据：JSON、CSV、SQL 或 TypeScript",
+      "name": "Mock Data Generator",
+      "name_zh": "模拟数据生成",
+      "slug": "mock-data-generator"
+    },
+    {
+      "category": "data",
+      "description": "Column types, statistics, distributions and outliers",
+      "description_zh": "列类型、统计、分布和离群值",
+      "name": "CSV Analyzer",
+      "name_zh": "CSV 数据分析",
+      "slug": "csv-analyzer"
+    },
+    {
+      "category": "data",
+      "description": "Trim, dedupe, rename, split and convert columns",
+      "description_zh": "去空格、去重、改名、拆分和转换列",
+      "name": "CSV Cleaner",
+      "name_zh": "CSV 清洗",
+      "slug": "csv-cleaner"
+    },
+    {
+      "category": "data",
+      "description": "Bar, line, histogram, scatter and pie charts",
+      "description_zh": "柱状图、折线图、直方图、散点图和饼图",
+      "name": "CSV Charts",
+      "name_zh": "CSV 画图",
+      "slug": "csv-chart"
+    },
+    {
+      "category": "data",
+      "description": "Count and remove exact duplicate rows",
+      "description_zh": "统计并移除完全重复的行",
+      "name": "Duplicate Row Finder",
+      "name_zh": "查找重复行",
+      "slug": "csv-duplicates"
+    },
+    {
+      "category": "data",
+      "description": "Find empty cells per column at a glance",
+      "description_zh": "一眼看出每列的空单元格",
+      "name": "Missing Value Analyzer",
+      "name_zh": "缺失值分析",
+      "slug": "csv-missing"
+    },
+    {
+      "category": "data",
+      "description": "Split one column into several by a delimiter",
+      "description_zh": "按分隔符把一列拆成多列",
+      "name": "Column Splitter",
+      "name_zh": "拆分列",
+      "slug": "csv-split-column"
+    },
+    {
+      "category": "data",
+      "description": "Join columns into one with a separator",
+      "description_zh": "用分隔符把多列合成一列",
+      "name": "Column Merger",
+      "name_zh": "合并列",
+      "slug": "csv-merge-columns"
+    },
+    {
+      "category": "data",
+      "description": "Sort by any column and filter rows instantly",
+      "description_zh": "按任意列排序，实时筛选行",
+      "name": "Sort & Filter Data",
+      "name_zh": "排序与筛选",
+      "slug": "csv-sort-filter"
+    },
+    {
+      "category": "data",
+      "description": "Turn CSV rows into a JSON array of objects",
+      "description_zh": "把 CSV 行转成 JSON 对象数组",
+      "name": "CSV to JSON",
+      "name_zh": "CSV 转 JSON",
+      "slug": "csv-to-json"
+    },
+    {
+      "category": "data",
+      "description": "Flatten JSON arrays into a spreadsheet",
+      "description_zh": "把 JSON 数组展平成表格",
+      "name": "JSON to CSV",
+      "name_zh": "JSON 转 CSV",
+      "slug": "json-to-csv"
+    },
+    {
+      "category": "data",
+      "description": "Find syntax errors with exact line and column",
+      "description_zh": "精确到行列定位语法错误",
+      "name": "JSON Validator",
+      "name_zh": "JSON 校验",
+      "slug": "json-validator"
+    },
+    {
+      "category": "data",
+      "description": "Collapsible tree view for large documents",
+      "description_zh": "大文档的折叠树视图",
+      "name": "JSON Viewer",
+      "name_zh": "JSON 查看器",
+      "slug": "json-viewer"
+    },
+    {
+      "category": "data",
+      "description": "Infer a JSON Schema from sample data",
+      "description_zh": "从样例数据推断 JSON Schema",
+      "name": "JSON Schema Generator",
+      "name_zh": "JSON Schema 生成",
+      "slug": "json-schema"
+    },
+    {
+      "category": "data",
+      "description": "Compare two JSON documents, key order ignored",
+      "description_zh": "比较两个 JSON 文档，忽略键顺序",
+      "name": "JSON Diff",
+      "name_zh": "JSON 对比",
+      "slug": "json-diff"
+    },
+    {
+      "category": "data",
+      "description": "Tab-separated to comma-separated, with correct quoting",
+      "description_zh": "制表符分隔转逗号分隔，引号正确",
+      "name": "TSV to CSV",
+      "name_zh": "TSV 转 CSV",
+      "slug": "tsv-to-csv"
+    },
+    {
+      "category": "data",
+      "description": "Comma-separated to tab-separated",
+      "description_zh": "逗号分隔转制表符分隔",
+      "name": "CSV to TSV",
+      "name_zh": "CSV 转 TSV",
+      "slug": "csv-to-tsv"
+    },
+    {
+      "category": "data",
+      "description": "Switch between comma, semicolon, tab and pipe",
+      "description_zh": "在逗号、分号、制表符和竖线之间切换",
+      "name": "CSV Delimiter Converter",
+      "name_zh": "CSV 分隔符转换",
+      "slug": "csv-delimiter-converter"
+    },
+    {
+      "category": "data",
+      "description": "Find ragged rows, duplicate headers and parse errors",
+      "description_zh": "找出长短不齐的行、重复表头和解析错误",
+      "name": "CSV Validator",
+      "name_zh": "CSV 校验",
+      "slug": "csv-validator"
+    },
+    {
+      "category": "data",
+      "description": "Normalize quoting, trim cells and fix line endings",
+      "description_zh": "统一引号、去空格并修正换行符",
+      "name": "CSV Formatter",
+      "name_zh": "CSV 格式化",
+      "slug": "csv-formatter"
+    },
+    {
+      "category": "data",
+      "description": "Mean, median, mode, standard deviation, percentiles and outliers",
+      "description_zh": "均值、中位数、众数、标准差、百分位和离群值",
+      "name": "Statistics Calculator",
+      "name_zh": "统计计算器",
+      "slug": "statistics-calculator"
+    },
+    {
+      "category": "data",
+      "description": "Sample and population standard deviation and variance",
+      "description_zh": "样本与总体标准差和方差",
+      "name": "Standard Deviation Calculator",
+      "name_zh": "标准差计算器",
+      "slug": "standard-deviation"
+    },
+    {
+      "category": "data",
+      "description": "Quartiles, IQR and P10–P99",
+      "description_zh": "四分位、IQR 和 P10–P99",
+      "name": "Percentile Calculator",
+      "name_zh": "百分位计算器",
+      "slug": "percentile-calculator"
+    },
+    {
+      "category": "developer",
+      "description": "Convert between YAML and JSON both ways",
+      "description_zh": "YAML 与 JSON 双向转换",
+      "name": "YAML ⇄ JSON",
+      "name_zh": "YAML ⇄ JSON",
+      "slug": "yaml-json"
+    },
+    {
+      "category": "developer",
+      "description": "Remove whitespace and see the size saved",
+      "description_zh": "去掉空白并查看节省的大小",
+      "name": "JSON Minifier",
+      "name_zh": "JSON 压缩",
+      "slug": "json-minifier"
+    },
+    {
+      "category": "developer",
+      "description": "Alphabetize keys at every level",
+      "description_zh": "每一层按键字母序排列",
+      "name": "JSON Sort Keys",
+      "name_zh": "JSON 键排序",
+      "slug": "json-sort-keys"
+    },
+    {
+      "category": "developer",
+      "description": "Nested objects to dot-path keys",
+      "description_zh": "嵌套对象转成点路径键",
+      "name": "JSON Flatten",
+      "name_zh": "JSON 展平",
+      "slug": "json-flatten"
+    },
+    {
+      "category": "developer",
+      "description": "Dot-path keys back to nested JSON",
+      "description_zh": "点路径键还原成嵌套 JSON",
+      "name": "JSON Unflatten",
+      "name_zh": "JSON 还原嵌套",
+      "slug": "json-unflatten"
+    },
+    {
+      "category": "developer",
+      "description": "Turn text into a JSON string literal",
+      "description_zh": "把文本转成 JSON 字符串字面量",
+      "name": "JSON Escape",
+      "name_zh": "JSON 字符串转义",
+      "slug": "json-escape"
+    },
+    {
+      "category": "developer",
+      "description": "Turn a JSON string literal back into text",
+      "description_zh": "把 JSON 字符串字面量还原成文本",
+      "name": "JSON Unescape",
+      "name_zh": "JSON 字符串去转义",
+      "slug": "json-unescape"
+    },
+    {
+      "category": "developer",
+      "description": "Query JSON with $.store.book[*].title and filters",
+      "description_zh": "用 $.store.book[*].title 和过滤器查询 JSON",
+      "name": "JSONPath Tester",
+      "name_zh": "JSONPath 查询",
+      "slug": "json-path"
+    },
+    {
+      "category": "developer",
+      "description": "Generate interfaces from a JSON sample",
+      "description_zh": "从 JSON 样例生成接口",
+      "name": "JSON to TypeScript",
+      "name_zh": "JSON 转 TypeScript",
+      "slug": "json-to-typescript"
+    },
+    {
+      "category": "developer",
+      "description": "INSERT statements (and CREATE TABLE) from CSV",
+      "description_zh": "从 CSV 生成 INSERT 语句（和 CREATE TABLE）",
+      "name": "CSV to SQL INSERT",
+      "name_zh": "CSV 转 SQL INSERT",
+      "slug": "csv-to-sql"
+    },
+    {
+      "category": "developer",
+      "description": "INSERT statements from an array of JSON objects",
+      "description_zh": "从 JSON 对象数组生成 INSERT 语句",
+      "name": "JSON to SQL INSERT",
+      "name_zh": "JSON 转 SQL INSERT",
+      "slug": "json-to-sql"
+    },
+    {
+      "category": "developer",
+      "description": "Synthetic CSV datasets from a schema",
+      "description_zh": "按结构生成假 CSV 数据集",
+      "name": "Mock CSV Generator",
+      "name_zh": "模拟 CSV 生成",
+      "slug": "mock-csv"
+    }
+  ],
+  "design": [
+    {
+      "category": "design",
+      "description": "Pick and convert HEX, RGB, HSL, HSV and OKLCH",
+      "description_zh": "选取并转换 HEX、RGB、HSL、HSV 和 OKLCH",
+      "name": "Color Picker",
+      "name_zh": "颜色选取",
+      "slug": "color-tools"
+    },
+    {
+      "category": "design",
+      "description": "Linear, radial and conic CSS gradients",
+      "description_zh": "线性、径向和锥形 CSS 渐变",
+      "name": "Gradient Generator",
+      "name_zh": "渐变生成",
+      "slug": "gradient-generator"
+    },
+    {
+      "category": "design",
+      "description": "Preview and inspect SVG safely",
+      "description_zh": "安全预览和检视 SVG",
+      "name": "SVG Viewer",
+      "name_zh": "SVG 查看器",
+      "slug": "svg-tools"
+    },
+    {
+      "category": "design",
+      "description": "WCAG 2 contrast ratio for text and UI",
+      "description_zh": "文本和 UI 的 WCAG 2 对比度",
+      "name": "Contrast Checker",
+      "name_zh": "对比度检查",
+      "slug": "contrast-checker"
+    },
+    {
+      "category": "design",
+      "description": "Harmonies, shades, tints and full scales",
+      "description_zh": "和谐色、加深、减淡和完整色阶",
+      "name": "Palette Generator",
+      "name_zh": "配色方案生成",
+      "slug": "palette-generator"
+    },
+    {
+      "category": "design",
+      "description": "Layered CSS box-shadows with live preview",
+      "description_zh": "多层 CSS box-shadow，实时预览",
+      "name": "Shadow Generator",
+      "name_zh": "阴影生成",
+      "slug": "css-shadow"
+    },
+    {
+      "category": "design",
+      "description": "Per-corner border-radius CSS",
+      "description_zh": "逐角设置 border-radius CSS",
+      "name": "Border Radius",
+      "name_zh": "圆角生成",
+      "slug": "border-radius"
+    },
+    {
+      "category": "design",
+      "description": "Modular typographic scale as CSS",
+      "description_zh": "模块化排版字号阶梯（CSS）",
+      "name": "Type Scale",
+      "name_zh": "字号阶梯",
+      "slug": "type-scale"
+    },
+    {
+      "category": "design",
+      "description": "Try heading and body font combinations",
+      "description_zh": "试验标题与正文字体组合",
+      "name": "Font Pairing",
+      "name_zh": "字体搭配",
+      "slug": "font-pairing"
+    },
+    {
+      "category": "design",
+      "description": "Preview local font files and type specimens",
+      "description_zh": "预览本地字体文件和样张",
+      "name": "Font Preview",
+      "name_zh": "字体预览",
+      "slug": "font-inspector"
+    },
+    {
+      "category": "design",
+      "description": "Minify SVG and strip editor metadata",
+      "description_zh": "压缩 SVG 并去掉编辑器元数据",
+      "name": "SVG Optimizer",
+      "name_zh": "SVG 优化",
+      "slug": "svg-optimizer"
+    },
+    {
+      "category": "design",
+      "description": "Rasterize SVG at any size",
+      "description_zh": "按任意尺寸把 SVG 栅格化",
+      "name": "SVG to PNG",
+      "name_zh": "SVG 转 PNG",
+      "slug": "svg-to-png"
+    },
+    {
+      "category": "design",
+      "description": "viewBox, dimensions, elements and safety report",
+      "description_zh": "viewBox、尺寸、元素和安全报告",
+      "name": "SVG Inspector",
+      "name_zh": "SVG 检视",
+      "slug": "svg-inspector"
+    },
+    {
+      "category": "design",
+      "description": "px ⇄ rem and spacing scales as CSS tokens",
+      "description_zh": "px ⇄ rem 和间距阶梯，输出 CSS 变量",
+      "name": "Spacing Calculator",
+      "name_zh": "间距计算",
+      "slug": "spacing-calculator"
+    },
+    {
+      "category": "design",
+      "description": "Layered, 3D and neo-brutal text shadows",
+      "description_zh": "多层、3D 和新粗野风文字阴影",
+      "name": "Text Shadow Generator",
+      "name_zh": "文字阴影生成",
+      "slug": "text-shadow-generator"
+    },
+    {
+      "category": "design",
+      "description": "Frosted-glass cards with backdrop blur",
+      "description_zh": "带背景模糊的磨砂玻璃卡片",
+      "name": "Glassmorphism Generator",
+      "name_zh": "毛玻璃生成",
+      "slug": "glassmorphism-generator"
+    },
+    {
+      "category": "design",
+      "description": "Soft UI surfaces: flat, concave, convex, pressed",
+      "description_zh": "柔和 UI 表面：平面、凹、凸、按下",
+      "name": "Neumorphism Generator",
+      "name_zh": "拟态生成",
+      "slug": "neumorphism-generator"
+    },
+    {
+      "category": "design",
+      "description": "Thick borders, hard shadows and tactile states",
+      "description_zh": "粗边框、硬阴影和按压反馈",
+      "name": "Neo-Brutalism Generator",
+      "name_zh": "新粗野主义生成",
+      "slug": "neo-brutalism-generator"
+    },
+    {
+      "category": "design",
+      "description": "Solid, outline, soft and neo-brutal buttons with hover states",
+      "description_zh": "实心、描边、柔和、新粗野风按钮，带悬停态",
+      "name": "CSS Button Generator",
+      "name_zh": "CSS 按钮生成",
+      "slug": "css-button-generator"
+    },
+    {
+      "category": "design",
+      "description": "Organic blob shapes with pure border-radius",
+      "description_zh": "纯 border-radius 做的有机色块",
+      "name": "CSS Blob Generator",
+      "name_zh": "CSS 有机形状",
+      "slug": "css-blob-generator"
+    },
+    {
+      "category": "design",
+      "description": "Grain texture as a tiny inline SVG",
+      "description_zh": "用微型内联 SVG 做颗粒纹理",
+      "name": "CSS Noise Generator",
+      "name_zh": "CSS 噪点生成",
+      "slug": "css-noise-generator"
+    },
+    {
+      "category": "design",
+      "description": "Fluid font sizes and spacing between two viewport widths",
+      "description_zh": "两个视口宽度之间的流式字号和间距",
+      "name": "CSS clamp() Generator",
+      "name_zh": "CSS clamp() 生成",
+      "slug": "clamp-generator"
+    },
+    {
+      "category": "design",
+      "description": "Font size that scales with the viewport, as clamp()",
+      "description_zh": "随视口缩放的字号，输出 clamp()",
+      "name": "Responsive Font Calculator",
+      "name_zh": "响应式字号计算",
+      "slug": "responsive-font-calculator"
+    },
+    {
+      "category": "design",
+      "description": "See images and palettes as people with color vision deficiencies do",
+      "description_zh": "以色觉障碍者的视角看图片和色板",
+      "name": "Color Blindness Simulator",
+      "name_zh": "色盲模拟器",
+      "slug": "color-blindness-simulator"
+    },
+    {
+      "category": "design",
+      "description": "Wallpapers: mesh, gradients, noise and patterns at any size",
+      "description_zh": "壁纸：网格、渐变、噪点和图案，任意尺寸",
+      "name": "Background Generator",
+      "name_zh": "背景生成器",
+      "slug": "background-generator"
+    },
+    {
+      "category": "design",
+      "description": "Soft, blended multi-color gradients",
+      "description_zh": "柔和融合的多色渐变",
+      "name": "Mesh Gradient Generator",
+      "name_zh": "网格渐变生成",
+      "slug": "mesh-gradient-generator"
+    },
+    {
+      "category": "design",
+      "description": "Dots, grids, stripes, waves, checks and geometric patterns",
+      "description_zh": "圆点、网格、条纹、波浪、方格和几何图案",
+      "name": "Pattern Generator",
+      "name_zh": "图案生成器",
+      "slug": "pattern-generator"
+    },
+    {
+      "category": "design",
+      "description": "Grainy textures as PNG",
+      "description_zh": "颗粒质感纹理，PNG 输出",
+      "name": "Noise Texture Generator",
+      "name_zh": "噪点纹理生成",
+      "slug": "noise-texture-generator"
+    },
+    {
+      "category": "design",
+      "description": "Patterns you can copy as pure CSS backgrounds",
+      "description_zh": "可直接复制为纯 CSS 背景的图案",
+      "name": "CSS Pattern Generator",
+      "name_zh": "CSS 图案生成",
+      "slug": "css-pattern-generator"
+    },
+    {
+      "category": "design",
+      "description": "Pixels to rem and em (and back) for any root size",
+      "description_zh": "按任意根字号把像素转 rem 和 em（及反向）",
+      "name": "px ⇄ rem / em Converter",
+      "name_zh": "px ⇄ rem / em 转换",
+      "slug": "px-to-rem"
+    },
+    {
+      "category": "design",
+      "description": "vw, vh, vmin and vmax to pixels",
+      "description_zh": "vw、vh、vmin 和 vmax 换算成像素",
+      "name": "Viewport Unit Calculator",
+      "name_zh": "视口单位计算",
+      "slug": "viewport-calculator"
+    },
+    {
+      "category": "design",
+      "description": "Snap sizes to an 8-point (or any) grid",
+      "description_zh": "把尺寸对齐到 8 点（或任意）网格",
+      "name": "8px Grid Calculator",
+      "name_zh": "8px 栅格计算",
+      "slug": "grid-calculator"
+    },
+    {
+      "category": "design",
+      "description": "Split a size by φ and build a golden type scale",
+      "description_zh": "按 φ 分割尺寸，构建黄金字号阶梯",
+      "name": "Golden Ratio Calculator",
+      "name_zh": "黄金比例计算",
+      "slug": "golden-ratio"
+    },
+    {
+      "category": "images",
+      "description": "Pull the dominant colors out of an image",
+      "description_zh": "取出一张图片的主色调",
+      "name": "Color Extractor",
+      "name_zh": "提取主色",
+      "slug": "color-extractor"
+    },
+    {
+      "category": "images",
+      "description": "Turn a photo into a CSS-ready palette",
+      "description_zh": "把照片变成可直接用的 CSS 色板",
+      "name": "Palette from Image",
+      "name_zh": "图片取色板",
+      "slug": "image-palette"
+    },
+    {
+      "category": "images",
+      "description": "favicon.ico, PNG favicons, Apple touch and PWA icons from a logo or letter",
+      "description_zh": "从标志或字母生成 favicon.ico、PNG 图标、Apple touch 和 PWA 图标",
+      "name": "Favicon Generator",
+      "name_zh": "网站图标生成",
+      "slug": "favicon-generator"
+    },
+    {
+      "category": "images",
+      "description": "A favicon from a letter, initials or an emoji",
+      "description_zh": "用字母、姓名缩写或 emoji 做网站图标",
+      "name": "Letter / Emoji Favicon",
+      "name_zh": "字母 / Emoji 图标",
+      "slug": "text-favicon"
+    },
+    {
+      "category": "images",
+      "description": "Pack icons or frames into one PNG with CSS and JSON",
+      "description_zh": "把图标或帧打包成一张 PNG，附 CSS 和 JSON",
+      "name": "Sprite Sheet Generator",
+      "name_zh": "雪碧图生成",
+      "slug": "sprite-sheet-generator"
+    },
+    {
+      "category": "images",
+      "description": "Dummy images of any size as PNG, JPG, WebP or SVG",
+      "description_zh": "任意尺寸的占位图，PNG、JPG、WebP 或 SVG",
+      "name": "Placeholder Image Generator",
+      "name_zh": "占位图生成",
+      "slug": "placeholder-image"
+    },
+    {
+      "category": "developer",
+      "description": "Beautify CSS rules and media queries",
+      "description_zh": "美化 CSS 规则和媒体查询",
+      "name": "CSS Formatter",
+      "name_zh": "CSS 格式化",
+      "slug": "css-formatter"
+    },
+    {
+      "category": "developer",
+      "description": "Try CSS against live HTML",
+      "description_zh": "在真实 HTML 上试验 CSS",
+      "name": "CSS Playground",
+      "name_zh": "CSS 演练场",
+      "slug": "css-playground"
+    },
+    {
+      "category": "developer",
+      "description": "Beautiful highlighted code screenshots for slides and posts",
+      "description_zh": "为幻灯片和帖子生成漂亮的代码截图",
+      "name": "Code to Image",
+      "name_zh": "代码转图片",
+      "slug": "code-to-image"
+    },
+    {
+      "category": "text",
+      "description": "Placeholder paragraphs, sentences or words",
+      "description_zh": "占位段落、句子或单词",
+      "name": "Lorem Ipsum",
+      "name_zh": "Lorem Ipsum 占位文本",
+      "slug": "lorem-ipsum"
+    },
+    {
+      "category": "utilities",
+      "description": "Calculate and scale dimensions by ratio",
+      "description_zh": "按比例计算和缩放尺寸",
+      "name": "Aspect Ratio Calculator",
+      "name_zh": "比例计算",
+      "slug": "aspect-ratio"
+    },
+    {
+      "category": "utilities",
+      "description": "Pixels, inches and DPI for printing",
+      "description_zh": "打印时的像素、英寸和 DPI",
+      "name": "DPI & Print Size",
+      "name_zh": "DPI 与打印尺寸",
+      "slug": "dpi-calculator"
+    }
+  ],
+  "developer": [
+    {
+      "category": "developer",
+      "description": "Live matching, capture groups and replace",
+      "description_zh": "实时匹配、捕获组和替换",
+      "name": "Regex Tester",
+      "name_zh": "正则测试",
+      "slug": "regex-tester"
+    },
+    {
+      "category": "developer",
+      "description": "Compare text, JSON or code side by side",
+      "description_zh": "并排比较文本、JSON 或代码",
+      "name": "Diff Checker",
+      "name_zh": "文本对比",
+      "slug": "diff-checker"
+    },
+    {
+      "category": "developer",
+      "description": "Decode header and claims, verify HMAC signatures",
+      "description_zh": "解码头部和声明，验证 HMAC 签名",
+      "name": "JWT Decoder",
+      "name_zh": "JWT 解码",
+      "slug": "jwt-decoder"
+    },
+    {
+      "category": "data",
+      "description": "Beautify or minify JSON with your indentation",
+      "description_zh": "按你指定的缩进美化或压缩 JSON",
+      "name": "JSON Formatter",
+      "name_zh": "JSON 格式化",
+      "slug": "json-formatter"
+    },
+    {
+      "category": "developer",
+      "description": "Generate UUID v4 and time-ordered v7 IDs",
+      "description_zh": "生成 UUID v4 和时间有序的 v7 ID",
+      "name": "UUID Generator",
+      "name_zh": "UUID 生成",
+      "slug": "uuid-generator"
+    },
+    {
+      "category": "developer",
+      "description": "Encode text or files as Base64 and data URLs",
+      "description_zh": "把文本或文件编码为 Base64 和 data URL",
+      "name": "Base64 Encoder",
+      "name_zh": "Base64 编码",
+      "slug": "base64"
+    },
+    {
+      "category": "developer",
+      "description": "Unix time, ISO 8601 and time zones",
+      "description_zh": "Unix 时间、ISO 8601 和时区",
+      "name": "Timestamp Converter",
+      "name_zh": "时间戳转换",
+      "slug": "timestamp-converter"
+    },
+    {
+      "category": "design",
+      "description": "Pick and convert HEX, RGB, HSL, HSV and OKLCH",
+      "description_zh": "选取并转换 HEX、RGB、HSL、HSV 和 OKLCH",
+      "name": "Color Picker",
+      "name_zh": "颜色选取",
+      "slug": "color-tools"
+    },
+    {
+      "category": "developer",
+      "description": "Synthetic users, orders and more, JSON, CSV, SQL or TypeScript",
+      "description_zh": "生成用户、订单等假数据：JSON、CSV、SQL 或 TypeScript",
+      "name": "Mock Data Generator",
+      "name_zh": "模拟数据生成",
+      "slug": "mock-data-generator"
+    },
+    {
+      "category": "design",
+      "description": "WCAG 2 contrast ratio for text and UI",
+      "description_zh": "文本和 UI 的 WCAG 2 对比度",
+      "name": "Contrast Checker",
+      "name_zh": "对比度检查",
+      "slug": "contrast-checker"
+    },
+    {
+      "category": "developer",
+      "description": "Strip utm_, fbclid, gclid and other tracking from links",
+      "description_zh": "去掉链接里的 utm_、fbclid、gclid 等跟踪参数",
+      "name": "URL Cleaner",
+      "name_zh": "链接清理",
+      "slug": "url-cleaner"
+    },
+    {
+      "category": "developer",
+      "description": "Ready-made patterns for emails, URLs, dates and more",
+      "description_zh": "邮箱、URL、日期等现成正则",
+      "name": "Regex Patterns",
+      "name_zh": "常用正则",
+      "slug": "regex-library"
+    },
+    {
+      "category": "developer",
+      "description": "Decode Base64 back to text or a file",
+      "description_zh": "把 Base64 还原成文本或文件",
+      "name": "Base64 Decoder",
+      "name_zh": "Base64 解码",
+      "slug": "base64-decode"
+    },
+    {
+      "category": "developer",
+      "description": "Percent-encode text and parse query strings",
+      "description_zh": "对文本百分号编码并解析查询串",
+      "name": "URL Encoder",
+      "name_zh": "URL 编码",
+      "slug": "url-encoder"
+    },
+    {
+      "category": "developer",
+      "description": "Decode percent-encoded URLs and parameters",
+      "description_zh": "解码百分号编码的 URL 和参数",
+      "name": "URL Decoder",
+      "name_zh": "URL 解码",
+      "slug": "url-decoder"
+    },
+    {
+      "category": "developer",
+      "description": "Escape text as HTML entities",
+      "description_zh": "把文本转成 HTML 实体",
+      "name": "HTML Encoder",
+      "name_zh": "HTML 转义",
+      "slug": "html-entities"
+    },
+    {
+      "category": "developer",
+      "description": "Turn &amp; and &#x27; back into characters",
+      "description_zh": "把 &amp; 和 &#x27; 还原成字符",
+      "name": "HTML Decoder",
+      "name_zh": "HTML 去转义",
+      "slug": "html-decode"
+    },
+    {
+      "category": "developer",
+      "description": "SHA-1, SHA-256, SHA-384, SHA-512 and HMAC",
+      "description_zh": "SHA-1、SHA-256、SHA-384、SHA-512 和 HMAC",
+      "name": "Hash Generator",
+      "name_zh": "哈希生成",
+      "slug": "hash-generator"
+    },
+    {
+      "category": "developer",
+      "description": "Short, URL-safe random IDs with custom alphabets",
+      "description_zh": "短小、URL 安全的随机 ID，可自定义字符集",
+      "name": "Nano ID Generator",
+      "name_zh": "Nano ID 生成",
+      "slug": "nanoid-generator"
+    },
+    {
+      "category": "developer",
+      "description": "Format and highlight SQL for many dialects",
+      "description_zh": "格式化并高亮多种方言的 SQL",
+      "name": "SQL Formatter",
+      "name_zh": "SQL 格式化",
+      "slug": "sql-formatter"
+    },
+    {
+      "category": "developer",
+      "description": "Collapse SQL onto a single line",
+      "description_zh": "把 SQL 压成一行",
+      "name": "SQL Minifier",
+      "name_zh": "SQL 压缩",
+      "slug": "sql-minifier"
+    },
+    {
+      "category": "developer",
+      "description": "Validate and format YAML, convert to JSON",
+      "description_zh": "校验并格式化 YAML，可转 JSON",
+      "name": "YAML Formatter",
+      "name_zh": "YAML 格式化",
+      "slug": "yaml-formatter"
+    },
+    {
+      "category": "developer",
+      "description": "Convert between YAML and JSON both ways",
+      "description_zh": "YAML 与 JSON 双向转换",
+      "name": "YAML ⇄ JSON",
+      "name_zh": "YAML ⇄ JSON",
+      "slug": "yaml-json"
+    },
+    {
+      "category": "developer",
+      "description": "Pretty-print, minify and validate XML",
+      "description_zh": "美化、压缩和校验 XML",
+      "name": "XML Formatter",
+      "name_zh": "XML 格式化",
+      "slug": "xml-formatter"
+    },
+    {
+      "category": "developer",
+      "description": "Check that XML is well-formed",
+      "description_zh": "检查 XML 是否格式良好",
+      "name": "XML Validator",
+      "name_zh": "XML 校验",
+      "slug": "xml-validator"
+    },
+    {
+      "category": "developer",
+      "description": "Explain cron schedules and preview next runs",
+      "description_zh": "解释 cron 计划并预览下次运行",
+      "name": "Cron Expression Helper",
+      "name_zh": "Cron 表达式助手",
+      "slug": "cron-helper"
+    },
+    {
+      "category": "developer",
+      "description": "Every status code with meaning and usage",
+      "description_zh": "所有状态码的含义和用法",
+      "name": "HTTP Status Codes",
+      "name_zh": "HTTP 状态码",
+      "slug": "http-status"
+    },
+    {
+      "category": "developer",
+      "description": "Find the MIME type for an extension, or the reverse",
+      "description_zh": "按扩展名查 MIME 类型，或反过来",
+      "name": "MIME Type Lookup",
+      "name_zh": "MIME 类型查询",
+      "slug": "mime-lookup"
+    },
+    {
+      "category": "developer",
+      "description": "Parse browser, engine, OS and device from a UA string",
+      "description_zh": "从 UA 字符串解析浏览器、内核、系统和设备",
+      "name": "User-Agent Inspector",
+      "name_zh": "User-Agent 解析",
+      "slug": "user-agent"
+    },
+    {
+      "category": "developer",
+      "description": "Screen, features and capabilities of this browser",
+      "description_zh": "当前浏览器的屏幕、特性和能力",
+      "name": "Browser Info",
+      "name_zh": "浏览器信息",
+      "slug": "browser-info"
+    },
+    {
+      "category": "developer",
+      "description": "See key, code and modifiers for any keypress, plus app shortcuts",
+      "description_zh": "查看任意按键的 key、code 和修饰键，含应用快捷键",
+      "name": "Keyboard Inspector",
+      "name_zh": "键盘检测",
+      "slug": "keyboard-tester"
+    },
+    {
+      "category": "developer",
+      "description": "Text to hexadecimal UTF-8 bytes",
+      "description_zh": "文本转十六进制 UTF-8 字节",
+      "name": "Hex Encoder",
+      "name_zh": "十六进制编码",
+      "slug": "hex-encoder"
+    },
+    {
+      "category": "developer",
+      "description": "Hexadecimal bytes back to text",
+      "description_zh": "十六进制字节还原成文本",
+      "name": "Hex Decoder",
+      "name_zh": "十六进制解码",
+      "slug": "hex-decoder"
+    },
+    {
+      "category": "developer",
+      "description": "Text to 8-bit binary and back",
+      "description_zh": "文本与 8 位二进制互转",
+      "name": "Text ⇄ Binary",
+      "name_zh": "文本 ⇄ 二进制",
+      "slug": "binary-converter"
+    },
+    {
+      "category": "developer",
+      "description": "Characters to decimal byte values and back",
+      "description_zh": "字符与十进制字节值互转",
+      "name": "Text ⇄ ASCII Codes",
+      "name_zh": "文本 ⇄ ASCII 码",
+      "slug": "ascii-converter"
+    },
+    {
+      "category": "developer",
+      "description": "Characters to octal byte values",
+      "description_zh": "字符转八进制字节值",
+      "name": "Text ⇄ Octal",
+      "name_zh": "文本 ⇄ 八进制",
+      "slug": "octal-converter"
+    },
+    {
+      "category": "developer",
+      "description": "Text ⇄ \\u escapes, code points and back",
+      "description_zh": "文本与 \\u 转义、码位互转",
+      "name": "Unicode Escape Converter",
+      "name_zh": "Unicode 转义转换",
+      "slug": "unicode-converter"
+    },
+    {
+      "category": "developer",
+      "description": "U+0041 notation for every character",
+      "description_zh": "用 U+0041 记法表示每个字符",
+      "name": "Text ⇄ Unicode Code Points",
+      "name_zh": "文本 ⇄ Unicode 码位",
+      "slug": "code-point-converter"
+    },
+    {
+      "category": "developer",
+      "description": "RFC 4648 Base32 (used by TOTP secrets)",
+      "description_zh": "RFC 4648 Base32（TOTP 密钥用它）",
+      "name": "Base32 Encode / Decode",
+      "name_zh": "Base32 编解码",
+      "slug": "base32-encoder"
+    },
+    {
+      "category": "developer",
+      "description": "The classic letter-rotation cipher",
+      "description_zh": "经典的字母旋转密码",
+      "name": "ROT13",
+      "name_zh": "ROT13",
+      "slug": "rot13"
+    },
+    {
+      "category": "developer",
+      "description": "Text ⇄ Morse code",
+      "description_zh": "文本与摩尔斯电码互转",
+      "name": "Morse Code Translator",
+      "name_zh": "摩尔斯电码",
+      "slug": "morse-code"
+    },
+    {
+      "category": "developer",
+      "description": "Code point, UTF-8/16 bytes and type of every character",
+      "description_zh": "每个字符的码位、UTF-8/16 字节和类别",
+      "name": "Unicode Character Inspector",
+      "name_zh": "Unicode 字符查看",
+      "slug": "unicode-inspector"
+    },
+    {
+      "category": "developer",
+      "description": "Remove whitespace and see the size saved",
+      "description_zh": "去掉空白并查看节省的大小",
+      "name": "JSON Minifier",
+      "name_zh": "JSON 压缩",
+      "slug": "json-minifier"
+    },
+    {
+      "category": "developer",
+      "description": "Alphabetize keys at every level",
+      "description_zh": "每一层按键字母序排列",
+      "name": "JSON Sort Keys",
+      "name_zh": "JSON 键排序",
+      "slug": "json-sort-keys"
+    },
+    {
+      "category": "developer",
+      "description": "Nested objects to dot-path keys",
+      "description_zh": "嵌套对象转成点路径键",
+      "name": "JSON Flatten",
+      "name_zh": "JSON 展平",
+      "slug": "json-flatten"
+    },
+    {
+      "category": "developer",
+      "description": "Dot-path keys back to nested JSON",
+      "description_zh": "点路径键还原成嵌套 JSON",
+      "name": "JSON Unflatten",
+      "name_zh": "JSON 还原嵌套",
+      "slug": "json-unflatten"
+    },
+    {
+      "category": "developer",
+      "description": "Turn text into a JSON string literal",
+      "description_zh": "把文本转成 JSON 字符串字面量",
+      "name": "JSON Escape",
+      "name_zh": "JSON 字符串转义",
+      "slug": "json-escape"
+    },
+    {
+      "category": "developer",
+      "description": "Turn a JSON string literal back into text",
+      "description_zh": "把 JSON 字符串字面量还原成文本",
+      "name": "JSON Unescape",
+      "name_zh": "JSON 字符串去转义",
+      "slug": "json-unescape"
+    },
+    {
+      "category": "developer",
+      "description": "Query JSON with $.store.book[*].title and filters",
+      "description_zh": "用 $.store.book[*].title 和过滤器查询 JSON",
+      "name": "JSONPath Tester",
+      "name_zh": "JSONPath 查询",
+      "slug": "json-path"
+    },
+    {
+      "category": "developer",
+      "description": "Generate interfaces from a JSON sample",
+      "description_zh": "从 JSON 样例生成接口",
+      "name": "JSON to TypeScript",
+      "name_zh": "JSON 转 TypeScript",
+      "slug": "json-to-typescript"
+    },
+    {
+      "category": "developer",
+      "description": "Break a URL into protocol, host, path, query and fragment",
+      "description_zh": "把 URL 拆成协议、主机、路径、查询和片段",
+      "name": "URL Parser",
+      "name_zh": "URL 解析",
+      "slug": "url-parser"
+    },
+    {
+      "category": "developer",
+      "description": "Remove UTM campaign parameters from a link",
+      "description_zh": "去掉链接里的 UTM 营销参数",
+      "name": "UTM Cleaner",
+      "name_zh": "UTM 参数清理",
+      "slug": "utm-cleaner"
+    },
+    {
+      "category": "developer",
+      "description": "Build properly encoded ?key=value strings",
+      "description_zh": "生成编码规范的 ?key=value 字符串",
+      "name": "Query String Builder",
+      "name_zh": "查询串构建",
+      "slug": "query-string-builder"
+    },
+    {
+      "category": "developer",
+      "description": "See every parameter in a URL, decoded",
+      "description_zh": "查看并解码 URL 里的每个参数",
+      "name": "Query String Parser",
+      "name_zh": "查询串解析",
+      "slug": "query-string-parser"
+    },
+    {
+      "category": "developer",
+      "description": "Campaign URLs with utm_source, medium and campaign",
+      "description_zh": "带 utm_source、medium 和 campaign 的营销链接",
+      "name": "UTM Link Builder",
+      "name_zh": "UTM 链接构建",
+      "slug": "utm-builder"
+    },
+    {
+      "category": "developer",
+      "description": "Send GET, POST, PUT, PATCH and DELETE requests from your browser",
+      "description_zh": "在浏览器里发送 GET、POST、PUT、PATCH 和 DELETE 请求",
+      "name": "HTTP Client",
+      "name_zh": "HTTP 客户端",
+      "slug": "http-client"
+    },
+    {
+      "category": "developer",
+      "description": "Turn a cURL command into fetch, Axios, Python, Go or PHP",
+      "description_zh": "把 cURL 命令转成 fetch、Axios、Python、Go 或 PHP",
+      "name": "cURL Converter",
+      "name_zh": "cURL 转换",
+      "slug": "curl-converter"
+    },
+    {
+      "category": "developer",
+      "description": "Build a cURL command from a request form",
+      "description_zh": "按表单生成 cURL 命令",
+      "name": "cURL Generator",
+      "name_zh": "cURL 生成",
+      "slug": "curl-generator"
+    },
+    {
+      "category": "developer",
+      "description": "JavaScript fetch code for any request",
+      "description_zh": "为任意请求生成 JavaScript fetch 代码",
+      "name": "fetch() Code Generator",
+      "name_zh": "fetch() 代码生成",
+      "slug": "fetch-generator"
+    },
+    {
+      "category": "developer",
+      "description": "Axios request code for any request",
+      "description_zh": "为任意请求生成 Axios 请求代码",
+      "name": "Axios Code Generator",
+      "name_zh": "Axios 代码生成",
+      "slug": "axios-generator"
+    },
+    {
+      "category": "developer",
+      "description": "HTTPie commands for any request",
+      "description_zh": "为任意请求生成 HTTPie 命令",
+      "name": "HTTPie Command Generator",
+      "name_zh": "HTTPie 命令生成",
+      "slug": "httpie-generator"
+    },
+    {
+      "category": "developer",
+      "description": "What every common request and response header does",
+      "description_zh": "常用请求与响应头的作用详解",
+      "name": "HTTP Headers Reference",
+      "name_zh": "HTTP 头参考",
+      "slug": "http-headers-reference"
+    },
+    {
+      "category": "developer",
+      "description": "Everyday git commands, with undo recipes",
+      "description_zh": "日常 git 命令，附撤销方法",
+      "name": "Git Command Reference",
+      "name_zh": "Git 命令参考",
+      "slug": "git-commands"
+    },
+    {
+      "category": "developer",
+      "description": "All 128 ASCII characters with decimal, hex, octal and binary",
+      "description_zh": "全部 128 个 ASCII 字符及十进制、十六进制、八进制、二进制",
+      "name": "ASCII Table",
+      "name_zh": "ASCII 表",
+      "slug": "ascii-table"
+    },
+    {
+      "category": "developer",
+      "description": "Combine templates for Node, Python, Go, Rust, Next.js, IDEs and OSes",
+      "description_zh": "组合 Node、Python、Go、Rust、Next.js、IDE 和系统的模板",
+      "name": "Gitignore Generator",
+      "name_zh": ".gitignore 生成",
+      "slug": "gitignore-generator"
+    },
+    {
+      "category": "developer",
+      "description": "Well-formed commit messages with type, scope and breaking changes",
+      "description_zh": "含类型、范围和破坏性变更的规范 commit message",
+      "name": "Conventional Commit Builder",
+      "name_zh": "规范提交信息生成",
+      "slug": "conventional-commit"
+    },
+    {
+      "category": "developer",
+      "description": "Clean branch names from a ticket and description",
+      "description_zh": "按工单和描述生成整洁的分支名",
+      "name": "Git Branch Name Generator",
+      "name_zh": "Git 分支名生成",
+      "slug": "git-branch-name"
+    },
+    {
+      "category": "developer",
+      "description": "Parse, compare and bump versions; check npm ranges",
+      "description_zh": "解析、比较、递增版本，检查 npm 版本范围",
+      "name": "SemVer Calculator",
+      "name_zh": "SemVer 版本计算",
+      "slug": "semver-calculator"
+    },
+    {
+      "category": "developer",
+      "description": "Major, minor, patch, pre-release and build parts",
+      "description_zh": "主版本、次版本、修订、预发布和构建部分",
+      "name": "SemVer Parser",
+      "name_zh": "SemVer 解析",
+      "slug": "semver-parser"
+    },
+    {
+      "category": "developer",
+      "description": "Owner, repo, branch and path, plus raw, clone and ZIP links",
+      "description_zh": "属主、仓库、分支和路径，附 raw、clone 和 ZIP 链接",
+      "name": "GitHub URL Parser",
+      "name_zh": "GitHub 链接解析",
+      "slug": "github-url-parser"
+    },
+    {
+      "category": "developer",
+      "description": "INSERT statements (and CREATE TABLE) from CSV",
+      "description_zh": "从 CSV 生成 INSERT 语句（和 CREATE TABLE）",
+      "name": "CSV to SQL INSERT",
+      "name_zh": "CSV 转 SQL INSERT",
+      "slug": "csv-to-sql"
+    },
+    {
+      "category": "developer",
+      "description": "INSERT statements from an array of JSON objects",
+      "description_zh": "从 JSON 对象数组生成 INSERT 语句",
+      "name": "JSON to SQL INSERT",
+      "name_zh": "JSON 转 SQL INSERT",
+      "slug": "json-to-sql"
+    },
+    {
+      "category": "developer",
+      "description": "Batch INSERTs for PostgreSQL, MySQL, SQLite and SQL Server",
+      "description_zh": "为 PostgreSQL、MySQL、SQLite 和 SQL Server 批量生成 INSERT",
+      "name": "SQL INSERT Generator",
+      "name_zh": "SQL INSERT 生成",
+      "slug": "sql-insert-generator"
+    },
+    {
+      "category": "developer",
+      "description": "Turn a list of values into IN (…)",
+      "description_zh": "把值列表变成 IN (…)",
+      "name": "SQL IN Clause Generator",
+      "name_zh": "SQL IN 子句生成",
+      "slug": "sql-in-clause"
+    },
+    {
+      "category": "developer",
+      "description": "Synthetic JSON records from a schema",
+      "description_zh": "按结构生成假 JSON 记录",
+      "name": "Mock JSON Generator",
+      "name_zh": "模拟 JSON 生成",
+      "slug": "mock-json"
+    },
+    {
+      "category": "developer",
+      "description": "Synthetic CSV datasets from a schema",
+      "description_zh": "按结构生成假 CSV 数据集",
+      "name": "Mock CSV Generator",
+      "name_zh": "模拟 CSV 生成",
+      "slug": "mock-csv"
+    },
+    {
+      "category": "developer",
+      "description": "Beautify HTML with consistent indentation",
+      "description_zh": "统一缩进美化 HTML",
+      "name": "HTML Formatter",
+      "name_zh": "HTML 格式化",
+      "slug": "html-formatter"
+    },
+    {
+      "category": "developer",
+      "description": "Remove whitespace and comments from HTML",
+      "description_zh": "去除 HTML 空白和注释",
+      "name": "HTML Minifier",
+      "name_zh": "HTML 压缩",
+      "slug": "html-minifier"
+    },
+    {
+      "category": "developer",
+      "description": "Beautify CSS rules and media queries",
+      "description_zh": "美化 CSS 规则和媒体查询",
+      "name": "CSS Formatter",
+      "name_zh": "CSS 格式化",
+      "slug": "css-formatter"
+    },
+    {
+      "category": "developer",
+      "description": "Smaller CSS with strings and comments handled safely",
+      "description_zh": "安全处理字符串和注释，让 CSS 更小",
+      "name": "CSS Minifier",
+      "name_zh": "CSS 压缩",
+      "slug": "css-minifier"
+    },
+    {
+      "category": "developer",
+      "description": "Write code and see it run in a locked-down sandbox",
+      "description_zh": "写代码并在受限沙箱里实时运行",
+      "name": "HTML / CSS / JS Playground",
+      "name_zh": "HTML / CSS / JS 演练场",
+      "slug": "html-playground"
+    },
+    {
+      "category": "developer",
+      "description": "Try CSS against live HTML",
+      "description_zh": "在真实 HTML 上试验 CSS",
+      "name": "CSS Playground",
+      "name_zh": "CSS 演练场",
+      "slug": "css-playground"
+    },
+    {
+      "category": "developer",
+      "description": "Run JavaScript with a console, no network access",
+      "description_zh": "带控制台运行 JavaScript，无网络访问",
+      "name": "JavaScript Playground",
+      "name_zh": "JavaScript 演练场",
+      "slug": "javascript-playground"
+    },
+    {
+      "category": "developer",
+      "description": "Escape special characters so text matches literally",
+      "description_zh": "转义特殊字符，让文本按字面匹配",
+      "name": "Regex Escape",
+      "name_zh": "正则转义",
+      "slug": "regex-escape"
+    },
+    {
+      "category": "developer",
+      "description": "Split text on a regular expression",
+      "description_zh": "按正则切分文本",
+      "name": "Regex Splitter",
+      "name_zh": "正则拆分",
+      "slug": "regex-splitter"
+    },
+    {
+      "category": "developer",
+      "description": "Pull every match or capture group into a list",
+      "description_zh": "把所有匹配或捕获组提取成列表",
+      "name": "Regex Match Extractor",
+      "name_zh": "正则提取",
+      "slug": "regex-match-extractor"
+    },
+    {
+      "category": "developer",
+      "description": "Sign JWTs with HS256, RS256, PS256, ES256 or EdDSA",
+      "description_zh": "用 HS256、RS256、PS256、ES256 或 EdDSA 签发 JWT",
+      "name": "JWT Generator / Signer",
+      "name_zh": "JWT 生成 / 签名",
+      "slug": "jwt-generator"
+    },
+    {
+      "category": "developer",
+      "description": "Network, broadcast, host range and mask for any IPv4 CIDR",
+      "description_zh": "任意 IPv4 CIDR 的网络、广播、主机范围和掩码",
+      "name": "Subnet / CIDR Calculator",
+      "name_zh": "子网 / CIDR 计算",
+      "slug": "subnet-calculator"
+    },
+    {
+      "category": "developer",
+      "description": "Divide a network into equal smaller subnets",
+      "description_zh": "把一个网络均分成更小的子网",
+      "name": "Subnet Splitter",
+      "name_zh": "子网划分",
+      "slug": "cidr-splitter"
+    },
+    {
+      "category": "developer",
+      "description": "The smallest set of CIDR blocks covering a range",
+      "description_zh": "覆盖该范围的最少 CIDR 块",
+      "name": "IP Range to CIDR",
+      "name_zh": "IP 范围转 CIDR",
+      "slug": "ip-range-to-cidr"
+    },
+    {
+      "category": "developer",
+      "description": "Compress, expand and analyse IPv6 addresses and prefixes",
+      "description_zh": "压缩、展开并分析 IPv6 地址和前缀",
+      "name": "IPv6 Calculator",
+      "name_zh": "IPv6 计算",
+      "slug": "ipv6-calculator"
+    },
+    {
+      "category": "developer",
+      "description": "IPv4 as integer, hex, binary and IPv4-mapped IPv6",
+      "description_zh": "IPv4 转整数、十六进制、二进制和 IPv4 映射 IPv6",
+      "name": "IP Address Converter",
+      "name_zh": "IP 地址转换",
+      "slug": "ip-converter"
+    },
+    {
+      "category": "developer",
+      "description": "Unix permissions: checkboxes, octal, symbolic and umask",
+      "description_zh": "Unix 权限：勾选框、八进制、符号和 umask",
+      "name": "chmod Calculator",
+      "name_zh": "chmod 权限计算",
+      "slug": "chmod-calculator"
+    },
+    {
+      "category": "developer",
+      "description": "Beautiful highlighted code screenshots for slides and posts",
+      "description_zh": "为幻灯片和帖子生成漂亮的代码截图",
+      "name": "Code to Image",
+      "name_zh": "代码转图片",
+      "slug": "code-to-image"
+    },
+    {
+      "category": "images",
+      "description": "favicon.ico, PNG favicons, Apple touch and PWA icons from a logo or letter",
+      "description_zh": "从标志或字母生成 favicon.ico、PNG 图标、Apple touch 和 PWA 图标",
+      "name": "Favicon Generator",
+      "name_zh": "网站图标生成",
+      "slug": "favicon-generator"
+    },
+    {
+      "category": "images",
+      "description": "Every iOS and Android launcher icon size from one image",
+      "description_zh": "一张图生成 iOS 和 Android 全套启动图标",
+      "name": "App Icon Generator",
+      "name_zh": "App 图标生成",
+      "slug": "app-icon-generator"
+    },
+    {
+      "category": "images",
+      "description": "Pack icons or frames into one PNG with CSS and JSON",
+      "description_zh": "把图标或帧打包成一张 PNG，附 CSS 和 JSON",
+      "name": "Sprite Sheet Generator",
+      "name_zh": "雪碧图生成",
+      "slug": "sprite-sheet-generator"
+    },
+    {
+      "category": "images",
+      "description": "Dummy images of any size as PNG, JPG, WebP or SVG",
+      "description_zh": "任意尺寸的占位图，PNG、JPG、WebP 或 SVG",
+      "name": "Placeholder Image Generator",
+      "name_zh": "占位图生成",
+      "slug": "placeholder-image"
+    },
+    {
+      "category": "images",
+      "description": "Encode an image as a Base64 data URI for HTML or CSS",
+      "description_zh": "把图片编码成 Base64 data URI，供 HTML 或 CSS 用",
+      "name": "Image to Base64",
+      "name_zh": "图片转 Base64",
+      "slug": "image-to-base64"
+    },
+    {
+      "category": "pdf",
+      "description": "Print sanitized HTML as a PDF via your browser",
+      "description_zh": "经浏览器把净化后的 HTML 打印成 PDF",
+      "name": "HTML to PDF",
+      "name_zh": "HTML 转 PDF",
+      "slug": "html-to-pdf"
+    },
+    {
+      "category": "data",
+      "description": "Format, validate, explore and convert JSON",
+      "description_zh": "格式化、校验、浏览和转换 JSON",
+      "name": "JSON Studio",
+      "name_zh": "JSON 工作台",
+      "slug": "json-studio"
+    },
+    {
+      "category": "data",
+      "description": "Find syntax errors with exact line and column",
+      "description_zh": "精确到行列定位语法错误",
+      "name": "JSON Validator",
+      "name_zh": "JSON 校验",
+      "slug": "json-validator"
+    },
+    {
+      "category": "data",
+      "description": "Collapsible tree view for large documents",
+      "description_zh": "大文档的折叠树视图",
+      "name": "JSON Viewer",
+      "name_zh": "JSON 查看器",
+      "slug": "json-viewer"
+    },
+    {
+      "category": "data",
+      "description": "Infer a JSON Schema from sample data",
+      "description_zh": "从样例数据推断 JSON Schema",
+      "name": "JSON Schema Generator",
+      "name_zh": "JSON Schema 生成",
+      "slug": "json-schema"
+    },
+    {
+      "category": "data",
+      "description": "Compare two JSON documents, key order ignored",
+      "description_zh": "比较两个 JSON 文档，忽略键顺序",
+      "name": "JSON Diff",
+      "name_zh": "JSON 对比",
+      "slug": "json-diff"
+    },
+    {
+      "category": "utilities",
+      "description": "Current epoch time and conversions",
+      "description_zh": "当前纪元时间和各种换算",
+      "name": "Unix Timestamp",
+      "name_zh": "Unix 时间戳",
+      "slug": "unix-timestamp"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to camelCase",
+      "description_zh": "把文本转成 camelCase",
+      "name": "camelCase",
+      "name_zh": "camelCase 转换",
+      "slug": "camel-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to PascalCase",
+      "description_zh": "把文本转成 PascalCase",
+      "name": "PascalCase",
+      "name_zh": "PascalCase 转换",
+      "slug": "pascal-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to snake_case",
+      "description_zh": "把文本转成 snake_case",
+      "name": "snake_case",
+      "name_zh": "snake_case 转换",
+      "slug": "snake-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to kebab-case",
+      "description_zh": "把文本转成 kebab-case",
+      "name": "kebab-case",
+      "name_zh": "kebab-case 转换",
+      "slug": "kebab-case"
+    },
+    {
+      "category": "text",
+      "description": "Turn titles into clean URL slugs",
+      "description_zh": "把标题变成干净的 URL slug",
+      "name": "Slug Generator",
+      "name_zh": "URL 别名生成",
+      "slug": "slug-generator"
+    },
+    {
+      "category": "text",
+      "description": "Reveal tabs, NBSPs and invisible characters",
+      "description_zh": "显示制表符、NBSP 和不可见字符",
+      "name": "Whitespace Visualizer",
+      "name_zh": "空白字符可视化",
+      "slug": "whitespace-visualizer"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to CONSTANT_CASE",
+      "description_zh": "把文本转成 CONSTANT_CASE",
+      "name": "CONSTANT_CASE",
+      "name_zh": "CONSTANT_CASE 转换",
+      "slug": "constant-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to dot.case",
+      "description_zh": "把文本转成 dot.case",
+      "name": "dot.case",
+      "name_zh": "dot.case 转换",
+      "slug": "dot-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to path/case",
+      "description_zh": "把文本转成 path/case",
+      "name": "path/case",
+      "name_zh": "path/case 转换",
+      "slug": "path-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to lowercase",
+      "description_zh": "把文本转成小写",
+      "name": "lowercase",
+      "name_zh": "转小写",
+      "slug": "lowercase"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to UPPERCASE",
+      "description_zh": "把文本转成大写",
+      "name": "UPPERCASE",
+      "name_zh": "转大写",
+      "slug": "uppercase"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to Title Case",
+      "description_zh": "把文本转成 Title Case",
+      "name": "Title Case",
+      "name_zh": "每词首字母大写",
+      "slug": "title-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to Sentence case",
+      "description_zh": "把文本转成 Sentence case",
+      "name": "Sentence case",
+      "name_zh": "句首大写",
+      "slug": "sentence-case"
+    },
+    {
+      "category": "design",
+      "description": "Fluid font sizes and spacing between two viewport widths",
+      "description_zh": "两个视口宽度之间的流式字号和间距",
+      "name": "CSS clamp() Generator",
+      "name_zh": "CSS clamp() 生成",
+      "slug": "clamp-generator"
+    },
+    {
+      "category": "files",
+      "description": "Raw bytes of any file in hex and ASCII, with search and an inspector",
+      "description_zh": "任意文件的原始字节，十六进制加 ASCII，可搜索可检视",
+      "name": "Hex Viewer",
+      "name_zh": "十六进制查看器",
+      "slug": "hex-viewer"
+    },
+    {
+      "category": "design",
+      "description": "Pixels to rem and em (and back) for any root size",
+      "description_zh": "按任意根字号把像素转 rem 和 em（及反向）",
+      "name": "px ⇄ rem / em Converter",
+      "name_zh": "px ⇄ rem / em 转换",
+      "slug": "px-to-rem"
+    },
+    {
+      "category": "design",
+      "description": "vw, vh, vmin and vmax to pixels",
+      "description_zh": "vw、vh、vmin 和 vmax 换算成像素",
+      "name": "Viewport Unit Calculator",
+      "name_zh": "视口单位计算",
+      "slug": "viewport-calculator"
+    },
+    {
+      "category": "design",
+      "description": "Snap sizes to an 8-point (or any) grid",
+      "description_zh": "把尺寸对齐到 8 点（或任意）网格",
+      "name": "8px Grid Calculator",
+      "name_zh": "8px 栅格计算",
+      "slug": "grid-calculator"
+    },
+    {
+      "category": "design",
+      "description": "Split a size by φ and build a golden type scale",
+      "description_zh": "按 φ 分割尺寸，构建黄金字号阶梯",
+      "name": "Golden Ratio Calculator",
+      "name_zh": "黄金比例计算",
+      "slug": "golden-ratio"
+    },
+    {
+      "category": "utilities",
+      "description": "Binary, octal, decimal, hex and any base 2–36, any size",
+      "description_zh": "二进制、八进制、十进制、十六进制及 2–36 任意进制",
+      "name": "Number Base Converter",
+      "name_zh": "进制转换",
+      "slug": "number-base-converter"
+    },
+    {
+      "category": "security",
+      "description": "Random strings from any character set",
+      "description_zh": "用任意字符集生成随机字符串",
+      "name": "Random String Generator",
+      "name_zh": "随机字符串生成",
+      "slug": "random-string"
+    },
+    {
+      "category": "security",
+      "description": "256-bit keys as hex, Base64 or Base64URL",
+      "description_zh": "256 位密钥，hex、Base64 或 Base64URL",
+      "name": "Secret Key Generator",
+      "name_zh": "密钥生成",
+      "slug": "secret-generator"
+    },
+    {
+      "category": "security",
+      "description": "SHA-256, SHA-384, SHA-512 and SHA-1 of any file, verify downloads",
+      "description_zh": "任意文件的 SHA-256、SHA-384、SHA-512 和 SHA-1，验证下载",
+      "name": "File Hash / Checksum",
+      "name_zh": "文件哈希 / 校验和",
+      "slug": "file-hash"
+    },
+    {
+      "category": "security",
+      "description": "Live authenticator codes from a secret or otpauth:// link, plus setup QR codes",
+      "description_zh": "从密钥或 otpauth:// 链接生成实时验证码，附设置二维码",
+      "name": "2FA Code Generator (TOTP)",
+      "name_zh": "两步验证码（TOTP）",
+      "slug": "totp-generator"
+    },
+    {
+      "category": "security",
+      "description": "Ed25519, RSA and ECDSA keys as OpenSSH, PEM and JWK",
+      "description_zh": "Ed25519、RSA 和 ECDSA 密钥，OpenSSH、PEM 和 JWK 格式",
+      "name": "Key Pair Generator",
+      "name_zh": "密钥对生成",
+      "slug": "key-pair-generator"
+    },
+    {
+      "category": "security",
+      "description": "id_ed25519 / id_rsa key pairs ready for ~/.ssh and GitHub",
+      "description_zh": "可直接放进 ~/.ssh 和 GitHub 的 id_ed25519 / id_rsa 密钥对",
+      "name": "SSH Key Generator",
+      "name_zh": "SSH 密钥生成",
+      "slug": "ssh-key-generator"
+    },
+    {
+      "category": "security",
+      "description": "2048–4096-bit RSA keys in PEM (SPKI / PKCS#8)",
+      "description_zh": "2048–4096 位 RSA 密钥，PEM（SPKI / PKCS#8）",
+      "name": "RSA Key Generator",
+      "name_zh": "RSA 密钥生成",
+      "slug": "rsa-key-generator"
+    },
+    {
+      "category": "social",
+      "description": "Link-preview images for websites and blogs",
+      "description_zh": "为网站和博客生成链接预览图",
+      "name": "Open Graph Image (1200×630)",
+      "name_zh": "Open Graph 分享图（1200×630）",
+      "slug": "og-image-maker"
+    }
+  ],
+  "files": [
+    {
+      "category": "files",
+      "description": "Type, signature, metadata and hex for any file",
+      "description_zh": "任意文件的类型、签名、元数据和十六进制",
+      "name": "File Inspector",
+      "name_zh": "文件检视",
+      "slug": "file-inspector"
+    },
+    {
+      "category": "files",
+      "description": "Browse a ZIP and extract selected files",
+      "description_zh": "浏览 ZIP 并按需解压文件",
+      "name": "ZIP Extractor",
+      "name_zh": "ZIP 解压",
+      "slug": "zip-tool"
+    },
+    {
+      "category": "files",
+      "description": "Resize, convert and compress many images to a ZIP",
+      "description_zh": "缩放、转换、压缩大量图片并打包成 ZIP",
+      "name": "Batch Image Processor",
+      "name_zh": "批量图片处理",
+      "slug": "batch-images"
+    },
+    {
+      "category": "files",
+      "description": "Bundle files and folders into a ZIP",
+      "description_zh": "把文件和文件夹打包成 ZIP",
+      "name": "ZIP Creator",
+      "name_zh": "ZIP 打包",
+      "slug": "zip-create"
+    },
+    {
+      "category": "files",
+      "description": "Identify a file by its contents, not its name",
+      "description_zh": "按内容而不是文件名识别文件",
+      "name": "File Type Detector",
+      "name_zh": "文件类型识别",
+      "slug": "file-type-detector"
+    },
+    {
+      "category": "files",
+      "description": "See what takes up space in a folder",
+      "description_zh": "看看是什么占用了空间",
+      "name": "File Size Analyzer",
+      "name_zh": "文件夹体积分析",
+      "slug": "file-size-analyzer"
+    },
+    {
+      "category": "files",
+      "description": "Rename many files with patterns, then download as ZIP",
+      "description_zh": "按规则批量改名，打包成 ZIP 下载",
+      "name": "Batch Rename",
+      "name_zh": "批量重命名",
+      "slug": "batch-rename"
+    },
+    {
+      "category": "files",
+      "description": "Find identical files by content hash",
+      "description_zh": "按内容哈希找出完全相同的文件",
+      "name": "Duplicate File Finder",
+      "name_zh": "查找重复文件",
+      "slug": "duplicate-files"
+    },
+    {
+      "category": "files",
+      "description": "Check whether two files are byte-for-byte identical",
+      "description_zh": "检查两个文件是否逐字节一致",
+      "name": "File Compare",
+      "name_zh": "文件对比",
+      "slug": "file-compare"
+    },
+    {
+      "category": "files",
+      "description": "Count files by type across a dropped folder",
+      "description_zh": "统计拖入文件夹里各类文件的数量",
+      "name": "Folder Overview",
+      "name_zh": "文件夹概览",
+      "slug": "folder-inspector"
+    },
+    {
+      "category": "files",
+      "description": "Look inside ZIP files without extracting",
+      "description_zh": "不解压直接查看 ZIP 内容",
+      "name": "Archive Browser",
+      "name_zh": "压缩包浏览",
+      "slug": "zip-browser"
+    },
+    {
+      "category": "files",
+      "description": "Raw bytes of any file in hex and ASCII, with search and an inspector",
+      "description_zh": "任意文件的原始字节，十六进制加 ASCII，可搜索可检视",
+      "name": "Hex Viewer",
+      "name_zh": "十六进制查看器",
+      "slug": "hex-viewer"
+    },
+    {
+      "category": "images",
+      "description": "Lay out many images in a captioned grid",
+      "description_zh": "把多张图片排成带说明的网格",
+      "name": "Contact Sheet",
+      "name_zh": "缩略图总览页",
+      "slug": "contact-sheet"
+    },
+    {
+      "category": "developer",
+      "description": "Find the MIME type for an extension, or the reverse",
+      "description_zh": "按扩展名查 MIME 类型，或反过来",
+      "name": "MIME Type Lookup",
+      "name_zh": "MIME 类型查询",
+      "slug": "mime-lookup"
+    },
+    {
+      "category": "security",
+      "description": "SHA-256, SHA-384, SHA-512 and SHA-1 of any file, verify downloads",
+      "description_zh": "任意文件的 SHA-256、SHA-384、SHA-512 和 SHA-1，验证下载",
+      "name": "File Hash / Checksum",
+      "name_zh": "文件哈希 / 校验和",
+      "slug": "file-hash"
+    },
+    {
+      "category": "security",
+      "description": "Lock any file with a password (AES-256-GCM)",
+      "description_zh": "用密码锁住任意文件（AES-256-GCM）",
+      "name": "Encrypt File",
+      "name_zh": "文件加密",
+      "slug": "encrypt-file"
+    },
+    {
+      "category": "security",
+      "description": "Open a .enc file encrypted with Encrypt File",
+      "description_zh": "打开“文件加密”生成的 .enc 文件",
+      "name": "Decrypt File",
+      "name_zh": "文件解密",
+      "slug": "decrypt-file"
+    }
+  ],
+  "images": [
+    {
+      "category": "images",
+      "description": "Crop, adjust, filter, annotate and layer photos",
+      "description_zh": "裁剪、调整、滤镜、标注和图层处理照片",
+      "name": "Photo Editor",
+      "name_zh": "图片编辑器",
+      "slug": "photo-editor"
+    },
+    {
+      "category": "images",
+      "description": "Frame screenshots with backgrounds, shadows and annotations",
+      "description_zh": "给截图加背景、阴影和标注边框",
+      "name": "Screenshot Studio",
+      "name_zh": "截图美化",
+      "slug": "screenshot-studio"
+    },
+    {
+      "category": "images",
+      "description": "Make images smaller with a live quality preview",
+      "description_zh": "实时预览质量，把图片体积压小",
+      "name": "Image Compressor",
+      "name_zh": "图片压缩",
+      "slug": "image-compress"
+    },
+    {
+      "category": "images",
+      "description": "Convert between PNG, JPEG, WebP and AVIF",
+      "description_zh": "在 PNG、JPEG、WebP 和 AVIF 之间转换",
+      "name": "Image Converter",
+      "name_zh": "图片格式转换",
+      "slug": "image-convert"
+    },
+    {
+      "category": "images",
+      "description": "Resize by pixels or percentage with aspect lock",
+      "description_zh": "按像素或百分比缩放，可锁定比例",
+      "name": "Image Resizer",
+      "name_zh": "图片修改尺寸",
+      "slug": "image-resize"
+    },
+    {
+      "category": "pdf",
+      "description": "Render pages to PNG or JPEG at any DPI",
+      "description_zh": "以任意 DPI 把页面渲染成 PNG 或 JPEG",
+      "name": "PDF to Images",
+      "name_zh": "PDF 转图片",
+      "slug": "pdf-to-images"
+    },
+    {
+      "category": "images",
+      "description": "Strip EXIF and GPS data without re-encoding",
+      "description_zh": "不重编码，直接抹掉 EXIF 和 GPS 信息",
+      "name": "Remove Metadata",
+      "name_zh": "清除图片元数据",
+      "slug": "remove-metadata"
+    },
+    {
+      "category": "pdf",
+      "description": "Combine images into a single PDF",
+      "description_zh": "把多张图片合成一个 PDF",
+      "name": "Images to PDF",
+      "name_zh": "图片转 PDF",
+      "slug": "images-to-pdf"
+    },
+    {
+      "category": "images",
+      "description": "Crop to any aspect ratio, then export",
+      "description_zh": "裁剪成任意比例后导出",
+      "name": "Image Cropper",
+      "name_zh": "图片裁剪",
+      "slug": "image-crop"
+    },
+    {
+      "category": "images",
+      "description": "Rotate, flip and straighten images",
+      "description_zh": "旋转、镜像和校正图片",
+      "name": "Image Rotator",
+      "name_zh": "图片旋转翻转",
+      "slug": "image-rotate"
+    },
+    {
+      "category": "images",
+      "description": "Inspect EXIF, camera, GPS and dimensions",
+      "description_zh": "查看 EXIF、相机、GPS 和尺寸",
+      "name": "Image Metadata",
+      "name_zh": "查看图片信息",
+      "slug": "image-metadata"
+    },
+    {
+      "category": "images",
+      "description": "One-click WebP optimization for the web",
+      "description_zh": "面向网页的一键 WebP 优化",
+      "name": "Image Optimizer",
+      "name_zh": "图片一键优化",
+      "slug": "image-optimizer"
+    },
+    {
+      "category": "images",
+      "description": "Resize dozens of images at once",
+      "description_zh": "一次缩放几十张图片",
+      "name": "Batch Resize",
+      "name_zh": "批量修改尺寸",
+      "slug": "batch-resize"
+    },
+    {
+      "category": "images",
+      "description": "Convert many images to one format",
+      "description_zh": "把大量图片转成同一种格式",
+      "name": "Batch Converter",
+      "name_zh": "批量格式转换",
+      "slug": "batch-convert"
+    },
+    {
+      "category": "images",
+      "description": "Compress a whole folder of images",
+      "description_zh": "压缩整个文件夹的图片",
+      "name": "Batch Compressor",
+      "name_zh": "批量压缩图片",
+      "slug": "batch-compress"
+    },
+    {
+      "category": "images",
+      "description": "Hide faces, names and numbers before sharing",
+      "description_zh": "分享前遮住人脸、姓名和号码",
+      "name": "Blur & Redact",
+      "name_zh": "打码与脱敏",
+      "slug": "image-redact"
+    },
+    {
+      "category": "images",
+      "description": "Pixelate selected areas of an image",
+      "description_zh": "对选定区域打马赛克",
+      "name": "Pixelate",
+      "name_zh": "图片马赛克",
+      "slug": "image-pixelate"
+    },
+    {
+      "category": "images",
+      "description": "Cut an image into a grid of tiles",
+      "description_zh": "把图片切成网格小块",
+      "name": "Image Splitter",
+      "name_zh": "图片切分",
+      "slug": "image-split"
+    },
+    {
+      "category": "images",
+      "description": "Join images side by side or stacked",
+      "description_zh": "横向或纵向拼接多张图片",
+      "name": "Image Combiner",
+      "name_zh": "图片拼接",
+      "slug": "image-combine"
+    },
+    {
+      "category": "images",
+      "description": "Lay out many images in a captioned grid",
+      "description_zh": "把多张图片排成带说明的网格",
+      "name": "Contact Sheet",
+      "name_zh": "缩略图总览页",
+      "slug": "contact-sheet"
+    },
+    {
+      "category": "images",
+      "description": "Pull the dominant colors out of an image",
+      "description_zh": "取出一张图片的主色调",
+      "name": "Color Extractor",
+      "name_zh": "提取主色",
+      "slug": "color-extractor"
+    },
+    {
+      "category": "images",
+      "description": "Turn a photo into a CSS-ready palette",
+      "description_zh": "把照片变成可直接用的 CSS 色板",
+      "name": "Palette from Image",
+      "name_zh": "图片取色板",
+      "slug": "image-palette"
+    },
+    {
+      "category": "images",
+      "description": "Width, height, aspect ratio and megapixels",
+      "description_zh": "宽、高、比例和百万像素数",
+      "name": "Image Dimensions",
+      "name_zh": "查看图片尺寸",
+      "slug": "image-dimensions"
+    },
+    {
+      "category": "images",
+      "description": "Compare two images with a slider or difference view",
+      "description_zh": "滑杆或差异视图对比两张图片",
+      "name": "Image Compare",
+      "name_zh": "图片对比",
+      "slug": "image-compare"
+    },
+    {
+      "category": "images",
+      "description": "Stamp text across one or many images",
+      "description_zh": "给一张或多张图片盖文字水印",
+      "name": "Image Watermark",
+      "name_zh": "图片加水印",
+      "slug": "image-watermark"
+    },
+    {
+      "category": "images",
+      "description": "Apply film looks like Noir, Warm and Matte",
+      "description_zh": "套用黑色、暖色、哑光等胶片风格",
+      "name": "Image Filters",
+      "name_zh": "图片滤镜",
+      "slug": "image-filters"
+    },
+    {
+      "category": "images",
+      "description": "21 effects: duotone, halftone, sketch, emboss, edges, posterize and more",
+      "description_zh": "21 种特效：双色调、网点、素描、浮雕、边缘、色调分离等",
+      "name": "Image Effects",
+      "name_zh": "图片特效",
+      "slug": "image-effects"
+    },
+    {
+      "category": "images",
+      "description": "Convert a photo to black and white",
+      "description_zh": "把照片转成黑白",
+      "name": "Grayscale Image",
+      "name_zh": "图片转黑白",
+      "slug": "grayscale-image"
+    },
+    {
+      "category": "images",
+      "description": "Warm vintage brown tones",
+      "description_zh": "温暖的复古棕色调",
+      "name": "Sepia Filter",
+      "name_zh": "复古棕褐滤镜",
+      "slug": "sepia-filter"
+    },
+    {
+      "category": "images",
+      "description": "Negative of an image",
+      "description_zh": "生成图片的负片效果",
+      "name": "Invert Colors",
+      "name_zh": "图片反色",
+      "slug": "invert-image"
+    },
+    {
+      "category": "images",
+      "description": "Map shadows and highlights to two colors",
+      "description_zh": "把暗部和高光映射到两种颜色",
+      "name": "Duotone Effect",
+      "name_zh": "双色调效果",
+      "slug": "duotone-generator"
+    },
+    {
+      "category": "images",
+      "description": "Reduce to a few color levels",
+      "description_zh": "减少到少量色阶",
+      "name": "Posterize Image",
+      "name_zh": "色调分离",
+      "slug": "posterize-image"
+    },
+    {
+      "category": "images",
+      "description": "Pure black and white, adjustable cutoff",
+      "description_zh": "纯黑白效果，阈值可调",
+      "name": "Black & White Threshold",
+      "name_zh": "黑白阈值",
+      "slug": "threshold-image"
+    },
+    {
+      "category": "images",
+      "description": "Raised relief look",
+      "description_zh": "凸起浮雕质感",
+      "name": "Emboss Effect",
+      "name_zh": "浮雕效果",
+      "slug": "emboss-image"
+    },
+    {
+      "category": "images",
+      "description": "Sobel edges: outlines of an image",
+      "description_zh": "Sobel 边缘：勾出图片轮廓",
+      "name": "Edge Detection",
+      "name_zh": "边缘检测",
+      "slug": "edge-detection"
+    },
+    {
+      "category": "images",
+      "description": "Turn a photo into a pencil drawing",
+      "description_zh": "把照片转成铅笔素描画",
+      "name": "Photo to Pencil Sketch",
+      "name_zh": "照片变素描",
+      "slug": "photo-to-sketch"
+    },
+    {
+      "category": "images",
+      "description": "Comic-style dot screens",
+      "description_zh": "漫画印刷风的网点",
+      "name": "Halftone Generator",
+      "name_zh": "网点效果",
+      "slug": "halftone-generator"
+    },
+    {
+      "category": "images",
+      "description": "Blocky pixel-art look for the whole image",
+      "description_zh": "整张图片的块状像素风",
+      "name": "Pixelate Image",
+      "name_zh": "像素化图片",
+      "slug": "pixel-art-maker"
+    },
+    {
+      "category": "images",
+      "description": "Tint a whole image with one color",
+      "description_zh": "给整张图片加单一色调",
+      "name": "Colorize Image",
+      "name_zh": "图片上色",
+      "slug": "colorize-image"
+    },
+    {
+      "category": "images",
+      "description": "Darken the edges to focus attention",
+      "description_zh": "压暗四角聚焦视线",
+      "name": "Vignette",
+      "name_zh": "暗角效果",
+      "slug": "vignette-effect"
+    },
+    {
+      "category": "images",
+      "description": "Add analog grain and noise",
+      "description_zh": "添加胶片质感的颗粒噪点",
+      "name": "Film Grain",
+      "name_zh": "胶片颗粒",
+      "slug": "film-grain"
+    },
+    {
+      "category": "images",
+      "description": "Blur a whole image (for backgrounds)",
+      "description_zh": "模糊整张图片（适合做背景）",
+      "name": "Blur Image",
+      "name_zh": "图片模糊",
+      "slug": "blur-image"
+    },
+    {
+      "category": "images",
+      "description": "Crisper detail",
+      "description_zh": "让细节更清晰",
+      "name": "Sharpen Image",
+      "name_zh": "图片锐化",
+      "slug": "sharpen-image"
+    },
+    {
+      "category": "images",
+      "description": "Brighten or darken midtones",
+      "description_zh": "调亮或调暗中间调",
+      "name": "Gamma Correction",
+      "name_zh": "伽马校正",
+      "slug": "gamma-correction"
+    },
+    {
+      "category": "images",
+      "description": "Rotate every color around the color wheel",
+      "description_zh": "沿色轮旋转所有颜色",
+      "name": "Hue Shift",
+      "name_zh": "色相偏移",
+      "slug": "hue-shift"
+    },
+    {
+      "category": "images",
+      "description": "Partially inverted, surreal tones",
+      "description_zh": "部分反相的超现实色调",
+      "name": "Solarize",
+      "name_zh": "曝光效果",
+      "slug": "solarize-image"
+    },
+    {
+      "category": "images",
+      "description": "Preview a screenshot or chart under four types of color blindness",
+      "description_zh": "在四种色觉缺陷下预览截图或图表",
+      "name": "Color Blindness Check (Image)",
+      "name_zh": "色盲模拟检查（图片）",
+      "slug": "image-color-blindness"
+    },
+    {
+      "category": "images",
+      "description": "Zoom, pan and flip through images with the keyboard",
+      "description_zh": "用键盘缩放、平移和翻看图片",
+      "name": "Image Viewer",
+      "name_zh": "图片查看器",
+      "slug": "image-viewer"
+    },
+    {
+      "category": "images",
+      "description": "Rotate, flip, crop to a ratio and frame, one image or hundreds",
+      "description_zh": "旋转、翻转、按比例裁剪、加边框，一张或上百张都行",
+      "name": "Rotate, Flip & Crop (Batch)",
+      "name_zh": "旋转、翻转与裁剪（批量）",
+      "slug": "image-transform"
+    },
+    {
+      "category": "images",
+      "description": "Mirror an image horizontally or vertically",
+      "description_zh": "水平或垂直镜像图片",
+      "name": "Image Flipper",
+      "name_zh": "图片镜像",
+      "slug": "image-flip"
+    },
+    {
+      "category": "images",
+      "description": "Rotate or flip many images at once",
+      "description_zh": "一次旋转或翻转多张图片",
+      "name": "Batch Rotate",
+      "name_zh": "批量旋转",
+      "slug": "batch-rotate"
+    },
+    {
+      "category": "images",
+      "description": "Crop many images to 1:1, 4:5, 16:9 and more",
+      "description_zh": "把多张图片裁成 1:1、4:5、16:9 等",
+      "name": "Batch Crop to Ratio",
+      "name_zh": "批量按比例裁剪",
+      "slug": "batch-crop"
+    },
+    {
+      "category": "images",
+      "description": "Borders, padding, shadows and a background around photos",
+      "description_zh": "给照片加边框、留白、阴影和背景",
+      "name": "Add Border & Frame",
+      "name_zh": "加边框与衬底",
+      "slug": "image-border"
+    },
+    {
+      "category": "images",
+      "description": "Round the corners of any image (transparent PNG)",
+      "description_zh": "给任意图片加圆角（透明 PNG）",
+      "name": "Rounded Corners",
+      "name_zh": "圆角处理",
+      "slug": "rounded-corners"
+    },
+    {
+      "category": "images",
+      "description": "Crop to a circle, for avatars and profile photos",
+      "description_zh": "裁成圆形，适合头像",
+      "name": "Circle Crop",
+      "name_zh": "圆形裁剪",
+      "slug": "circle-crop"
+    },
+    {
+      "category": "images",
+      "description": "Combine screenshots into one long image",
+      "description_zh": "把截图拼成一张长图",
+      "name": "Stitch Screenshots (Vertical)",
+      "name_zh": "拼接截图（纵向）",
+      "slug": "screenshot-stitch-vertical"
+    },
+    {
+      "category": "images",
+      "description": "Join images left to right",
+      "description_zh": "把图片从左到右拼在一起",
+      "name": "Stitch Images (Side by Side)",
+      "name_zh": "拼接图片（横向）",
+      "slug": "screenshot-stitch-horizontal"
+    },
+    {
+      "category": "images",
+      "description": "Put a screenshot in a browser window",
+      "description_zh": "把截图放进浏览器窗口",
+      "name": "Browser Mockup",
+      "name_zh": "浏览器样机",
+      "slug": "browser-mockup"
+    },
+    {
+      "category": "images",
+      "description": "Screenshot in a macOS window with traffic lights",
+      "description_zh": "带红绿灯按钮的 macOS 窗口截图",
+      "name": "macOS Window Frame",
+      "name_zh": "macOS 窗口样机",
+      "slug": "macos-window-frame"
+    },
+    {
+      "category": "images",
+      "description": "Screenshot in a Windows-style title bar",
+      "description_zh": "Windows 风格标题栏中的截图",
+      "name": "Windows Window Frame",
+      "name_zh": "Windows 窗口样机",
+      "slug": "windows-window-frame"
+    },
+    {
+      "category": "images",
+      "description": "Screenshot inside a modern phone frame",
+      "description_zh": "把截图放进现代手机外壳",
+      "name": "Phone Mockup",
+      "name_zh": "手机样机",
+      "slug": "phone-mockup"
+    },
+    {
+      "category": "images",
+      "description": "Screenshot on a laptop screen",
+      "description_zh": "把截图放到笔记本屏幕上",
+      "name": "Laptop Mockup",
+      "name_zh": "笔记本样机",
+      "slug": "laptop-mockup"
+    },
+    {
+      "category": "images",
+      "description": "Convert JPG images to PNG, one or many",
+      "description_zh": "把 JPG 转成 PNG，单张批量都行",
+      "name": "JPG to PNG",
+      "name_zh": "JPG 转 PNG",
+      "slug": "jpg-to-png"
+    },
+    {
+      "category": "images",
+      "description": "Convert PNG images to JPG, one or many",
+      "description_zh": "把 PNG 转成 JPG，单张批量都行",
+      "name": "PNG to JPG",
+      "name_zh": "PNG 转 JPG",
+      "slug": "png-to-jpg"
+    },
+    {
+      "category": "images",
+      "description": "Convert JPG images to WebP, one or many",
+      "description_zh": "把 JPG 转成 WebP，单张批量都行",
+      "name": "JPG to WebP",
+      "name_zh": "JPG 转 WebP",
+      "slug": "jpg-to-webp"
+    },
+    {
+      "category": "images",
+      "description": "Convert PNG images to WebP, one or many",
+      "description_zh": "把 PNG 转成 WebP，单张批量都行",
+      "name": "PNG to WebP",
+      "name_zh": "PNG 转 WebP",
+      "slug": "png-to-webp"
+    },
+    {
+      "category": "images",
+      "description": "Convert WebP images to JPG, one or many",
+      "description_zh": "把 WebP 转成 JPG，单张批量都行",
+      "name": "WebP to JPG",
+      "name_zh": "WebP 转 JPG",
+      "slug": "webp-to-jpg"
+    },
+    {
+      "category": "images",
+      "description": "Convert WebP images to PNG, one or many",
+      "description_zh": "把 WebP 转成 PNG，单张批量都行",
+      "name": "WebP to PNG",
+      "name_zh": "WebP 转 PNG",
+      "slug": "webp-to-png"
+    },
+    {
+      "category": "images",
+      "description": "Convert AVIF images to JPG, one or many",
+      "description_zh": "把 AVIF 转成 JPG，单张批量都行",
+      "name": "AVIF to JPG",
+      "name_zh": "AVIF 转 JPG",
+      "slug": "avif-to-jpg"
+    },
+    {
+      "category": "images",
+      "description": "Convert AVIF images to PNG, one or many",
+      "description_zh": "把 AVIF 转成 PNG，单张批量都行",
+      "name": "AVIF to PNG",
+      "name_zh": "AVIF 转 PNG",
+      "slug": "avif-to-png"
+    },
+    {
+      "category": "images",
+      "description": "Convert BMP images to PNG, one or many",
+      "description_zh": "把 BMP 转成 PNG，单张批量都行",
+      "name": "BMP to PNG",
+      "name_zh": "BMP 转 PNG",
+      "slug": "bmp-to-png"
+    },
+    {
+      "category": "images",
+      "description": "Convert GIF images to PNG, one or many",
+      "description_zh": "把 GIF 转成 PNG，单张批量都行",
+      "name": "GIF to PNG",
+      "name_zh": "GIF 转 PNG",
+      "slug": "gif-to-png"
+    },
+    {
+      "category": "images",
+      "description": "Animated GIFs from a sequence of images",
+      "description_zh": "用一连串图片做动图 GIF",
+      "name": "GIF Maker",
+      "name_zh": "制作 GIF",
+      "slug": "gif-maker"
+    },
+    {
+      "category": "images",
+      "description": "favicon.ico, PNG favicons, Apple touch and PWA icons from a logo or letter",
+      "description_zh": "从标志或字母生成 favicon.ico、PNG 图标、Apple touch 和 PWA 图标",
+      "name": "Favicon Generator",
+      "name_zh": "网站图标生成",
+      "slug": "favicon-generator"
+    },
+    {
+      "category": "images",
+      "description": "A favicon from a letter, initials or an emoji",
+      "description_zh": "用字母、姓名缩写或 emoji 做网站图标",
+      "name": "Letter / Emoji Favicon",
+      "name_zh": "字母 / Emoji 图标",
+      "slug": "text-favicon"
+    },
+    {
+      "category": "images",
+      "description": "Convert PNG, JPG or SVG to a multi-size .ico file",
+      "description_zh": "把 PNG、JPG 或 SVG 转成多尺寸 .ico",
+      "name": "Image to ICO",
+      "name_zh": "图片转 ICO",
+      "slug": "image-to-ico"
+    },
+    {
+      "category": "images",
+      "description": "Every iOS and Android launcher icon size from one image",
+      "description_zh": "一张图生成 iOS 和 Android 全套启动图标",
+      "name": "App Icon Generator",
+      "name_zh": "App 图标生成",
+      "slug": "app-icon-generator"
+    },
+    {
+      "category": "images",
+      "description": "Make plain or white backgrounds transparent, logos, products, signatures",
+      "description_zh": "把纯色或白色背景变透明：标志、产品、签名",
+      "name": "Remove Solid Background",
+      "name_zh": "移除纯色背景",
+      "slug": "remove-background"
+    },
+    {
+      "category": "images",
+      "description": "Turn white pixels transparent, including inside letters",
+      "description_zh": "把白色像素变透明，包括文字内部",
+      "name": "Remove White Background",
+      "name_zh": "移除白色背景",
+      "slug": "remove-white-background"
+    },
+    {
+      "category": "images",
+      "description": "Lift a handwritten signature off paper as a transparent PNG",
+      "description_zh": "把手写签名从纸上抠成透明 PNG",
+      "name": "Signature Extractor",
+      "name_zh": "提取手写签名",
+      "slug": "signature-extractor"
+    },
+    {
+      "category": "images",
+      "description": "Chroma-key green or blue backgrounds with spill suppression",
+      "description_zh": "绿/蓝背景键控抠图，抑制颜色溢出",
+      "name": "Green Screen Remover",
+      "name_zh": "绿幕抠图",
+      "slug": "green-screen-remover"
+    },
+    {
+      "category": "images",
+      "description": "Classic top and bottom text on any image",
+      "description_zh": "给任意图片加经典的上下文字梗图",
+      "name": "Meme Generator",
+      "name_zh": "表情包生成",
+      "slug": "meme-generator"
+    },
+    {
+      "category": "images",
+      "description": "A clean caption bar above or below an image",
+      "description_zh": "在图片上下方加干净的说明条",
+      "name": "Add Caption to Image",
+      "name_zh": "图片加字幕",
+      "slug": "add-caption"
+    },
+    {
+      "category": "images",
+      "description": "Place text with outline, font and position on a photo",
+      "description_zh": "在照片上放文字，可调描边、字体和位置",
+      "name": "Add Text to Image",
+      "name_zh": "图片加文字",
+      "slug": "add-text-to-image"
+    },
+    {
+      "category": "images",
+      "description": "Text art from an image, plain, Unicode blocks or coloured HTML",
+      "description_zh": "把图片变成字符画：纯文本、Unicode 块或彩色 HTML",
+      "name": "Image to ASCII Art",
+      "name_zh": "图片转 ASCII 艺术",
+      "slug": "image-to-ascii"
+    },
+    {
+      "category": "images",
+      "description": "Pack icons or frames into one PNG with CSS and JSON",
+      "description_zh": "把图标或帧打包成一张 PNG，附 CSS 和 JSON",
+      "name": "Sprite Sheet Generator",
+      "name_zh": "雪碧图生成",
+      "slug": "sprite-sheet-generator"
+    },
+    {
+      "category": "images",
+      "description": "Dummy images of any size as PNG, JPG, WebP or SVG",
+      "description_zh": "任意尺寸的占位图，PNG、JPG、WebP 或 SVG",
+      "name": "Placeholder Image Generator",
+      "name_zh": "占位图生成",
+      "slug": "placeholder-image"
+    },
+    {
+      "category": "images",
+      "description": "Encode an image as a Base64 data URI for HTML or CSS",
+      "description_zh": "把图片编码成 Base64 data URI，供 HTML 或 CSS 用",
+      "name": "Image to Base64",
+      "name_zh": "图片转 Base64",
+      "slug": "image-to-base64"
+    },
+    {
+      "category": "files",
+      "description": "Resize, convert and compress many images to a ZIP",
+      "description_zh": "缩放、转换、压缩大量图片并打包成 ZIP",
+      "name": "Batch Image Processor",
+      "name_zh": "批量图片处理",
+      "slug": "batch-images"
+    },
+    {
+      "category": "pdf",
+      "description": "Save the images embedded inside a PDF",
+      "description_zh": "保存 PDF 内嵌的图片",
+      "name": "Extract PDF Images",
+      "name_zh": "提取 PDF 图片",
+      "slug": "pdf-images"
+    },
+    {
+      "category": "design",
+      "description": "Rasterize SVG at any size",
+      "description_zh": "按任意尺寸把 SVG 栅格化",
+      "name": "SVG to PNG",
+      "name_zh": "SVG 转 PNG",
+      "slug": "svg-to-png"
+    },
+    {
+      "category": "design",
+      "description": "See images and palettes as people with color vision deficiencies do",
+      "description_zh": "以色觉障碍者的视角看图片和色板",
+      "name": "Color Blindness Simulator",
+      "name_zh": "色盲模拟器",
+      "slug": "color-blindness-simulator"
+    },
+    {
+      "category": "design",
+      "description": "Wallpapers: mesh, gradients, noise and patterns at any size",
+      "description_zh": "壁纸：网格、渐变、噪点和图案，任意尺寸",
+      "name": "Background Generator",
+      "name_zh": "背景生成器",
+      "slug": "background-generator"
+    },
+    {
+      "category": "design",
+      "description": "Soft, blended multi-color gradients",
+      "description_zh": "柔和融合的多色渐变",
+      "name": "Mesh Gradient Generator",
+      "name_zh": "网格渐变生成",
+      "slug": "mesh-gradient-generator"
+    },
+    {
+      "category": "design",
+      "description": "Dots, grids, stripes, waves, checks and geometric patterns",
+      "description_zh": "圆点、网格、条纹、波浪、方格和几何图案",
+      "name": "Pattern Generator",
+      "name_zh": "图案生成器",
+      "slug": "pattern-generator"
+    },
+    {
+      "category": "design",
+      "description": "Grainy textures as PNG",
+      "description_zh": "颗粒质感纹理，PNG 输出",
+      "name": "Noise Texture Generator",
+      "name_zh": "噪点纹理生成",
+      "slug": "noise-texture-generator"
+    },
+    {
+      "category": "design",
+      "description": "Patterns you can copy as pure CSS backgrounds",
+      "description_zh": "可直接复制为纯 CSS 背景的图案",
+      "name": "CSS Pattern Generator",
+      "name_zh": "CSS 图案生成",
+      "slug": "css-pattern-generator"
+    },
+    {
+      "category": "media",
+      "description": "Split an animated GIF into individual frames",
+      "description_zh": "把动图 GIF 拆成单帧",
+      "name": "GIF Frame Extractor",
+      "name_zh": "GIF 拆帧",
+      "slug": "gif-frames"
+    },
+    {
+      "category": "media",
+      "description": "Take photos with your camera, with a countdown",
+      "description_zh": "用摄像头拍照，支持倒计时",
+      "name": "Webcam Photo",
+      "name_zh": "摄像头拍照",
+      "slug": "webcam-photo"
+    }
+  ],
+  "media": [
+    {
+      "category": "media",
+      "description": "Format, duration, sample rate, tags and waveform",
+      "description_zh": "格式、时长、采样率、标签和波形",
+      "name": "Audio Inspector",
+      "name_zh": "音频信息",
+      "slug": "audio-inspector"
+    },
+    {
+      "category": "media",
+      "description": "Cut a section of audio and save it as WAV",
+      "description_zh": "截取一段音频并保存为 WAV",
+      "name": "Audio Trimmer",
+      "name_zh": "音频剪辑",
+      "slug": "audio-trimmer"
+    },
+    {
+      "category": "media",
+      "description": "Save frames at any time or interval as images",
+      "description_zh": "按时间点或间隔保存视频画面为图片",
+      "name": "Video Frame Extractor",
+      "name_zh": "视频截帧",
+      "slug": "video-frames"
+    },
+    {
+      "category": "media",
+      "description": "Cut a clip out of a video and save it (re-encoded in real time)",
+      "description_zh": "从视频中剪出一段并保存（实时重新编码）",
+      "name": "Trim Video",
+      "name_zh": "视频裁剪",
+      "slug": "video-trim"
+    },
+    {
+      "category": "media",
+      "description": "Render a waveform image for any audio file",
+      "description_zh": "为任意音频文件渲染波形图",
+      "name": "Waveform Viewer",
+      "name_zh": "波形查看",
+      "slug": "audio-waveform"
+    },
+    {
+      "category": "media",
+      "description": "Duration, resolution and frame preview",
+      "description_zh": "时长、分辨率和画面预览",
+      "name": "Video Metadata",
+      "name_zh": "视频信息",
+      "slug": "video-inspector"
+    },
+    {
+      "category": "media",
+      "description": "A grid of evenly spaced thumbnails from a video",
+      "description_zh": "从视频均匀抽取一组缩略图",
+      "name": "Video Thumbnails",
+      "name_zh": "视频缩略图",
+      "slug": "video-thumbnails"
+    },
+    {
+      "category": "media",
+      "description": "Turn a short clip into an animated GIF",
+      "description_zh": "把短视频变成动图 GIF",
+      "name": "Video to GIF",
+      "name_zh": "视频转 GIF",
+      "slug": "video-to-gif"
+    },
+    {
+      "category": "media",
+      "description": "Split an animated GIF into individual frames",
+      "description_zh": "把动图 GIF 拆成单帧",
+      "name": "GIF Frame Extractor",
+      "name_zh": "GIF 拆帧",
+      "slug": "gif-frames"
+    },
+    {
+      "category": "media",
+      "description": "See frequencies over time; find the dominant pitch",
+      "description_zh": "看频率随时间的变化，找出主音高",
+      "name": "Audio Spectrogram",
+      "name_zh": "音频频谱图",
+      "slug": "audio-spectrogram"
+    },
+    {
+      "category": "media",
+      "description": "Save a video’s soundtrack as WAV (trim and fade optional)",
+      "description_zh": "把视频音轨保存为 WAV（可选剪辑和淡入淡出）",
+      "name": "Extract Audio from Video",
+      "name_zh": "从视频提取音频",
+      "slug": "extract-audio"
+    },
+    {
+      "category": "media",
+      "description": "Make audio louder or quieter, with fades",
+      "description_zh": "调大或调小音频，带淡变",
+      "name": "Change Audio Volume",
+      "name_zh": "调整音量",
+      "slug": "audio-volume"
+    },
+    {
+      "category": "media",
+      "description": "Add smooth fades to a clip",
+      "description_zh": "给音频加平滑的淡入淡出",
+      "name": "Audio Fade In / Out",
+      "name_zh": "淡入淡出",
+      "slug": "audio-fade"
+    },
+    {
+      "category": "media",
+      "description": "Crop to 1:1, 9:16, 4:5 or 16:9",
+      "description_zh": "裁成 1:1、9:16、4:5 或 16:9",
+      "name": "Crop Video",
+      "name_zh": "视频裁剪画面",
+      "slug": "video-crop"
+    },
+    {
+      "category": "media",
+      "description": "Smaller video by lowering resolution and bitrate",
+      "description_zh": "降低分辨率和码率减小体积",
+      "name": "Compress Video",
+      "name_zh": "视频压缩",
+      "slug": "video-compress"
+    },
+    {
+      "category": "media",
+      "description": "Scale a video down to any size",
+      "description_zh": "把视频缩到任意尺寸",
+      "name": "Resize Video",
+      "name_zh": "视频缩放",
+      "slug": "video-resize"
+    },
+    {
+      "category": "media",
+      "description": "A silent copy of your video",
+      "description_zh": "去掉视频的声音，生成无声副本",
+      "name": "Remove Audio from Video",
+      "name_zh": "视频静音",
+      "slug": "mute-video"
+    },
+    {
+      "category": "media",
+      "description": "Turn a set of images into an animated GIF",
+      "description_zh": "把一组图片变成动图 GIF",
+      "name": "Images to GIF",
+      "name_zh": "图片合成 GIF",
+      "slug": "gif-maker-media"
+    },
+    {
+      "category": "media",
+      "description": "Record your screen, a window or a tab, with mic and system audio",
+      "description_zh": "录制屏幕、窗口或标签页，带麦克风和系统声音",
+      "name": "Screen Recorder",
+      "name_zh": "屏幕录制",
+      "slug": "screen-recorder"
+    },
+    {
+      "category": "media",
+      "description": "Record video from your camera and microphone",
+      "description_zh": "用摄像头和麦克风录视频",
+      "name": "Webcam Recorder",
+      "name_zh": "摄像头录像",
+      "slug": "webcam-recorder"
+    },
+    {
+      "category": "media",
+      "description": "Record audio from your microphone, save as WebM/M4A or WAV",
+      "description_zh": "用麦克风录音，存为 WebM/M4A 或 WAV",
+      "name": "Voice Recorder",
+      "name_zh": "录音机",
+      "slug": "voice-recorder"
+    },
+    {
+      "category": "media",
+      "description": "Take photos with your camera, with a countdown",
+      "description_zh": "用摄像头拍照，支持倒计时",
+      "name": "Webcam Photo",
+      "name_zh": "摄像头拍照",
+      "slug": "webcam-photo"
+    },
+    {
+      "category": "media",
+      "description": "Speed up or slow down audio (pitch follows, like a tape)",
+      "description_zh": "加速或减速音频（音高跟随，像磁带）",
+      "name": "Change Audio Speed",
+      "name_zh": "调整音频速度",
+      "slug": "audio-speed"
+    },
+    {
+      "category": "media",
+      "description": "Faster or slower audio without the chipmunk effect",
+      "description_zh": "加快或放慢音频，没有花栗鼠效果",
+      "name": "Change Tempo (Keep Pitch)",
+      "name_zh": "变速不变调",
+      "slug": "audio-tempo"
+    },
+    {
+      "category": "media",
+      "description": "Shift pitch up or down in semitones, keeping the length",
+      "description_zh": "按半音升调或降调，长度不变",
+      "name": "Pitch Shifter",
+      "name_zh": "移调",
+      "slug": "audio-pitch"
+    },
+    {
+      "category": "media",
+      "description": "Play a recording backwards",
+      "description_zh": "把录音倒着播放",
+      "name": "Reverse Audio",
+      "name_zh": "音频倒放",
+      "slug": "reverse-audio"
+    },
+    {
+      "category": "media",
+      "description": "Raise the level so the loudest peak hits a target",
+      "description_zh": "把电平抬高，让最响处达到目标",
+      "name": "Normalize Audio",
+      "name_zh": "音频响度归一",
+      "slug": "normalize-audio"
+    },
+    {
+      "category": "media",
+      "description": "Cut long pauses and trim silent starts and ends",
+      "description_zh": "剪掉长停顿和首尾的无声段",
+      "name": "Remove Silence",
+      "name_zh": "去除静音",
+      "slug": "remove-silence"
+    },
+    {
+      "category": "media",
+      "description": "Mix to mono, duplicate to stereo, swap or extract channels",
+      "description_zh": "混成单声道、复制到立体声、交换或提取声道",
+      "name": "Stereo ↔ Mono",
+      "name_zh": "立体声 ⇄ 单声道",
+      "slug": "stereo-to-mono"
+    },
+    {
+      "category": "media",
+      "description": "Convert MP3, M4A, Ogg, FLAC or video audio to WAV (16/24/32-bit, any sample rate)",
+      "description_zh": "把 MP3、M4A、Ogg、FLAC 或视频音频转成 WAV（16/24/32 位，任意采样率）",
+      "name": "Audio to WAV Converter",
+      "name_zh": "音频转 WAV",
+      "slug": "audio-converter"
+    },
+    {
+      "category": "media",
+      "description": "Merge several audio files into one, with gaps or crossfades",
+      "description_zh": "把多个音频合成一个，可加间隔或交叉淡化",
+      "name": "Audio Joiner",
+      "name_zh": "音频拼接",
+      "slug": "audio-joiner"
+    },
+    {
+      "category": "media",
+      "description": "Sine, square, saw and triangle tones at any frequency",
+      "description_zh": "任意频率的正弦、方波、锯齿和三角波",
+      "name": "Tone Generator",
+      "name_zh": "音调生成",
+      "slug": "tone-generator"
+    },
+    {
+      "category": "media",
+      "description": "Noise for focus, sleep or acoustic testing",
+      "description_zh": "专注、睡眠或声学测试用噪声",
+      "name": "White / Pink / Brown Noise",
+      "name_zh": "白噪 / 粉噪 / 棕噪",
+      "slug": "noise-generator"
+    },
+    {
+      "category": "media",
+      "description": "A tone gliding from low to high, test speakers and hearing",
+      "description_zh": "从低到高的滑动音，测试音箱和听力",
+      "name": "Frequency Sweep",
+      "name_zh": "扫频信号",
+      "slug": "frequency-sweep"
+    },
+    {
+      "category": "media",
+      "description": "Slightly different tones in each ear (headphones)",
+      "description_zh": "左右耳略微不同的音调（需戴耳机）",
+      "name": "Binaural Beats",
+      "name_zh": "双耳节拍",
+      "slug": "binaural-beats"
+    },
+    {
+      "category": "media",
+      "description": "Telephone keypad tones for any number",
+      "description_zh": "任意号码的电话按键音",
+      "name": "DTMF Tone Generator",
+      "name_zh": "电话拨号音生成",
+      "slug": "dtmf-generator"
+    },
+    {
+      "category": "media",
+      "description": "Accurate clicks with accents, 30–260 BPM",
+      "description_zh": "精准打点带重音，30–260 BPM",
+      "name": "Metronome",
+      "name_zh": "节拍器",
+      "slug": "metronome"
+    },
+    {
+      "category": "media",
+      "description": "Turn a sideways video upright or mirror it",
+      "description_zh": "把横倒的视频转正或镜像",
+      "name": "Rotate / Flip Video",
+      "name_zh": "视频旋转 / 镜像",
+      "slug": "video-rotate"
+    },
+    {
+      "category": "media",
+      "description": "Speed up or slow down a video (audio pitch is kept)",
+      "description_zh": "视频加速或减速（保留音高）",
+      "name": "Change Video Speed",
+      "name_zh": "调整视频速度",
+      "slug": "video-speed"
+    },
+    {
+      "category": "media",
+      "description": "Re-encode a video to WebM or MP4, whatever this browser can encode",
+      "description_zh": "把视频重新编码成 WebM 或 MP4，视浏览器编码能力",
+      "name": "Video Converter (WebM / MP4)",
+      "name_zh": "视频转换（WebM / MP4）",
+      "slug": "video-converter"
+    },
+    {
+      "category": "images",
+      "description": "Animated GIFs from a sequence of images",
+      "description_zh": "用一连串图片做动图 GIF",
+      "name": "GIF Maker",
+      "name_zh": "制作 GIF",
+      "slug": "gif-maker"
+    }
+  ],
+  "pdf": [
+    {
+      "category": "pdf",
+      "description": "Organize, annotate, sign and watermark, all in one workspace",
+      "description_zh": "整理、批注、签名、加水印，一个页面全搞定",
+      "name": "PDF Studio",
+      "name_zh": "PDF 工作台",
+      "slug": "pdf-studio"
+    },
+    {
+      "category": "pdf",
+      "description": "Reduce PDF file size locally",
+      "description_zh": "在本地减小 PDF 体积",
+      "name": "Compress PDF",
+      "name_zh": "PDF 压缩",
+      "slug": "pdf-compress"
+    },
+    {
+      "category": "pdf",
+      "description": "Combine multiple PDFs in any order",
+      "description_zh": "按任意顺序合并多个 PDF",
+      "name": "Merge PDF",
+      "name_zh": "PDF 合并",
+      "slug": "pdf-merge"
+    },
+    {
+      "category": "pdf",
+      "description": "Add text, images and signatures, fill forms, organize pages and redact PDFs",
+      "description_zh": "加文字、图片、签名，填表单，整理页面，还能做脱敏",
+      "name": "PDF Editor",
+      "name_zh": "PDF 编辑器",
+      "slug": "pdf-editor"
+    },
+    {
+      "category": "pdf",
+      "description": "Split by ranges, every page or every N pages",
+      "description_zh": "按范围、逐页或每 N 页拆分",
+      "name": "Split PDF",
+      "name_zh": "PDF 拆分",
+      "slug": "pdf-split"
+    },
+    {
+      "category": "pdf",
+      "description": "Remove a PDF’s password or printing/copying restrictions",
+      "description_zh": "移除 PDF 密码或打印/复制限制",
+      "name": "Unlock PDF",
+      "name_zh": "PDF 解锁",
+      "slug": "pdf-unlock"
+    },
+    {
+      "category": "pdf",
+      "description": "Render pages to PNG or JPEG at any DPI",
+      "description_zh": "以任意 DPI 把页面渲染成 PNG 或 JPEG",
+      "name": "PDF to Images",
+      "name_zh": "PDF 转图片",
+      "slug": "pdf-to-images"
+    },
+    {
+      "category": "pdf",
+      "description": "Black out text so it’s truly removed, search or draw, then flatten",
+      "description_zh": "涂黑文字并确保真正删除：可搜索或手绘，再压平",
+      "name": "Redact PDF (secure)",
+      "name_zh": "PDF 脱敏（安全）",
+      "slug": "pdf-redact"
+    },
+    {
+      "category": "pdf",
+      "description": "Combine images into a single PDF",
+      "description_zh": "把多张图片合成一个 PDF",
+      "name": "Images to PDF",
+      "name_zh": "图片转 PDF",
+      "slug": "images-to-pdf"
+    },
+    {
+      "category": "pdf",
+      "description": "Fast, private PDF reading with zoom and search",
+      "description_zh": "快速私密的 PDF 阅读，支持缩放和搜索",
+      "name": "PDF Viewer",
+      "name_zh": "PDF 阅读器",
+      "slug": "pdf-viewer"
+    },
+    {
+      "category": "pdf",
+      "description": "Pick pages and save them as a new PDF",
+      "description_zh": "挑出页面另存为新 PDF",
+      "name": "Extract Pages",
+      "name_zh": "提取页面",
+      "slug": "pdf-extract"
+    },
+    {
+      "category": "pdf",
+      "description": "Remove unwanted pages",
+      "description_zh": "移除不想要的页",
+      "name": "Delete Pages",
+      "name_zh": "删除页面",
+      "slug": "pdf-delete-pages"
+    },
+    {
+      "category": "pdf",
+      "description": "Drag pages into a new order",
+      "description_zh": "拖拽页面排成新顺序",
+      "name": "Reorder Pages",
+      "name_zh": "重排页面",
+      "slug": "pdf-reorder"
+    },
+    {
+      "category": "pdf",
+      "description": "Turn individual pages or all of them",
+      "description_zh": "单页或全部旋转",
+      "name": "Rotate Pages",
+      "name_zh": "旋转页面",
+      "slug": "pdf-rotate"
+    },
+    {
+      "category": "pdf",
+      "description": "Copy pages within a document",
+      "description_zh": "在文档内复制页面",
+      "name": "Duplicate Pages",
+      "name_zh": "复制页面",
+      "slug": "pdf-duplicate"
+    },
+    {
+      "category": "pdf",
+      "description": "Flip the page order",
+      "description_zh": "翻转页面顺序",
+      "name": "Reverse Pages",
+      "name_zh": "倒序页面",
+      "slug": "pdf-reverse"
+    },
+    {
+      "category": "pdf",
+      "description": "Visual page grid for any document",
+      "description_zh": "可视化页面网格，适合任何文档",
+      "name": "Page Organizer",
+      "name_zh": "页面整理",
+      "slug": "pdf-organizer"
+    },
+    {
+      "category": "pdf",
+      "description": "Highlight, underline, draw and comment",
+      "description_zh": "高亮、下划线、绘图和评论",
+      "name": "PDF Annotator",
+      "name_zh": "PDF 批注",
+      "slug": "pdf-annotate"
+    },
+    {
+      "category": "pdf",
+      "description": "Draw or type a signature and place it",
+      "description_zh": "手绘或输入签名并放到页面上",
+      "name": "Sign PDF",
+      "name_zh": "PDF 签名",
+      "slug": "pdf-sign"
+    },
+    {
+      "category": "pdf",
+      "description": "Extract the text layer from every page",
+      "description_zh": "提取每一页的文字层",
+      "name": "PDF to Text",
+      "name_zh": "PDF 转文字",
+      "slug": "pdf-to-text"
+    },
+    {
+      "category": "pdf",
+      "description": "View and edit title, author and document info",
+      "description_zh": "查看并编辑标题、作者和文档信息",
+      "name": "PDF Metadata",
+      "name_zh": "查看 PDF 信息",
+      "slug": "pdf-inspector"
+    },
+    {
+      "category": "pdf",
+      "description": "Strip author, software and XMP metadata",
+      "description_zh": "抹掉作者、软件和 XMP 元数据",
+      "name": "Remove PDF Metadata",
+      "name_zh": "清除 PDF 元数据",
+      "slug": "pdf-remove-metadata"
+    },
+    {
+      "category": "pdf",
+      "description": "See what makes a PDF large: images, fonts, pages",
+      "description_zh": "看看是什么把 PDF 撑大：图片、字体、页数",
+      "name": "PDF Size Analyzer",
+      "name_zh": "PDF 体积分析",
+      "slug": "pdf-size-analyzer"
+    },
+    {
+      "category": "pdf",
+      "description": "Stamp text diagonally across pages",
+      "description_zh": "在页面上斜向盖文字水印",
+      "name": "Add Watermark",
+      "name_zh": "PDF 加水印",
+      "slug": "pdf-watermark"
+    },
+    {
+      "category": "pdf",
+      "description": "Number pages with your choice of format and position",
+      "description_zh": "按你选的格式和位置加页码",
+      "name": "Add Page Numbers",
+      "name_zh": "PDF 加页码",
+      "slug": "pdf-page-numbers"
+    },
+    {
+      "category": "pdf",
+      "description": "Save the images embedded inside a PDF",
+      "description_zh": "保存 PDF 内嵌的图片",
+      "name": "Extract PDF Images",
+      "name_zh": "提取 PDF 图片",
+      "slug": "pdf-images"
+    },
+    {
+      "category": "pdf",
+      "description": "Capture a region of a page as a crisp PNG",
+      "description_zh": "把页面局部截取成清晰的 PNG",
+      "name": "PDF Screenshot",
+      "name_zh": "PDF 截图",
+      "slug": "pdf-screenshot"
+    },
+    {
+      "category": "pdf",
+      "description": "Drop page ranges like 2-4, 9",
+      "description_zh": "删除 2-4、9 这类页面范围",
+      "name": "Remove Pages by Range",
+      "name_zh": "按范围删除页面",
+      "slug": "pdf-delete-blank"
+    },
+    {
+      "category": "pdf",
+      "description": "Side-by-side, overlay, blink and difference views with per-page change scores",
+      "description_zh": "并排、叠加、闪烁和差异视图，每页变更评分",
+      "name": "Compare PDFs",
+      "name_zh": "PDF 对比",
+      "slug": "pdf-compare"
+    },
+    {
+      "category": "pdf",
+      "description": "Add file name, dates and page numbers to the top and bottom",
+      "description_zh": "在页面上下方加文件名、日期和页码",
+      "name": "PDF Header & Footer",
+      "name_zh": "PDF 页眉页脚",
+      "slug": "pdf-header-footer"
+    },
+    {
+      "category": "pdf",
+      "description": "Stamp today’s (or any) date on every page",
+      "description_zh": "在每页盖上今天（或任意）日期",
+      "name": "Add Date to PDF",
+      "name_zh": "PDF 加日期",
+      "slug": "pdf-add-date"
+    },
+    {
+      "category": "pdf",
+      "description": "Sequential legal numbering like ACME-000001",
+      "description_zh": "ACME-000001 式法律流水编号",
+      "name": "Bates Numbering",
+      "name_zh": "Bates 编号",
+      "slug": "pdf-bates"
+    },
+    {
+      "category": "pdf",
+      "description": "Turn filled-in form fields into fixed page content",
+      "description_zh": "把填好的表单字段变成固定页面内容",
+      "name": "Flatten PDF Form",
+      "name_zh": "PDF 表单压平",
+      "slug": "pdf-flatten"
+    },
+    {
+      "category": "pdf",
+      "description": "Version, pages, fonts, attachments, color spaces and annotations",
+      "description_zh": "版本、页面、字体、附件、色彩空间和批注",
+      "name": "PDF Structure Inspector",
+      "name_zh": "PDF 结构检查",
+      "slug": "pdf-structure"
+    },
+    {
+      "category": "pdf",
+      "description": "How many pages: plus paper sizes and orientation",
+      "description_zh": "有多少页，外加纸张尺寸和方向",
+      "name": "PDF Page Counter",
+      "name_zh": "PDF 页数统计",
+      "slug": "pdf-page-counter"
+    },
+    {
+      "category": "pdf",
+      "description": "Exact size, paper name, rotation and boxes for every page",
+      "description_zh": "每一页的精确尺寸、纸张名称、旋转和边界框",
+      "name": "PDF Page Size & Orientation",
+      "name_zh": "PDF 页面尺寸与方向",
+      "slug": "pdf-page-dimensions"
+    },
+    {
+      "category": "pdf",
+      "description": "PDF version, encryption, tagging and fast web view",
+      "description_zh": "PDF 版本、加密、标签和快速 Web 视图",
+      "name": "PDF Version Checker",
+      "name_zh": "PDF 版本检查",
+      "slug": "pdf-version"
+    },
+    {
+      "category": "pdf",
+      "description": "Which fonts are used, embedded or substituted",
+      "description_zh": "用了哪些字体，是否嵌入或被替换",
+      "name": "PDF Font Inspector",
+      "name_zh": "PDF 字体检查",
+      "slug": "pdf-fonts"
+    },
+    {
+      "category": "pdf",
+      "description": "List and save files embedded inside a PDF",
+      "description_zh": "列出并保存 PDF 内嵌文件",
+      "name": "PDF Attachment Extractor",
+      "name_zh": "提取 PDF 附件",
+      "slug": "pdf-attachments"
+    },
+    {
+      "category": "pdf",
+      "description": "Image color spaces (RGB, CMYK, gray) and annotation types",
+      "description_zh": "图片色彩空间（RGB、CMYK、灰度）和批注类型",
+      "name": "PDF Color Space Inspector",
+      "name_zh": "PDF 色彩空间检查",
+      "slug": "pdf-color-space"
+    },
+    {
+      "category": "pdf",
+      "description": "Turn plain text into a clean, paginated PDF",
+      "description_zh": "把纯文本变成干净的分页 PDF",
+      "name": "Text to PDF",
+      "name_zh": "文本转 PDF",
+      "slug": "text-to-pdf"
+    },
+    {
+      "category": "pdf",
+      "description": "Print Markdown as a styled PDF (any language)",
+      "description_zh": "把 Markdown 打印成带样式的 PDF（支持任何语言）",
+      "name": "Markdown to PDF",
+      "name_zh": "Markdown 转 PDF",
+      "slug": "markdown-to-pdf"
+    },
+    {
+      "category": "pdf",
+      "description": "Convert Word documents (DOCX) to PDF with selectable text",
+      "description_zh": "把 Word 文档（DOCX）转成文字可选的 PDF",
+      "name": "Word to PDF",
+      "name_zh": "Word 转 PDF",
+      "slug": "docx-to-pdf"
+    },
+    {
+      "category": "pdf",
+      "description": "Convert PowerPoint slides (PPTX) to a PDF, one slide per page",
+      "description_zh": "把 PPTX 幻灯片转成 PDF，一页一张",
+      "name": "PowerPoint to PDF",
+      "name_zh": "PowerPoint 转 PDF",
+      "slug": "pptx-to-pdf"
+    },
+    {
+      "category": "pdf",
+      "description": "Print sanitized HTML as a PDF via your browser",
+      "description_zh": "经浏览器把净化后的 HTML 打印成 PDF",
+      "name": "HTML to PDF",
+      "name_zh": "HTML 转 PDF",
+      "slug": "html-to-pdf"
+    },
+    {
+      "category": "pdf",
+      "description": "Words, characters, reading time and per-page counts",
+      "description_zh": "词数、字符数、阅读时长和逐页统计",
+      "name": "PDF Word Counter",
+      "name_zh": "PDF 字数统计",
+      "slug": "pdf-word-counter"
+    },
+    {
+      "category": "pdf",
+      "description": "Convert the text layer into simple semantic HTML",
+      "description_zh": "把文字层转成简单的语义 HTML",
+      "name": "PDF to HTML",
+      "name_zh": "PDF 转 HTML",
+      "slug": "pdf-to-html"
+    },
+    {
+      "category": "pdf",
+      "description": "Full-screen slides with keyboard navigation",
+      "description_zh": "全屏幻灯片，键盘翻页",
+      "name": "PDF Presentation Mode",
+      "name_zh": "PDF 演示模式",
+      "slug": "pdf-presentation"
+    },
+    {
+      "category": "pdf",
+      "description": "Render pages as WebP images (where the browser supports it)",
+      "description_zh": "把页面渲染成 WebP 图片（视浏览器支持）",
+      "name": "PDF to WebP",
+      "name_zh": "PDF 转 WebP",
+      "slug": "pdf-to-webp"
+    },
+    {
+      "category": "pdf",
+      "description": "Render pages as JPEG images",
+      "description_zh": "把页面渲染成 JPEG 图片",
+      "name": "PDF to JPG",
+      "name_zh": "PDF 转 JPG",
+      "slug": "pdf-to-jpg"
+    },
+    {
+      "category": "pdf",
+      "description": "Render pages as lossless PNG images",
+      "description_zh": "把页面渲染成无损 PNG",
+      "name": "PDF to PNG",
+      "name_zh": "PDF 转 PNG",
+      "slug": "pdf-to-png"
+    },
+    {
+      "category": "pdf",
+      "description": "Split out odd or even pages (e.g. for duplex scans)",
+      "description_zh": "拆出奇数页或偶数页（适合双面扫描）",
+      "name": "Extract Odd or Even Pages",
+      "name_zh": "提取单/双页",
+      "slug": "pdf-extract-odd-even"
+    },
+    {
+      "category": "pdf",
+      "description": "Encrypt a PDF with a password (AES-256)",
+      "description_zh": "用密码加密 PDF（AES-256）",
+      "name": "Protect PDF",
+      "name_zh": "PDF 加密保护",
+      "slug": "pdf-protect"
+    },
+    {
+      "category": "pdf",
+      "description": "Replace the password or permissions of a protected PDF",
+      "description_zh": "更换受保护 PDF 的密码或权限",
+      "name": "Change PDF Password",
+      "name_zh": "修改 PDF 密码",
+      "slug": "pdf-change-password"
+    },
+    {
+      "category": "pdf",
+      "description": "Block copying, editing or printing without an open password",
+      "description_zh": "禁止复制、编辑或打印，无需打开密码",
+      "name": "Restrict PDF Permissions",
+      "name_zh": "PDF 权限限制",
+      "slug": "pdf-restrict"
+    },
+    {
+      "category": "pdf",
+      "description": "Put 2, 4, 6, 9 or 16 pages on each sheet to save paper",
+      "description_zh": "每张纸放 2、4、6、9 或 16 页，省纸",
+      "name": "N-up PDF (Pages per Sheet)",
+      "name_zh": "N 合 1 排版",
+      "slug": "pdf-n-up"
+    },
+    {
+      "category": "pdf",
+      "description": "Impose pages for printing and folding into a booklet",
+      "description_zh": "按折叠装订排版页面",
+      "name": "PDF Booklet Maker",
+      "name_zh": "PDF 小册子",
+      "slug": "pdf-booklet"
+    },
+    {
+      "category": "pdf",
+      "description": "Trim page margins, with automatic white-space detection",
+      "description_zh": "修剪页面边距，可自动检测空白",
+      "name": "Crop PDF",
+      "name_zh": "PDF 裁剪页面",
+      "slug": "pdf-crop"
+    },
+    {
+      "category": "pdf",
+      "description": "Scale pages to A4, Letter, A3, A5 or Legal",
+      "description_zh": "把页面缩放到 A4、Letter、A3、A5 或 Legal",
+      "name": "Resize PDF Pages",
+      "name_zh": "PDF 调整页面尺寸",
+      "slug": "pdf-resize"
+    },
+    {
+      "category": "pdf",
+      "description": "Add white space around pages for binding or notes",
+      "description_zh": "给页面四周加留白，方便装订或笔记",
+      "name": "Add Margins to PDF",
+      "name_zh": "PDF 加边距",
+      "slug": "pdf-margins"
+    },
+    {
+      "category": "pdf",
+      "description": "Interleave two PDFs: front 1, back 1, front 2…",
+      "description_zh": "交错合并两个 PDF：正面 1、背面 1、正面 2……",
+      "name": "Merge Front & Back Scans",
+      "name_zh": "正反面扫描合并",
+      "slug": "pdf-interleave"
+    }
+  ],
+  "security": [
+    {
+      "category": "security",
+      "description": "Strong random passwords with entropy estimate",
+      "description_zh": "强随机密码，附熵值估计",
+      "name": "Password Generator",
+      "name_zh": "密码生成",
+      "slug": "password-generator"
+    },
+    {
+      "category": "security",
+      "description": "Black out emails, phone numbers, cards and names",
+      "description_zh": "遮盖邮箱、电话、卡号和姓名",
+      "name": "Text Redactor",
+      "name_zh": "文本脱敏",
+      "slug": "text-redactor"
+    },
+    {
+      "category": "pdf",
+      "description": "Remove a PDF’s password or printing/copying restrictions",
+      "description_zh": "移除 PDF 密码或打印/复制限制",
+      "name": "Unlock PDF",
+      "name_zh": "PDF 解锁",
+      "slug": "pdf-unlock"
+    },
+    {
+      "category": "developer",
+      "description": "Generate UUID v4 and time-ordered v7 IDs",
+      "description_zh": "生成 UUID v4 和时间有序的 v7 ID",
+      "name": "UUID Generator",
+      "name_zh": "UUID 生成",
+      "slug": "uuid-generator"
+    },
+    {
+      "category": "developer",
+      "description": "Encode text or files as Base64 and data URLs",
+      "description_zh": "把文本或文件编码为 Base64 和 data URL",
+      "name": "Base64 Encoder",
+      "name_zh": "Base64 编码",
+      "slug": "base64"
+    },
+    {
+      "category": "images",
+      "description": "Strip EXIF and GPS data without re-encoding",
+      "description_zh": "不重编码，直接抹掉 EXIF 和 GPS 信息",
+      "name": "Remove Metadata",
+      "name_zh": "清除图片元数据",
+      "slug": "remove-metadata"
+    },
+    {
+      "category": "developer",
+      "description": "Decode header and claims, verify HMAC signatures",
+      "description_zh": "解码头部和声明，验证 HMAC 签名",
+      "name": "JWT Decoder",
+      "name_zh": "JWT 解码",
+      "slug": "jwt-decoder"
+    },
+    {
+      "category": "developer",
+      "description": "Strip utm_, fbclid, gclid and other tracking from links",
+      "description_zh": "去掉链接里的 utm_、fbclid、gclid 等跟踪参数",
+      "name": "URL Cleaner",
+      "name_zh": "链接清理",
+      "slug": "url-cleaner"
+    },
+    {
+      "category": "pdf",
+      "description": "Black out text so it’s truly removed, search or draw, then flatten",
+      "description_zh": "涂黑文字并确保真正删除：可搜索或手绘，再压平",
+      "name": "Redact PDF (secure)",
+      "name_zh": "PDF 脱敏（安全）",
+      "slug": "pdf-redact"
+    },
+    {
+      "category": "developer",
+      "description": "SHA-1, SHA-256, SHA-384, SHA-512 and HMAC",
+      "description_zh": "SHA-1、SHA-256、SHA-384、SHA-512 和 HMAC",
+      "name": "Hash Generator",
+      "name_zh": "哈希生成",
+      "slug": "hash-generator"
+    },
+    {
+      "category": "security",
+      "description": "Memorable multi-word passphrases",
+      "description_zh": "好记的多词口令",
+      "name": "Passphrase Generator",
+      "name_zh": "口令短语生成",
+      "slug": "passphrase-generator"
+    },
+    {
+      "category": "security",
+      "description": "Random strings from any character set",
+      "description_zh": "用任意字符集生成随机字符串",
+      "name": "Random String Generator",
+      "name_zh": "随机字符串生成",
+      "slug": "random-string"
+    },
+    {
+      "category": "security",
+      "description": "256-bit keys as hex, Base64 or Base64URL",
+      "description_zh": "256 位密钥，hex、Base64 或 Base64URL",
+      "name": "Secret Key Generator",
+      "name_zh": "密钥生成",
+      "slug": "secret-generator"
+    },
+    {
+      "category": "security",
+      "description": "See exactly what your photos reveal",
+      "description_zh": "看清照片泄露了哪些信息",
+      "name": "EXIF Viewer",
+      "name_zh": "EXIF 查看",
+      "slug": "exif-viewer"
+    },
+    {
+      "category": "security",
+      "description": "Remove location and camera data from photos",
+      "description_zh": "抹掉照片里的位置和相机数据",
+      "name": "EXIF Remover",
+      "name_zh": "EXIF 清除",
+      "slug": "exif-remover"
+    },
+    {
+      "category": "security",
+      "description": "Check a JWT’s claims and expiry before using it",
+      "description_zh": "用 JWT 前检查声明和过期时间",
+      "name": "Token Inspector",
+      "name_zh": "令牌检查",
+      "slug": "jwt-inspect"
+    },
+    {
+      "category": "security",
+      "description": "Secure random hexadecimal strings",
+      "description_zh": "安全随机十六进制串",
+      "name": "Random Hex Generator",
+      "name_zh": "随机十六进制",
+      "slug": "random-hex"
+    },
+    {
+      "category": "security",
+      "description": "Secure random bytes as hex, Base64 and Base64URL",
+      "description_zh": "安全随机字节的 hex、Base64 和 Base64URL",
+      "name": "Random Base64 / Key Generator",
+      "name_zh": "随机 Base64 / 密钥",
+      "slug": "random-base64"
+    },
+    {
+      "category": "security",
+      "description": "Random numeric PINs",
+      "description_zh": "随机数字 PIN",
+      "name": "PIN Generator",
+      "name_zh": "PIN 码生成",
+      "slug": "pin-generator"
+    },
+    {
+      "category": "security",
+      "description": "SHA-256, SHA-384, SHA-512 and SHA-1 of any file, verify downloads",
+      "description_zh": "任意文件的 SHA-256、SHA-384、SHA-512 和 SHA-1，验证下载",
+      "name": "File Hash / Checksum",
+      "name_zh": "文件哈希 / 校验和",
+      "slug": "file-hash"
+    },
+    {
+      "category": "security",
+      "description": "Lock any file with a password (AES-256-GCM)",
+      "description_zh": "用密码锁住任意文件（AES-256-GCM）",
+      "name": "Encrypt File",
+      "name_zh": "文件加密",
+      "slug": "encrypt-file"
+    },
+    {
+      "category": "security",
+      "description": "Open a .enc file encrypted with Encrypt File",
+      "description_zh": "打开“文件加密”生成的 .enc 文件",
+      "name": "Decrypt File",
+      "name_zh": "文件解密",
+      "slug": "decrypt-file"
+    },
+    {
+      "category": "security",
+      "description": "Turn a message into password-protected Base64",
+      "description_zh": "把消息变成密码保护的 Base64",
+      "name": "Encrypt Text",
+      "name_zh": "文本加密",
+      "slug": "encrypt-text"
+    },
+    {
+      "category": "security",
+      "description": "Read a message encrypted with Encrypt Text",
+      "description_zh": "读取“文本加密”加密的消息",
+      "name": "Decrypt Text",
+      "name_zh": "文本解密",
+      "slug": "decrypt-text"
+    },
+    {
+      "category": "security",
+      "description": "Live authenticator codes from a secret or otpauth:// link, plus setup QR codes",
+      "description_zh": "从密钥或 otpauth:// 链接生成实时验证码，附设置二维码",
+      "name": "2FA Code Generator (TOTP)",
+      "name_zh": "两步验证码（TOTP）",
+      "slug": "totp-generator"
+    },
+    {
+      "category": "security",
+      "description": "Ed25519, RSA and ECDSA keys as OpenSSH, PEM and JWK",
+      "description_zh": "Ed25519、RSA 和 ECDSA 密钥，OpenSSH、PEM 和 JWK 格式",
+      "name": "Key Pair Generator",
+      "name_zh": "密钥对生成",
+      "slug": "key-pair-generator"
+    },
+    {
+      "category": "security",
+      "description": "id_ed25519 / id_rsa key pairs ready for ~/.ssh and GitHub",
+      "description_zh": "可直接放进 ~/.ssh 和 GitHub 的 id_ed25519 / id_rsa 密钥对",
+      "name": "SSH Key Generator",
+      "name_zh": "SSH 密钥生成",
+      "slug": "ssh-key-generator"
+    },
+    {
+      "category": "security",
+      "description": "2048–4096-bit RSA keys in PEM (SPKI / PKCS#8)",
+      "description_zh": "2048–4096 位 RSA 密钥，PEM（SPKI / PKCS#8）",
+      "name": "RSA Key Generator",
+      "name_zh": "RSA 密钥生成",
+      "slug": "rsa-key-generator"
+    },
+    {
+      "category": "images",
+      "description": "Inspect EXIF, camera, GPS and dimensions",
+      "description_zh": "查看 EXIF、相机、GPS 和尺寸",
+      "name": "Image Metadata",
+      "name_zh": "查看图片信息",
+      "slug": "image-metadata"
+    },
+    {
+      "category": "images",
+      "description": "Hide faces, names and numbers before sharing",
+      "description_zh": "分享前遮住人脸、姓名和号码",
+      "name": "Blur & Redact",
+      "name_zh": "打码与脱敏",
+      "slug": "image-redact"
+    },
+    {
+      "category": "pdf",
+      "description": "Strip author, software and XMP metadata",
+      "description_zh": "抹掉作者、软件和 XMP 元数据",
+      "name": "Remove PDF Metadata",
+      "name_zh": "清除 PDF 元数据",
+      "slug": "pdf-remove-metadata"
+    },
+    {
+      "category": "pdf",
+      "description": "Encrypt a PDF with a password (AES-256)",
+      "description_zh": "用密码加密 PDF（AES-256）",
+      "name": "Protect PDF",
+      "name_zh": "PDF 加密保护",
+      "slug": "pdf-protect"
+    },
+    {
+      "category": "pdf",
+      "description": "Replace the password or permissions of a protected PDF",
+      "description_zh": "更换受保护 PDF 的密码或权限",
+      "name": "Change PDF Password",
+      "name_zh": "修改 PDF 密码",
+      "slug": "pdf-change-password"
+    },
+    {
+      "category": "pdf",
+      "description": "Block copying, editing or printing without an open password",
+      "description_zh": "禁止复制、编辑或打印，无需打开密码",
+      "name": "Restrict PDF Permissions",
+      "name_zh": "PDF 权限限制",
+      "slug": "pdf-restrict"
+    },
+    {
+      "category": "developer",
+      "description": "Sign JWTs with HS256, RS256, PS256, ES256 or EdDSA",
+      "description_zh": "用 HS256、RS256、PS256、ES256 或 EdDSA 签发 JWT",
+      "name": "JWT Generator / Signer",
+      "name_zh": "JWT 生成 / 签名",
+      "slug": "jwt-generator"
+    },
+    {
+      "category": "files",
+      "description": "Type, signature, metadata and hex for any file",
+      "description_zh": "任意文件的类型、签名、元数据和十六进制",
+      "name": "File Inspector",
+      "name_zh": "文件检视",
+      "slug": "file-inspector"
+    }
+  ],
+  "social": [
+    {
+      "category": "social",
+      "description": "Post images for every platform, photo, background, headline",
+      "description_zh": "为各平台做帖子配图：照片、背景、标题",
+      "name": "Social Image Maker",
+      "name_zh": "社交配图制作",
+      "slug": "social-image-maker"
+    },
+    {
+      "category": "social",
+      "description": "Live limits for X, Instagram, LinkedIn, TikTok, YouTube, SEO and SMS",
+      "description_zh": "X、Instagram、LinkedIn、TikTok、YouTube、SEO 和 SMS 的实时字数上限",
+      "name": "Social Character Counter",
+      "name_zh": "社媒字数限制",
+      "slug": "social-character-counter"
+    },
+    {
+      "category": "social",
+      "description": "Instagram-safe line breaks and tidy hashtags",
+      "description_zh": "Instagram 安全的换行和整齐的话题标签",
+      "name": "Caption Formatter",
+      "name_zh": "文案排版",
+      "slug": "caption-formatter"
+    },
+    {
+      "category": "utilities",
+      "description": "Links, text, Wi-Fi, contacts and more, PNG or SVG",
+      "description_zh": "链接、文本、Wi-Fi、名片等，PNG 或 SVG",
+      "name": "QR Code Generator",
+      "name_zh": "二维码生成",
+      "slug": "qr-generator"
+    },
+    {
+      "category": "developer",
+      "description": "Strip utm_, fbclid, gclid and other tracking from links",
+      "description_zh": "去掉链接里的 utm_、fbclid、gclid 等跟踪参数",
+      "name": "URL Cleaner",
+      "name_zh": "链接清理",
+      "slug": "url-cleaner"
+    },
+    {
+      "category": "social",
+      "description": "Fit a photo to any platform size with safe areas",
+      "description_zh": "把照片适配各平台尺寸并保留安全区",
+      "name": "Social Image Resizer",
+      "name_zh": "社交图片改尺寸",
+      "slug": "social-image-resizer"
+    },
+    {
+      "category": "social",
+      "description": "Square posts",
+      "description_zh": "方形帖子图",
+      "name": "Instagram Post (1080×1080)",
+      "name_zh": "Instagram 帖子（1080×1080）",
+      "slug": "instagram-post-image"
+    },
+    {
+      "category": "social",
+      "description": "Stories and Reels covers with safe areas",
+      "description_zh": "带安全区的快拍和 Reels 封面",
+      "name": "Instagram Story (1080×1920)",
+      "name_zh": "Instagram 快拍（1080×1920）",
+      "slug": "instagram-story-image"
+    },
+    {
+      "category": "social",
+      "description": "In-feed images that don’t get cropped",
+      "description_zh": "不会被裁切的信息流配图",
+      "name": "X / Twitter Post Image (1600×900)",
+      "name_zh": "X / Twitter 帖子图（1600×900）",
+      "slug": "x-post-image"
+    },
+    {
+      "category": "social",
+      "description": "Profile header with avatar overlap guide",
+      "description_zh": "带头像遮挡参考线的个人主页头图",
+      "name": "X / Twitter Header (1500×500)",
+      "name_zh": "X / Twitter 头图（1500×500）",
+      "slug": "x-header-image"
+    },
+    {
+      "category": "social",
+      "description": "Feed images and article covers",
+      "description_zh": "信息流配图和文章封面",
+      "name": "LinkedIn Post (1200×627)",
+      "name_zh": "LinkedIn 帖子（1200×627）",
+      "slug": "linkedin-post-image"
+    },
+    {
+      "category": "social",
+      "description": "Profile background banner",
+      "description_zh": "个人主页背景横幅",
+      "name": "LinkedIn Banner (1584×396)",
+      "name_zh": "LinkedIn 横幅（1584×396）",
+      "slug": "linkedin-banner-image"
+    },
+    {
+      "category": "social",
+      "description": "Bold thumbnails with big readable text",
+      "description_zh": "文字醒目清晰的大胆缩略图",
+      "name": "YouTube Thumbnail (1280×720)",
+      "name_zh": "YouTube 封面（1280×720）",
+      "slug": "youtube-thumbnail-image"
+    },
+    {
+      "category": "social",
+      "description": "Channel art with the TV/desktop/mobile safe area",
+      "description_zh": "带电视/桌面/手机安全区的频道头图",
+      "name": "YouTube Banner (2560×1440)",
+      "name_zh": "YouTube 频道横幅（2560×1440）",
+      "slug": "youtube-banner-image"
+    },
+    {
+      "category": "social",
+      "description": "Link-preview images for websites and blogs",
+      "description_zh": "为网站和博客生成链接预览图",
+      "name": "Open Graph Image (1200×630)",
+      "name_zh": "Open Graph 分享图（1200×630）",
+      "slug": "og-image-maker"
+    },
+    {
+      "category": "social",
+      "description": "Square or round avatars from any photo",
+      "description_zh": "任意照片裁成方形或圆形头像",
+      "name": "Profile Picture Maker",
+      "name_zh": "头像制作",
+      "slug": "profile-picture-maker"
+    },
+    {
+      "category": "social",
+      "description": "Keep blank lines in Instagram and LinkedIn posts",
+      "description_zh": "在 Instagram 和 LinkedIn 帖子里保留空行",
+      "name": "Line Break Formatter",
+      "name_zh": "换行保留",
+      "slug": "line-break-formatter"
+    },
+    {
+      "category": "social",
+      "description": "Turn words into clean, unique #CamelCase hashtags",
+      "description_zh": "把词变成干净去重的 #CamelCase 话题",
+      "name": "Hashtag Formatter",
+      "name_zh": "话题标签整理",
+      "slug": "hashtag-formatter"
+    },
+    {
+      "category": "social",
+      "description": "Split long text into numbered posts for X, Threads, Bluesky or Mastodon",
+      "description_zh": "把长文拆成编号帖子，适配 X、Threads、Bluesky 或 Mastodon",
+      "name": "Thread Splitter",
+      "name_zh": "长文拆推",
+      "slug": "thread-splitter"
+    },
+    {
+      "category": "images",
+      "description": "Classic top and bottom text on any image",
+      "description_zh": "给任意图片加经典的上下文字梗图",
+      "name": "Meme Generator",
+      "name_zh": "表情包生成",
+      "slug": "meme-generator"
+    },
+    {
+      "category": "images",
+      "description": "A clean caption bar above or below an image",
+      "description_zh": "在图片上下方加干净的说明条",
+      "name": "Add Caption to Image",
+      "name_zh": "图片加字幕",
+      "slug": "add-caption"
+    },
+    {
+      "category": "developer",
+      "description": "Campaign URLs with utm_source, medium and campaign",
+      "description_zh": "带 utm_source、medium 和 campaign 的营销链接",
+      "name": "UTM Link Builder",
+      "name_zh": "UTM 链接构建",
+      "slug": "utm-builder"
+    },
+    {
+      "category": "developer",
+      "description": "Beautiful highlighted code screenshots for slides and posts",
+      "description_zh": "为幻灯片和帖子生成漂亮的代码截图",
+      "name": "Code to Image",
+      "name_zh": "代码转图片",
+      "slug": "code-to-image"
+    },
+    {
+      "category": "text",
+      "description": "Collect #hashtags from posts",
+      "description_zh": "从帖子中收集 #话题",
+      "name": "Extract Hashtags",
+      "name_zh": "提取话题标签",
+      "slug": "extract-hashtags"
+    },
+    {
+      "category": "text",
+      "description": "Collect @mentions from posts",
+      "description_zh": "从帖子中收集 @用户名",
+      "name": "Extract Mentions",
+      "name_zh": "提取提及",
+      "slug": "extract-mentions"
+    },
+    {
+      "category": "text",
+      "description": "30 Unicode styles: bold, script, bubbles, upside-down, that paste anywhere",
+      "description_zh": "30 种 Unicode 样式：粗体、手写、圆圈、倒置等，随贴随用",
+      "name": "Fancy Text Generator",
+      "name_zh": "花式文字生成",
+      "slug": "fancy-text-generator"
+    },
+    {
+      "category": "text",
+      "description": "𝐁𝐨𝐥𝐝 Unicode text for posts and bios",
+      "description_zh": "𝐁𝐨𝐥𝐝 Unicode 粗体，适合帖子和简介",
+      "name": "Bold Text Generator",
+      "name_zh": "粗体文字生成",
+      "slug": "bold-text-generator"
+    },
+    {
+      "category": "text",
+      "description": "𝘐𝘵𝘢𝘭𝘪𝘤 Unicode text that pastes anywhere",
+      "description_zh": "𝘐𝘵𝘢𝘭𝘪𝘤 Unicode 斜体，随贴随用",
+      "name": "Italic Text Generator",
+      "name_zh": "斜体文字生成",
+      "slug": "italic-text-generator"
+    },
+    {
+      "category": "text",
+      "description": "𝒮𝒸𝓇𝒾𝓅𝓉 and cursive Unicode letters",
+      "description_zh": "𝒮𝒸𝓇𝒾𝓅𝓽 和花体 Unicode 字母",
+      "name": "Cursive Text Generator",
+      "name_zh": "手写体文字生成",
+      "slug": "cursive-text-generator"
+    },
+    {
+      "category": "text",
+      "description": "S̶t̶r̶i̶k̶e̶ through text with combining marks",
+      "description_zh": "S̶t̶r̶i̶k̶e̶ 组合字符加删除线",
+      "name": "Strikethrough Text",
+      "name_zh": "删除线文字",
+      "slug": "strikethrough-text"
+    },
+    {
+      "category": "text",
+      "description": "Flip text upside down (ʇxǝʇ uʍop ǝpısdn)",
+      "description_zh": "把文字上下翻转（ʇxǝʇ uʍop ǝpısdn）",
+      "name": "Upside Down Text",
+      "name_zh": "倒置文字",
+      "slug": "upside-down-text"
+    },
+    {
+      "category": "text",
+      "description": "sᴍᴀʟʟ ᴄᴀᴘs Unicode text",
+      "description_zh": "sᴍᴀʟʟ ᴄᴀᴘs Unicode 小型大写",
+      "name": "Small Caps Text",
+      "name_zh": "小型大写文字",
+      "slug": "small-caps-text"
+    },
+    {
+      "category": "text",
+      "description": "Ⓒⓘⓡⓒⓛⓔⓓ and squared letters",
+      "description_zh": "Ⓒⓘⓡⓒⓛⓔⓓ 圆圈和方框字母",
+      "name": "Bubble Text",
+      "name_zh": "圆圈文字",
+      "slug": "bubble-text"
+    }
+  ],
+  "text": [
+    {
+      "category": "text",
+      "description": "Write Markdown with a live, sanitized preview",
+      "description_zh": "写 Markdown，实时净化预览",
+      "name": "Markdown Editor",
+      "name_zh": "Markdown 编辑器",
+      "slug": "markdown-editor"
+    },
+    {
+      "category": "text",
+      "description": "Trim, dedupe, sort and clean up messy text",
+      "description_zh": "去空格、去重、排序，整理杂乱文本",
+      "name": "Text Cleaner",
+      "name_zh": "文本清洗",
+      "slug": "text-cleaner"
+    },
+    {
+      "category": "text",
+      "description": "Count words as you type or paste",
+      "description_zh": "边输入边统计词数",
+      "name": "Word Counter",
+      "name_zh": "字数统计",
+      "slug": "word-counter"
+    },
+    {
+      "category": "text",
+      "description": "UPPER, lower, Title, Sentence and code cases",
+      "description_zh": "大写、小写、Title、句首大写和代码命名风格",
+      "name": "Case Converter",
+      "name_zh": "大小写转换",
+      "slug": "case-converter"
+    },
+    {
+      "category": "text",
+      "description": "Render a Markdown file full-width",
+      "description_zh": "全宽渲染 Markdown 文件",
+      "name": "Markdown Preview",
+      "name_zh": "Markdown 预览",
+      "slug": "markdown-preview"
+    },
+    {
+      "category": "text",
+      "description": "Words, sentences, paragraphs, reading time",
+      "description_zh": "词、句、段和阅读时长",
+      "name": "Text Analyzer",
+      "name_zh": "文本分析",
+      "slug": "text-analyzer"
+    },
+    {
+      "category": "text",
+      "description": "Characters with and without spaces, bytes",
+      "description_zh": "含空格与不含空格的字符数、字节数",
+      "name": "Character Counter",
+      "name_zh": "字符统计",
+      "slug": "character-counter"
+    },
+    {
+      "category": "text",
+      "description": "Estimate reading and speaking time",
+      "description_zh": "估算阅读和朗读时间",
+      "name": "Reading Time",
+      "name_zh": "阅读时长",
+      "slug": "reading-time"
+    },
+    {
+      "category": "text",
+      "description": "Keep the first of every repeated line",
+      "description_zh": "重复行只保留第一行",
+      "name": "Remove Duplicate Lines",
+      "name_zh": "删除重复行",
+      "slug": "remove-duplicate-lines"
+    },
+    {
+      "category": "text",
+      "description": "Alphabetical, natural or by length",
+      "description_zh": "按字母、自然序或长度排序",
+      "name": "Sort Lines",
+      "name_zh": "行排序",
+      "slug": "sort-lines"
+    },
+    {
+      "category": "text",
+      "description": "Flip the order of lines",
+      "description_zh": "翻转行的顺序",
+      "name": "Reverse Lines",
+      "name_zh": "行倒序",
+      "slug": "reverse-lines"
+    },
+    {
+      "category": "text",
+      "description": "Delete blank lines",
+      "description_zh": "删掉空白行",
+      "name": "Remove Empty Lines",
+      "name_zh": "删除空行",
+      "slug": "remove-empty-lines"
+    },
+    {
+      "category": "text",
+      "description": "Pull every link out of text",
+      "description_zh": "从文本里揪出所有网址",
+      "name": "Extract URLs",
+      "name_zh": "提取链接",
+      "slug": "extract-urls"
+    },
+    {
+      "category": "text",
+      "description": "Find every email address",
+      "description_zh": "找出所有邮箱地址",
+      "name": "Extract Emails",
+      "name_zh": "提取邮箱",
+      "slug": "extract-emails"
+    },
+    {
+      "category": "text",
+      "description": "Collect #hashtags from posts",
+      "description_zh": "从帖子中收集 #话题",
+      "name": "Extract Hashtags",
+      "name_zh": "提取话题标签",
+      "slug": "extract-hashtags"
+    },
+    {
+      "category": "text",
+      "description": "Collect @mentions from posts",
+      "description_zh": "从帖子中收集 @用户名",
+      "name": "Extract Mentions",
+      "name_zh": "提取提及",
+      "slug": "extract-mentions"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to camelCase",
+      "description_zh": "把文本转成 camelCase",
+      "name": "camelCase",
+      "name_zh": "camelCase 转换",
+      "slug": "camel-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to PascalCase",
+      "description_zh": "把文本转成 PascalCase",
+      "name": "PascalCase",
+      "name_zh": "PascalCase 转换",
+      "slug": "pascal-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to snake_case",
+      "description_zh": "把文本转成 snake_case",
+      "name": "snake_case",
+      "name_zh": "snake_case 转换",
+      "slug": "snake-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to kebab-case",
+      "description_zh": "把文本转成 kebab-case",
+      "name": "kebab-case",
+      "name_zh": "kebab-case 转换",
+      "slug": "kebab-case"
+    },
+    {
+      "category": "text",
+      "description": "Turn titles into clean URL slugs",
+      "description_zh": "把标题变成干净的 URL slug",
+      "name": "Slug Generator",
+      "name_zh": "URL 别名生成",
+      "slug": "slug-generator"
+    },
+    {
+      "category": "text",
+      "description": "Placeholder paragraphs, sentences or words",
+      "description_zh": "占位段落、句子或单词",
+      "name": "Lorem Ipsum",
+      "name_zh": "Lorem Ipsum 占位文本",
+      "slug": "lorem-ipsum"
+    },
+    {
+      "category": "text",
+      "description": "Compare two versions of any text",
+      "description_zh": "比较任意文本的两个版本",
+      "name": "Text Diff",
+      "name_zh": "文本差异",
+      "slug": "text-diff"
+    },
+    {
+      "category": "text",
+      "description": "Replace text with plain or regex search",
+      "description_zh": "支持普通文本或正则的替换",
+      "name": "Find & Replace",
+      "name_zh": "查找替换",
+      "slug": "find-replace"
+    },
+    {
+      "category": "text",
+      "description": "Add or remove line numbers",
+      "description_zh": "添加或移除行号",
+      "name": "Line Numbers",
+      "name_zh": "加行号",
+      "slug": "line-numbers"
+    },
+    {
+      "category": "text",
+      "description": "Reveal tabs, NBSPs and invisible characters",
+      "description_zh": "显示制表符、NBSP 和不可见字符",
+      "name": "Whitespace Visualizer",
+      "name_zh": "空白字符可视化",
+      "slug": "whitespace-visualizer"
+    },
+    {
+      "category": "text",
+      "description": "Convert Markdown to clean, sanitized HTML",
+      "description_zh": "把 Markdown 转成干净、已净化的 HTML",
+      "name": "Markdown to HTML",
+      "name_zh": "Markdown 转 HTML",
+      "slug": "markdown-to-html"
+    },
+    {
+      "category": "text",
+      "description": "Convert HTML (sanitized first) into Markdown",
+      "description_zh": "把 HTML（先净化）转成 Markdown",
+      "name": "HTML to Markdown",
+      "name_zh": "HTML 转 Markdown",
+      "slug": "html-to-markdown"
+    },
+    {
+      "category": "text",
+      "description": "Table of contents with GitHub-style anchors",
+      "description_zh": "带 GitHub 风格锚点的目录",
+      "name": "Markdown TOC Generator",
+      "name_zh": "Markdown 目录生成",
+      "slug": "markdown-toc"
+    },
+    {
+      "category": "text",
+      "description": "Every link, image and reference in a Markdown file",
+      "description_zh": "提取 Markdown 文件里的所有链接、图片和引用",
+      "name": "Markdown Link Extractor",
+      "name_zh": "Markdown 链接提取",
+      "slug": "markdown-link-extractor"
+    },
+    {
+      "category": "text",
+      "description": "Consistent headings, bullets and spacing",
+      "description_zh": "统一的标题、列表和间距",
+      "name": "Markdown Formatter",
+      "name_zh": "Markdown 格式化",
+      "slug": "markdown-formatter"
+    },
+    {
+      "category": "text",
+      "description": "Overused words and accidental doubles like “the the”",
+      "description_zh": "找出用词过量或“the the”这类笔误",
+      "name": "Duplicate Word Finder",
+      "name_zh": "重复词查找",
+      "slug": "duplicate-word-finder"
+    },
+    {
+      "category": "text",
+      "description": "Phrases you used more than once",
+      "description_zh": "找出你用了不止一次的短语",
+      "name": "Repeated Phrase Finder",
+      "name_zh": "重复短语查找",
+      "slug": "repeated-phrase-finder"
+    },
+    {
+      "category": "text",
+      "description": "Randomize the order of lines",
+      "description_zh": "随机打乱行的顺序",
+      "name": "Shuffle Lines",
+      "name_zh": "行乱序",
+      "slug": "shuffle-lines"
+    },
+    {
+      "category": "text",
+      "description": "Remove spaces at the start and end of every line",
+      "description_zh": "去掉每行开头和结尾的空格",
+      "name": "Trim Whitespace",
+      "name_zh": "去除首尾空格",
+      "slug": "trim-whitespace"
+    },
+    {
+      "category": "text",
+      "description": "Collapse runs of spaces into one",
+      "description_zh": "连续空格合并为一个",
+      "name": "Remove Extra Spaces",
+      "name_zh": "去除多余空格",
+      "slug": "remove-extra-spaces"
+    },
+    {
+      "category": "text",
+      "description": "Plain text from HTML markup",
+      "description_zh": "从 HTML 得到纯文本",
+      "name": "Strip HTML Tags",
+      "name_zh": "去除 HTML 标签",
+      "slug": "strip-html-tags"
+    },
+    {
+      "category": "text",
+      "description": "Replace curly quotes and apostrophes with straight ones",
+      "description_zh": "把弯引号和撇号换成直引号",
+      "name": "Smart Quotes to Straight",
+      "name_zh": "弯引号转直引号",
+      "slug": "smart-quotes"
+    },
+    {
+      "category": "text",
+      "description": "Pull every number out of text",
+      "description_zh": "从文本里揪出所有数字",
+      "name": "Extract Numbers",
+      "name_zh": "提取数字",
+      "slug": "extract-numbers"
+    },
+    {
+      "category": "text",
+      "description": "Find phone numbers in text",
+      "description_zh": "从文本中找出电话号码",
+      "name": "Extract Phone Numbers",
+      "name_zh": "提取电话号码",
+      "slug": "extract-phone-numbers"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to CONSTANT_CASE",
+      "description_zh": "把文本转成 CONSTANT_CASE",
+      "name": "CONSTANT_CASE",
+      "name_zh": "CONSTANT_CASE 转换",
+      "slug": "constant-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to dot.case",
+      "description_zh": "把文本转成 dot.case",
+      "name": "dot.case",
+      "name_zh": "dot.case 转换",
+      "slug": "dot-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to path/case",
+      "description_zh": "把文本转成 path/case",
+      "name": "path/case",
+      "name_zh": "path/case 转换",
+      "slug": "path-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to lowercase",
+      "description_zh": "把文本转成小写",
+      "name": "lowercase",
+      "name_zh": "转小写",
+      "slug": "lowercase"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to UPPERCASE",
+      "description_zh": "把文本转成大写",
+      "name": "UPPERCASE",
+      "name_zh": "转大写",
+      "slug": "uppercase"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to Title Case",
+      "description_zh": "把文本转成 Title Case",
+      "name": "Title Case",
+      "name_zh": "每词首字母大写",
+      "slug": "title-case"
+    },
+    {
+      "category": "text",
+      "description": "Convert text to Sentence case",
+      "description_zh": "把文本转成 Sentence case",
+      "name": "Sentence case",
+      "name_zh": "句首大写",
+      "slug": "sentence-case"
+    },
+    {
+      "category": "text",
+      "description": "Sentences, average length and readability",
+      "description_zh": "句子数、平均句长和可读性",
+      "name": "Sentence Counter",
+      "name_zh": "句子统计",
+      "slug": "sentence-counter"
+    },
+    {
+      "category": "text",
+      "description": "How many paragraphs, words per paragraph",
+      "description_zh": "段落数和每段词数",
+      "name": "Paragraph Counter",
+      "name_zh": "段落统计",
+      "slug": "paragraph-counter"
+    },
+    {
+      "category": "text",
+      "description": "Lines, blank lines and the longest line",
+      "description_zh": "总行数、空行和最长的行",
+      "name": "Line Counter",
+      "name_zh": "行数统计",
+      "slug": "line-counter"
+    },
+    {
+      "category": "text",
+      "description": "Compare two Markdown documents line by line",
+      "description_zh": "逐行比较两个 Markdown 文档",
+      "name": "Markdown Diff",
+      "name_zh": "Markdown 对比",
+      "slug": "markdown-diff"
+    },
+    {
+      "category": "text",
+      "description": "30 Unicode styles: bold, script, bubbles, upside-down, that paste anywhere",
+      "description_zh": "30 种 Unicode 样式：粗体、手写、圆圈、倒置等，随贴随用",
+      "name": "Fancy Text Generator",
+      "name_zh": "花式文字生成",
+      "slug": "fancy-text-generator"
+    },
+    {
+      "category": "text",
+      "description": "𝐁𝐨𝐥𝐝 Unicode text for posts and bios",
+      "description_zh": "𝐁𝐨𝐥𝐝 Unicode 粗体，适合帖子和简介",
+      "name": "Bold Text Generator",
+      "name_zh": "粗体文字生成",
+      "slug": "bold-text-generator"
+    },
+    {
+      "category": "text",
+      "description": "𝘐𝘵𝘢𝘭𝘪𝘤 Unicode text that pastes anywhere",
+      "description_zh": "𝘐𝘵𝘢𝘭𝘪𝘤 Unicode 斜体，随贴随用",
+      "name": "Italic Text Generator",
+      "name_zh": "斜体文字生成",
+      "slug": "italic-text-generator"
+    },
+    {
+      "category": "text",
+      "description": "𝒮𝒸𝓇𝒾𝓅𝓉 and cursive Unicode letters",
+      "description_zh": "𝒮𝒸𝓇𝒾𝓅𝓽 和花体 Unicode 字母",
+      "name": "Cursive Text Generator",
+      "name_zh": "手写体文字生成",
+      "slug": "cursive-text-generator"
+    },
+    {
+      "category": "text",
+      "description": "S̶t̶r̶i̶k̶e̶ through text with combining marks",
+      "description_zh": "S̶t̶r̶i̶k̶e̶ 组合字符加删除线",
+      "name": "Strikethrough Text",
+      "name_zh": "删除线文字",
+      "slug": "strikethrough-text"
+    },
+    {
+      "category": "text",
+      "description": "Flip text upside down (ʇxǝʇ uʍop ǝpısdn)",
+      "description_zh": "把文字上下翻转（ʇxǝʇ uʍop ǝpısdn）",
+      "name": "Upside Down Text",
+      "name_zh": "倒置文字",
+      "slug": "upside-down-text"
+    },
+    {
+      "category": "text",
+      "description": "sᴍᴀʟʟ ᴄᴀᴘs Unicode text",
+      "description_zh": "sᴍᴀʟʟ ᴄᴀᴘs Unicode 小型大写",
+      "name": "Small Caps Text",
+      "name_zh": "小型大写文字",
+      "slug": "small-caps-text"
+    },
+    {
+      "category": "text",
+      "description": "Ⓒⓘⓡⓒⓛⓔⓓ and squared letters",
+      "description_zh": "Ⓒⓘⓡⓒⓛⓔⓓ 圆圈和方框字母",
+      "name": "Bubble Text",
+      "name_zh": "圆圈文字",
+      "slug": "bubble-text"
+    },
+    {
+      "category": "text",
+      "description": "Turn Unicode-styled text back into normal letters",
+      "description_zh": "把 Unicode 花式文字还原成普通字母",
+      "name": "Fancy Text to Plain Text",
+      "name_zh": "花式文字转普通文本",
+      "slug": "fancy-to-plain-text"
+    },
+    {
+      "category": "images",
+      "description": "Text art from an image, plain, Unicode blocks or coloured HTML",
+      "description_zh": "把图片变成字符画：纯文本、Unicode 块或彩色 HTML",
+      "name": "Image to ASCII Art",
+      "name_zh": "图片转 ASCII 艺术",
+      "slug": "image-to-ascii"
+    },
+    {
+      "category": "pdf",
+      "description": "Extract the text layer from every page",
+      "description_zh": "提取每一页的文字层",
+      "name": "PDF to Text",
+      "name_zh": "PDF 转文字",
+      "slug": "pdf-to-text"
+    },
+    {
+      "category": "pdf",
+      "description": "Turn plain text into a clean, paginated PDF",
+      "description_zh": "把纯文本变成干净的分页 PDF",
+      "name": "Text to PDF",
+      "name_zh": "文本转 PDF",
+      "slug": "text-to-pdf"
+    },
+    {
+      "category": "pdf",
+      "description": "Print Markdown as a styled PDF (any language)",
+      "description_zh": "把 Markdown 打印成带样式的 PDF（支持任何语言）",
+      "name": "Markdown to PDF",
+      "name_zh": "Markdown 转 PDF",
+      "slug": "markdown-to-pdf"
+    },
+    {
+      "category": "developer",
+      "description": "Code point, UTF-8/16 bytes and type of every character",
+      "description_zh": "每个字符的码位、UTF-8/16 字节和类别",
+      "name": "Unicode Character Inspector",
+      "name_zh": "Unicode 字符查看",
+      "slug": "unicode-inspector"
+    },
+    {
+      "category": "security",
+      "description": "Black out emails, phone numbers, cards and names",
+      "description_zh": "遮盖邮箱、电话、卡号和姓名",
+      "name": "Text Redactor",
+      "name_zh": "文本脱敏",
+      "slug": "text-redactor"
+    },
+    {
+      "category": "security",
+      "description": "Turn a message into password-protected Base64",
+      "description_zh": "把消息变成密码保护的 Base64",
+      "name": "Encrypt Text",
+      "name_zh": "文本加密",
+      "slug": "encrypt-text"
+    },
+    {
+      "category": "security",
+      "description": "Read a message encrypted with Encrypt Text",
+      "description_zh": "读取“文本加密”加密的消息",
+      "name": "Decrypt Text",
+      "name_zh": "文本解密",
+      "slug": "decrypt-text"
+    }
+  ],
+  "utilities": [
+    {
+      "category": "utilities",
+      "description": "Length, mass, temperature, data, speed and more",
+      "description_zh": "长度、质量、温度、数据、速度等",
+      "name": "Unit Converter",
+      "name_zh": "单位换算",
+      "slug": "unit-converter"
+    },
+    {
+      "category": "utilities",
+      "description": "Growth with contributions, year by year",
+      "description_zh": "含定期投入的增长，逐年展示",
+      "name": "Compound Interest",
+      "name_zh": "复利计算",
+      "slug": "compound-interest"
+    },
+    {
+      "category": "utilities",
+      "description": "Links, text, Wi-Fi, contacts and more, PNG or SVG",
+      "description_zh": "链接、文本、Wi-Fi、名片等，PNG 或 SVG",
+      "name": "QR Code Generator",
+      "name_zh": "二维码生成",
+      "slug": "qr-generator"
+    },
+    {
+      "category": "developer",
+      "description": "Unix time, ISO 8601 and time zones",
+      "description_zh": "Unix 时间、ISO 8601 和时区",
+      "name": "Timestamp Converter",
+      "name_zh": "时间戳转换",
+      "slug": "timestamp-converter"
+    },
+    {
+      "category": "utilities",
+      "description": "Current epoch time and conversions",
+      "description_zh": "当前纪元时间和各种换算",
+      "name": "Unix Timestamp",
+      "name_zh": "Unix 时间戳",
+      "slug": "unix-timestamp"
+    },
+    {
+      "category": "utilities",
+      "description": "Calculate and scale dimensions by ratio",
+      "description_zh": "按比例计算和缩放尺寸",
+      "name": "Aspect Ratio Calculator",
+      "name_zh": "比例计算",
+      "slug": "aspect-ratio"
+    },
+    {
+      "category": "utilities",
+      "description": "Convert length units instantly",
+      "description_zh": "即时换算长度单位",
+      "name": "Length Converter",
+      "name_zh": "长度单位换算",
+      "slug": "length-converter"
+    },
+    {
+      "category": "utilities",
+      "description": "Convert weight units instantly",
+      "description_zh": "即时换算重量单位",
+      "name": "Weight Converter",
+      "name_zh": "重量单位换算",
+      "slug": "weight-converter"
+    },
+    {
+      "category": "utilities",
+      "description": "Convert temperature units instantly",
+      "description_zh": "即时换算温度单位",
+      "name": "Temperature Converter",
+      "name_zh": "温度单位换算",
+      "slug": "temperature-converter"
+    },
+    {
+      "category": "utilities",
+      "description": "Convert speed units instantly",
+      "description_zh": "即时换算速度单位",
+      "name": "Speed Converter",
+      "name_zh": "速度单位换算",
+      "slug": "speed-converter"
+    },
+    {
+      "category": "utilities",
+      "description": "Convert area units instantly",
+      "description_zh": "即时换算面积单位",
+      "name": "Area Converter",
+      "name_zh": "面积单位换算",
+      "slug": "area-converter"
+    },
+    {
+      "category": "utilities",
+      "description": "Convert volume units instantly",
+      "description_zh": "即时换算体积单位",
+      "name": "Volume Converter",
+      "name_zh": "体积单位换算",
+      "slug": "volume-converter"
+    },
+    {
+      "category": "utilities",
+      "description": "Convert bytes units instantly",
+      "description_zh": "即时换算字节单位",
+      "name": "Bytes Converter",
+      "name_zh": "字节单位换算",
+      "slug": "bytes-converter"
+    },
+    {
+      "category": "utilities",
+      "description": "Percent of, what percent, change and difference",
+      "description_zh": "求百分比、占比、变化率和差值",
+      "name": "Percentage Calculator",
+      "name_zh": "百分比计算",
+      "slug": "percentage-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Increase or decrease between two values",
+      "description_zh": "两个数值之间的增减幅度",
+      "name": "Percentage Change",
+      "name_zh": "百分比变化",
+      "slug": "percentage-change"
+    },
+    {
+      "category": "utilities",
+      "description": "Simplify ratios and solve a : b = c : x",
+      "description_zh": "化简比例并解 a : b = c : x",
+      "name": "Ratio Calculator",
+      "name_zh": "比例计算",
+      "slug": "ratio-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Compound annual growth rate between two values",
+      "description_zh": "两个数值间的年化复合增长率",
+      "name": "CAGR Calculator",
+      "name_zh": "复合年均增长率（CAGR）",
+      "slug": "cagr-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Monthly payment, total interest and amortization",
+      "description_zh": "月供、总利息和还款计划表",
+      "name": "Loan Calculator",
+      "name_zh": "贷款计算",
+      "slug": "loan-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Equated monthly installment for any loan",
+      "description_zh": "任意贷款的每月等额还款",
+      "name": "EMI Calculator",
+      "name_zh": "EMI 等额月供计算",
+      "slug": "emi-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Sale price, savings and stacked discounts",
+      "description_zh": "折后价、省了多少和多重折扣",
+      "name": "Discount Calculator",
+      "name_zh": "折扣计算",
+      "slug": "discount-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Tip and split the bill",
+      "description_zh": "算小费并分摊账单",
+      "name": "Tip Calculator",
+      "name_zh": "小费计算",
+      "slug": "tip-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Add and subtract hours, minutes and seconds",
+      "description_zh": "加减小时、分钟和秒",
+      "name": "Time Calculator",
+      "name_zh": "时间加减计算",
+      "slug": "time-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Days, weeks and business days between dates",
+      "description_zh": "两个日期之间的天数、周数和工作日",
+      "name": "Date Difference",
+      "name_zh": "日期间隔",
+      "slug": "date-difference"
+    },
+    {
+      "category": "utilities",
+      "description": "Compare a moment across time zones",
+      "description_zh": "同一时刻在各时区的对照",
+      "name": "Time Zone Converter",
+      "name_zh": "时区换算",
+      "slug": "timezone-converter"
+    },
+    {
+      "category": "utilities",
+      "description": "Pixels, inches and DPI for printing",
+      "description_zh": "打印时的像素、英寸和 DPI",
+      "name": "DPI & Print Size",
+      "name_zh": "DPI 与打印尺寸",
+      "slug": "dpi-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Megapixels, aspect ratio and pixel density",
+      "description_zh": "百万像素、宽高比和像素密度",
+      "name": "Resolution Calculator",
+      "name_zh": "分辨率计算",
+      "slug": "resolution-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Trigonometry, logs, powers, factorials and history",
+      "description_zh": "三角函数、对数、幂、阶乘和历史记录",
+      "name": "Scientific Calculator",
+      "name_zh": "科学计算器",
+      "slug": "scientific-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Interest on a principal without compounding",
+      "description_zh": "不计复利的利息",
+      "name": "Simple Interest",
+      "name_zh": "单利计算",
+      "slug": "simple-interest"
+    },
+    {
+      "category": "utilities",
+      "description": "Future value of a monthly investment plan",
+      "description_zh": "每月定投计划的未来价值",
+      "name": "SIP Calculator",
+      "name_zh": "SIP 定投计算",
+      "slug": "sip-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Future cost and purchasing power over time",
+      "description_zh": "随时间推移的未来成本和购买力",
+      "name": "Inflation Calculator",
+      "name_zh": "通胀计算",
+      "slug": "inflation-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "How long until you reach a savings target",
+      "description_zh": "多久能达到存款目标",
+      "name": "Savings Goal Calculator",
+      "name_zh": "存款目标计算",
+      "slug": "savings-goal"
+    },
+    {
+      "category": "utilities",
+      "description": "Years for an investment to double",
+      "description_zh": "投资翻倍需要多少年",
+      "name": "Rule of 72",
+      "name_zh": "72 法则",
+      "slug": "rule-of-72"
+    },
+    {
+      "category": "utilities",
+      "description": "Which pack is better value per gram, ml or piece",
+      "description_zh": "每克、每毫升、每件哪个更划算",
+      "name": "Unit Price Comparison",
+      "name_zh": "单价比较",
+      "slug": "unit-price"
+    },
+    {
+      "category": "utilities",
+      "description": "Add or remove tax from a price",
+      "description_zh": "给价格加上或去掉税费",
+      "name": "VAT / GST / Sales Tax",
+      "name_zh": "增值税 / GST / 销售税",
+      "slug": "vat-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Mean, sum and count of a list of numbers",
+      "description_zh": "一组数的均值、总和与个数",
+      "name": "Average Calculator",
+      "name_zh": "平均值计算",
+      "slug": "average-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Average where each value has a weight",
+      "description_zh": "每个数值带权重的平均",
+      "name": "Weighted Average",
+      "name_zh": "加权平均",
+      "slug": "weighted-average"
+    },
+    {
+      "category": "utilities",
+      "description": "Is it prime? Prime factorization and the next prime",
+      "description_zh": "是质数吗？质因数分解和下一个质数",
+      "name": "Prime Number Checker",
+      "name_zh": "质数判断",
+      "slug": "prime-checker"
+    },
+    {
+      "category": "utilities",
+      "description": "Greatest common divisor and least common multiple",
+      "description_zh": "GCD 和 LCM 计算器",
+      "name": "GCD & LCM Calculator",
+      "name_zh": "最大公约数与最小公倍数",
+      "slug": "gcd-lcm"
+    },
+    {
+      "category": "utilities",
+      "description": "Exact n! for large numbers",
+      "description_zh": "大数的精确 n!",
+      "name": "Factorial Calculator",
+      "name_zh": "阶乘计算",
+      "slug": "factorial-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Powers and nth roots",
+      "description_zh": "乘方和 n 次方根",
+      "name": "Exponent & Root Calculator",
+      "name_zh": "幂与开方计算",
+      "slug": "exponent-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "log in any base, ln and log₂",
+      "description_zh": "任意底的对数、ln 和 log₂",
+      "name": "Logarithm Calculator",
+      "name_zh": "对数计算",
+      "slug": "logarithm-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Modulo vs. remainder, and the integer quotient",
+      "description_zh": "取模与余数的区别，以及整商",
+      "name": "Modulo Calculator",
+      "name_zh": "取模计算",
+      "slug": "modulo-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Real and complex roots of ax² + bx + c",
+      "description_zh": "ax² + bx + c 的实根与复根",
+      "name": "Quadratic Equation Solver",
+      "name_zh": "一元二次方程求解",
+      "slug": "quadratic-solver"
+    },
+    {
+      "category": "utilities",
+      "description": "Add, subtract, multiply and divide fractions",
+      "description_zh": "分数加减乘除",
+      "name": "Fraction Calculator",
+      "name_zh": "分数计算",
+      "slug": "fraction-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Split a bill and tip between people",
+      "description_zh": "按人数分摊账单和小费",
+      "name": "Split Bill Calculator",
+      "name_zh": "AA 分摊计算",
+      "slug": "split-bill"
+    },
+    {
+      "category": "utilities",
+      "description": "Solve a : b = c : x and simplify ratios",
+      "description_zh": "解 a : b = c : x 并化简比例",
+      "name": "Proportion Calculator",
+      "name_zh": "比例求解",
+      "slug": "proportion-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Monthly payment, total interest and amortization",
+      "description_zh": "月供、总利息和还款计划表",
+      "name": "Mortgage Calculator",
+      "name_zh": "房贷计算",
+      "slug": "mortgage-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Current time across cities and time zones",
+      "description_zh": "各城市和时区的当前时间",
+      "name": "World Clock",
+      "name_zh": "世界时钟",
+      "slug": "world-clock"
+    },
+    {
+      "category": "utilities",
+      "description": "Let guests join your Wi-Fi by scanning",
+      "description_zh": "客人扫码即可连 Wi-Fi",
+      "name": "Wi-Fi QR Code",
+      "name_zh": "Wi-Fi 二维码",
+      "slug": "wifi-qr"
+    },
+    {
+      "category": "utilities",
+      "description": "A scannable business card",
+      "description_zh": "可扫描的电子名片",
+      "name": "Contact QR Code (vCard)",
+      "name_zh": "名片二维码（vCard）",
+      "slug": "vcard-qr"
+    },
+    {
+      "category": "utilities",
+      "description": "Read QR codes from images, screenshots or your camera",
+      "description_zh": "从图片、截图或摄像头读取二维码",
+      "name": "QR Code Scanner",
+      "name_zh": "二维码识别",
+      "slug": "qr-scanner"
+    },
+    {
+      "category": "utilities",
+      "description": "Code 128, EAN-13, UPC-A, EAN-8 and Code 39",
+      "description_zh": "Code 128、EAN-13、UPC-A、EAN-8 和 Code 39",
+      "name": "Barcode Generator",
+      "name_zh": "条形码生成",
+      "slug": "barcode-generator"
+    },
+    {
+      "category": "utilities",
+      "description": "Retail product barcodes with automatic check digit",
+      "description_zh": "零售商品条码，自动计算校验位",
+      "name": "EAN-13 Barcode",
+      "name_zh": "EAN-13 条形码",
+      "slug": "ean-barcode"
+    },
+    {
+      "category": "utilities",
+      "description": "US/Canada retail barcodes",
+      "description_zh": "美国/加拿大零售条码",
+      "name": "UPC-A Barcode",
+      "name_zh": "UPC-A 条形码",
+      "slug": "upc-barcode"
+    },
+    {
+      "category": "utilities",
+      "description": "ISO week number, day of year and week date ranges",
+      "description_zh": "ISO 周数、年内天数和周起止日期",
+      "name": "Week Number",
+      "name_zh": "年内周数",
+      "slug": "week-number"
+    },
+    {
+      "category": "utilities",
+      "description": "A date in ISO 8601, RFC 2822, Unix and more",
+      "description_zh": "日期转 ISO 8601、RFC 2822、Unix 等格式",
+      "name": "ISO 8601 Formatter",
+      "name_zh": "ISO 8601 格式化",
+      "slug": "iso-8601-formatter"
+    },
+    {
+      "category": "utilities",
+      "description": "“3 days ago” or “in 2 hours” for any date",
+      "description_zh": "任意日期显示成“3 天前”或“2 小时后”",
+      "name": "Relative Time",
+      "name_zh": "相对时间",
+      "slug": "relative-time"
+    },
+    {
+      "category": "utilities",
+      "description": "Live countdown to (or time since) any date",
+      "description_zh": "到（或自）任意日期的实时倒计时",
+      "name": "Countdown",
+      "name_zh": "倒计时",
+      "slug": "countdown-timer"
+    },
+    {
+      "category": "utilities",
+      "description": "Add durations like 1h 30m + 2:20:00, convert to ISO 8601",
+      "description_zh": "相加 1h 30m + 2:20:00 这类时长，转 ISO 8601",
+      "name": "Duration Calculator",
+      "name_zh": "时长计算",
+      "slug": "duration-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Business days between dates, skipping weekends and holidays",
+      "description_zh": "两个日期间的工作日，跳过周末和节假日",
+      "name": "Working Days Calculator",
+      "name_zh": "工作日计算",
+      "slug": "working-days"
+    },
+    {
+      "category": "utilities",
+      "description": "The date N days before or after another",
+      "description_zh": "求某天前后 N 天的日期",
+      "name": "Add / Subtract Days",
+      "name_zh": "日期加减天数",
+      "slug": "add-days"
+    },
+    {
+      "category": "utilities",
+      "description": "Secure random numbers in any range, unique or sorted",
+      "description_zh": "任意范围的安全随机数，可去重可排序",
+      "name": "Random Number Generator",
+      "name_zh": "随机数生成",
+      "slug": "random-number"
+    },
+    {
+      "category": "utilities",
+      "description": "Random colors with HEX, RGB and HSL",
+      "description_zh": "随机颜色，附 HEX、RGB 和 HSL",
+      "name": "Random Color Generator",
+      "name_zh": "随机颜色生成",
+      "slug": "random-color"
+    },
+    {
+      "category": "utilities",
+      "description": "Made-up names and usernames for testing",
+      "description_zh": "测试用的假名和用户名",
+      "name": "Random Name Generator",
+      "name_zh": "随机名字生成",
+      "slug": "random-name"
+    },
+    {
+      "category": "utilities",
+      "description": "Pick winners or shuffle a list fairly",
+      "description_zh": "公平地抽出获奖者或打乱名单",
+      "name": "Random Picker",
+      "name_zh": "随机抽签",
+      "slug": "random-picker"
+    },
+    {
+      "category": "utilities",
+      "description": "Roll any dice (d4–d100) or flip a coin",
+      "description_zh": "掷任意骰子（d4–d100）或抛硬币",
+      "name": "Dice Roller & Coin Flip",
+      "name_zh": "掷骰子与抛硬币",
+      "slug": "dice-roller"
+    },
+    {
+      "category": "utilities",
+      "description": "Binary, octal, decimal, hex and any base 2–36, any size",
+      "description_zh": "二进制、八进制、十进制、十六进制及 2–36 任意进制",
+      "name": "Number Base Converter",
+      "name_zh": "进制转换",
+      "slug": "number-base-converter"
+    },
+    {
+      "category": "utilities",
+      "description": "Numbers to Roman numerals and back (1–3999)",
+      "description_zh": "数字与罗马数字互转（1–3999）",
+      "name": "Roman Numeral Converter",
+      "name_zh": "罗马数字转换",
+      "slug": "roman-numerals"
+    },
+    {
+      "category": "utilities",
+      "description": "Write any number out in English words",
+      "description_zh": "把数字写成英文单词",
+      "name": "Number to Words",
+      "name_zh": "数字转英文大写",
+      "slug": "number-to-words"
+    },
+    {
+      "category": "utilities",
+      "description": "Money amounts written out for cheques and invoices",
+      "description_zh": "为支票和发票写出的金额大写",
+      "name": "Amount in Words (Cheque Writer)",
+      "name_zh": "金额大写（支票书写）",
+      "slug": "amount-in-words"
+    },
+    {
+      "category": "utilities",
+      "description": "Precise stopwatch with lap times",
+      "description_zh": "带分段计时的高精度秒表",
+      "name": "Stopwatch",
+      "name_zh": "秒表",
+      "slug": "stopwatch"
+    },
+    {
+      "category": "utilities",
+      "description": "Minutes-and-seconds timer with an alarm",
+      "description_zh": "分秒定时器，带闹铃",
+      "name": "Countdown Timer",
+      "name_zh": "倒计时定时器",
+      "slug": "timer"
+    },
+    {
+      "category": "utilities",
+      "description": "Focus and break rounds (25/5/15) with sound",
+      "description_zh": "专注与休息轮次（25/5/15），带提示音",
+      "name": "Pomodoro Timer",
+      "name_zh": "番茄钟",
+      "slug": "pomodoro-timer"
+    },
+    {
+      "category": "utilities",
+      "description": "Body mass index and the healthy weight range for your height",
+      "description_zh": "身体质量指数和对应健康体重范围",
+      "name": "BMI Calculator",
+      "name_zh": "BMI 计算",
+      "slug": "bmi-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Daily calories to maintain, lose or gain weight",
+      "description_zh": "维持、减重或增重的每日热量",
+      "name": "Calorie Calculator (TDEE)",
+      "name_zh": "热量计算（TDEE）",
+      "slug": "calorie-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Exact age in years, months and days, and the next birthday",
+      "description_zh": "精确到年月日的年龄和下一个生日",
+      "name": "Age Calculator",
+      "name_zh": "年龄计算",
+      "slug": "age-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Trip fuel cost from distance, economy and price",
+      "description_zh": "按里程、油耗和油价算行车油费",
+      "name": "Fuel Cost Calculator",
+      "name_zh": "油费计算",
+      "slug": "fuel-cost-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Running cost of a device per day, month and year",
+      "description_zh": "设备每天、每月、每年的用电成本",
+      "name": "Electricity Cost Calculator",
+      "name_zh": "电费计算",
+      "slug": "electricity-cost-calculator"
+    },
+    {
+      "category": "utilities",
+      "description": "Pace, speed and race-time predictions",
+      "description_zh": "配速、速度和完赛时间预测",
+      "name": "Running Pace Calculator",
+      "name_zh": "跑步配速计算",
+      "slug": "pace-calculator"
+    },
+    {
+      "category": "data",
+      "description": "Mean, median, mode, standard deviation, percentiles and outliers",
+      "description_zh": "均值、中位数、众数、标准差、百分位和离群值",
+      "name": "Statistics Calculator",
+      "name_zh": "统计计算器",
+      "slug": "statistics-calculator"
+    },
+    {
+      "category": "design",
+      "description": "Pixels to rem and em (and back) for any root size",
+      "description_zh": "按任意根字号把像素转 rem 和 em（及反向）",
+      "name": "px ⇄ rem / em Converter",
+      "name_zh": "px ⇄ rem / em 转换",
+      "slug": "px-to-rem"
+    },
+    {
+      "category": "design",
+      "description": "vw, vh, vmin and vmax to pixels",
+      "description_zh": "vw、vh、vmin 和 vmax 换算成像素",
+      "name": "Viewport Unit Calculator",
+      "name_zh": "视口单位计算",
+      "slug": "viewport-calculator"
+    },
+    {
+      "category": "design",
+      "description": "Snap sizes to an 8-point (or any) grid",
+      "description_zh": "把尺寸对齐到 8 点（或任意）网格",
+      "name": "8px Grid Calculator",
+      "name_zh": "8px 栅格计算",
+      "slug": "grid-calculator"
+    },
+    {
+      "category": "design",
+      "description": "Split a size by φ and build a golden type scale",
+      "description_zh": "按 φ 分割尺寸，构建黄金字号阶梯",
+      "name": "Golden Ratio Calculator",
+      "name_zh": "黄金比例计算",
+      "slug": "golden-ratio"
+    },
+    {
+      "category": "media",
+      "description": "Sine, square, saw and triangle tones at any frequency",
+      "description_zh": "任意频率的正弦、方波、锯齿和三角波",
+      "name": "Tone Generator",
+      "name_zh": "音调生成",
+      "slug": "tone-generator"
+    },
+    {
+      "category": "media",
+      "description": "Noise for focus, sleep or acoustic testing",
+      "description_zh": "专注、睡眠或声学测试用噪声",
+      "name": "White / Pink / Brown Noise",
+      "name_zh": "白噪 / 粉噪 / 棕噪",
+      "slug": "noise-generator"
+    },
+    {
+      "category": "media",
+      "description": "Accurate clicks with accents, 30–260 BPM",
+      "description_zh": "精准打点带重音，30–260 BPM",
+      "name": "Metronome",
+      "name_zh": "节拍器",
+      "slug": "metronome"
+    },
+    {
+      "category": "business",
+      "description": "Convert between hourly, weekly, monthly and yearly pay",
+      "description_zh": "时薪、周薪、月薪和年薪互转",
+      "name": "Hourly ↔ Annual Salary",
+      "name_zh": "时薪 ⇄ 年薪",
+      "slug": "salary-calculator"
+    },
+    {
+      "category": "business",
+      "description": "Return on investment, with annualized return",
+      "description_zh": "投资回报率，含年化回报",
+      "name": "ROI Calculator",
+      "name_zh": "ROI 投资回报",
+      "slug": "roi-calculator"
+    },
+    {
+      "category": "business",
+      "description": "Hourly and day rate from your income goal, costs and tax",
+      "description_zh": "按收入目标、成本和税算时薪与日薪",
+      "name": "Freelance Rate Calculator",
+      "name_zh": "自由职业报价",
+      "slug": "freelance-rate-calculator"
+    }
+  ]
+}

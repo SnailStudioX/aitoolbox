@@ -1,0 +1,15 @@
+{
+  "name": "@jspawn/qpdf-wasm",
+  "version": "0.0.2",
+  "description": "qpdf compiled to WASM",
+  "main": "qpdf.js",
+  "module": "qpdf.mjs",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsscheller/qpdf-wasm.git"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {},
+  "dependencies": {}
+}

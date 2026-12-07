@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-esa/
+.vercel/
+.env*
+.DS_Store
+*.local
+/models-store/
