@@ -240,10 +240,13 @@ await writeFile(new URL('robots.txt', dist), 'User-agent: *\nAllow: /\n\nSitemap
 // absolute URL, grouped by category. Category lines deliberately avoid the "- [" prefix so a
 // grep for tool links counts exactly the tools.
 const toolsByCategory = visibleCategories.map(([id]) => [id, unique.filter(tool => tool.category === id)]);
+// Shared by llms.txt and the llms-full.txt dump below so the two can never disagree about
+// what the site is.
+const llmsIntro = APP_NAME + ' is a free, open-source toolbox of ' + unique.length + ' tools for images, PDFs, data, text and more. Everything runs locally in your browser — no file is ever uploaded to a server.';
 const llmsTxt = [
   '# ' + APP_NAME,
   '',
-  '> ' + APP_NAME + ' is a free, open-source toolbox of ' + unique.length + ' tools for images, PDFs, data, text and more. Everything runs locally in your browser — no file is ever uploaded to a server.',
+  '> ' + llmsIntro,
   '',
   '## Categories',
   '',
@@ -260,4 +263,58 @@ const llmsTxt = [
 ].join('\n');
 await writeFile(new URL('llms.txt', dist), llmsTxt);
 
-console.log('Generated ' + (routeList('en').length * 2) + ' direct-entry pages (' + routeList('en').length + ' × en+zh), sitemap.xml (' + (sitemapPaths.length * 2) + ' urls with lastmod ' + lastmod + '), llms.txt (' + unique.length + ' tools), 404.html and robots.txt for ' + SITE_URL + '.');
+// llms-full.txt: the llms.txt catalog plus everything a crawler cannot infer from it — the
+// Chinese mirror of every tool inline, the sitemap pointer and the WebMCP tool names. Each
+// tool is still exactly one line, pipe-separated, so grep/awk stay easy:
+//   - [English name](en url): English description | 中文: 中文名 — 中文描述 | zh: zh url
+// The 中文 segment is dropped only when a tool has neither name_zh nor description_zh; the
+// zh URL always stays, because every pregenerated page has a /zh/ mirror.
+const sourceUrl = 'https://github.com/SnailStudioX/aitoolbox'; // git remote origin
+const llmsFullTxt = [
+  '# ' + APP_NAME,
+  '',
+  '> ' + llmsIntro,
+  '',
+  '> Full version of ' + urlFor('llms.txt', '', false) + ' — complete bilingual catalog.',
+  '> Every tool runs entirely in the browser; no file is ever uploaded.',
+  '',
+  '## For AI agents',
+  '',
+  '- Machine-readable catalog: ' + urlFor('llms.txt', '', false) + ' (this file is the full version).',
+  '- Sitemap: ' + urlFor('sitemap.xml', '', false),
+  '- The site exposes WebMCP tools (browser Model Context Protocol): in a Chrome launched',
+  '  with --enable-features=WebMCP, the dashboard registers `find_tools` and `open_tool`;',
+  '  each tool workspace registers its own callable tool when ready (e.g. slug',
+  '  json-formatter registers `json_formatter` with params json/operation/indentation/',
+  '  sort_keys/json_lines).',
+  '- Chinese mirror of every page lives under the /zh/ path prefix (hreflang en/zh/x-default).',
+  '',
+  '## Categories',
+  '',
+  ...toolsByCategory.map(([id, tools]) => '- ' + categoryNames[id] + ': ' + tools.length + ' tools — ' + urlFor(id)),
+  '',
+  '## Tools',
+  '',
+  ...toolsByCategory.flatMap(([id, tools]) => [
+    '### ' + categoryNames[id],
+    '',
+    ...tools.map(tool => '- [' + toolName(tool) + '](' + urlFor('tools/' + tool.slug) + '): ' + toolDescription(tool) +
+      (tool.name_zh || tool.description_zh
+        ? ' | 中文: ' + (tool.name_zh || tool.name) + ' — ' + (tool.description_zh || tool.description)
+        : '') +
+      ' | zh: ' + urlFor('tools/' + tool.slug, 'zh')),
+    '',
+  ]),
+  '## About',
+  '',
+  // Same sentences the /about/ page renders (aboutBody above), minus the markup.
+  APP_NAME + ' is a free, open-source toolbox of ' + unique.length + ' browser-local tools for images, PDFs, data, code and text. Files are read and processed on your device — nothing is uploaded and there are no accounts.',
+  '',
+  APP_NAME + ' is MIT-licensed. The ' + APP_NAME + ' name, wordmark and mark are original to this project.',
+  '',
+  'Source and issue tracker: ' + sourceUrl,
+  '',
+].join('\n');
+await writeFile(new URL('llms-full.txt', dist), llmsFullTxt);
+
+console.log('Generated ' + (routeList('en').length * 2) + ' direct-entry pages (' + routeList('en').length + ' × en+zh), sitemap.xml (' + (sitemapPaths.length * 2) + ' urls with lastmod ' + lastmod + '), llms.txt (' + unique.length + ' tools), llms-full.txt (' + unique.length + ' tools), 404.html and robots.txt for ' + SITE_URL + '.');
