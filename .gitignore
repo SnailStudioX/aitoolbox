@@ -6,3 +6,4 @@ dist-esa/
 .DS_Store
 *.local
 /models-store/
+.env.baidupush
